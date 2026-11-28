@@ -223,7 +223,10 @@ Every build step is logged here: what was done before, what is being done now, a
 | 47.1 | 2026-11-28 | City pages batch 45 | Done | Town 'n' Country FL, Mission and Bryan TX, Hawthorne, Livermore, Lake Forest, San Ramon (CA), Medford OR, Sioux City IA, Franklin TN |
 | 47.2 | 2026-11-28 | Keyword research | Done | Semrush US (180 units): pest control San Ramon 140 (KD 7), pest control Livermore 210 (KD 10), pest control Franklin TN 260 (KD 10), pest control Lake Forest CA 70 (KD 12), pest control Sioux City 210 (KD 17), pest control Medford Oregon 590 (KD 22) |
 | 47.3 | 2026-11-28 | QA | Done | 525 pages, 0 issues; batch uniqueness 67–76%; responsive clean |
-| 48 | Next | City pages batch 46 | Coming | Auburn and Kennewick WA, Baytown TX, Brooklyn Park MN, Newport Beach and Buena Park CA, Westland and Farmington Hills MI, Cicero IL, Warwick RI |
+| 48.1 | 2026-11-28 | City pages batch 46 | Done | Auburn and Kennewick WA, Baytown TX, Brooklyn Park MN, Newport Beach and Buena Park CA, Westland and Farmington Hills MI, Cicero IL, Warwick RI |
+| 48.2 | 2026-11-28 | Keyword research | Done | Semrush US (180 units): pest control Auburn WA 110 (KD 8), pest control Buena Park 140 (KD 9), pest control Farmington Hills 210 (KD 9), exterminator Kennewick 320 (KD 12), pest control Newport Beach 390 (KD 13), pest control Baytown 320 (KD 17), pest control Kennewick 480 (KD 21) |
+| 48.3 | 2026-11-28 | QA | Done | 535 pages, 0 issues; batch uniqueness 69–76%; responsive clean |
+| 49 | Next | City pages batch 47 | Coming | Longview TX, Cranston RI, Waldorf and Silver Spring MD, Layton UT, Largo, Pine Hills and The Villages FL, Redwood City and Mountain View CA |
 | 10+ | Later | Remaining city batches | Planned | Until all 1,866 places are live |
 | 4+ | Later | Blog | Planned | Per Blog Post Criteria doc |
 

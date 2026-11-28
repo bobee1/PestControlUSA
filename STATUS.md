@@ -3,19 +3,19 @@
 **Site:** PestHalt · nationwide pest control referral site · target domain **pesthalt.us** (not yet purchased)
 **Repo:** github.com/bobee1/PestControlUSA · **Owner/operator:** Anjam Javed
 **Phone (temporary):** (800) 555-0199 → replace with the real toll-free number before launch
-**Last updated:** 2026-11-26 (Build 47)
+**Last updated:** 2026-11-26 (Build 48)
 
-## Previous step — Build 46: city pages batch 44 ✅
-- Lawrence MA, Springdale AR, Troy MI, Citrus Heights, Manteca, Whittier (CA), Ogden UT, Deerfield Beach FL, Temple TX, Danbury CT.
+## Previous step — Build 47: city pages batch 45 ✅
+- Town 'n' Country FL, Mission and Bryan TX, Hawthorne, Livermore, Lake Forest, San Ramon (CA), Medford OR, Sioux City IA, Franklin TN.
 
-## Current step — Build 47: city pages batch 45 ✅ complete
-- **Cities live:** Town 'n' Country FL, Mission and Bryan TX, Hawthorne, Livermore, Lake Forest, San Ramon (CA), Medford OR, Sioux City IA, Franklin TN.
-- **Keyword highlights (Semrush US):** pest control San Ramon 140 (KD 7); pest control Livermore 210 (KD 10); pest control Franklin TN 260 (KD 10); pest control Lake Forest CA 70 (KD 12); pest control Sioux City 210 (KD 17); pest control Medford Oregon 590 (KD 22). About 980 Semrush units left.
-- **City-specific topics:** Florida carpenter ants (Town 'n' Country), roof rats in citrus (Mission), pests under pier-and-beam homes (Bryan), termite fumigation in apartment buildings (Hawthorne), barn owls for rodent control (Livermore), woodrats near Whiting Ranch (Lake Forest), pests in newer Dougherty Valley homes (San Ramon), Bear Creek and irrigation mosquitoes (Medford), Loess Hills ticks (Sioux City), termite inspections for historic homes (Franklin).
-- **Checks:** 525 pages, 0 issues; batch uniqueness 67–76%; responsive 360/768/1280 clean.
+## Current step — Build 48: city pages batch 46 ✅ complete
+- **Cities live:** Auburn and Kennewick WA, Baytown TX, Brooklyn Park MN, Newport Beach and Buena Park CA, Westland and Farmington Hills MI, Cicero IL, Warwick RI.
+- **Keyword highlights (Semrush US):** pest control Auburn WA 110 (KD 8); pest control Buena Park 140 (KD 9); pest control Farmington Hills 210 (KD 9); exterminator Kennewick 320 (KD 12); pest control Newport Beach 390 (KD 13); pest control Kennewick 480 (KD 21). About 800 Semrush units left.
+- **City-specific topics:** Norway rats along the Green River (Auburn), northern scorpions (Kennewick), tawny crazy ants (Baytown), boxelder bugs (Brooklyn Park), rats on docks and boats (Newport Beach), brown-banded cockroaches (Buena Park), European hornets (Westland), carpenter ants in wooded lots (Farmington Hills), roaches in two-flats (Cicero), mice in converted beach cottages (Warwick).
+- **Checks:** 535 pages, 0 issues; batch uniqueness 69–76%; responsive 360/768/1280 clean.
 
-## Coming next — Build 48: city pages batch 46 (10 cities)
-- Proposed: Auburn and Kennewick WA, Baytown TX, Brooklyn Park MN, Newport Beach and Buena Park CA, Westland and Farmington Hills MI, Cicero IL, Warwick RI.
+## Coming next — Build 49: city pages batch 47 (10 cities)
+- Proposed: Longview TX, Cranston RI, Waldorf and Silver Spring MD, Layton UT, Largo, Pine Hills and The Villages FL, Redwood City and Mountain View CA.
 - Scope rule (owner, 2026-11-27): all 50 states (Alaska and Hawaii stay) plus Washington, DC; no overseas territories.
 
 ## Later builds
