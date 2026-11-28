@@ -214,7 +214,10 @@ Every build step is logged here: what was done before, what is being done now, a
 | 44.1 | 2026-11-28 | City pages batch 42 | Done | Chino, Indio, Hemet, Merced (CA), Alafaya FL, Lawton OK, Avondale AZ, Germantown MD, Trenton NJ, Fort Smith AR |
 | 44.2 | 2026-11-28 | Keyword research | Done | Semrush US (200 units): pest control Germantown MD 390 (KD 6), pest control Hemet 170 (KD 7), pest control Fort Smith 170 (KD 12), pest control Chino 90 (KD 14), pest control Trenton NJ 210 (KD 18), pest control Indio 320 (KD 23), pest control Lawton OK 320 (KD 31) |
 | 44.3 | 2026-11-28 | QA | Done | 495 pages, 0 issues; batch uniqueness 69–80%; responsive clean |
-| 45 | Next | City pages batch 43 | Coming | Westminster, San Leandro, Santa Barbara (CA), Clifton NJ, Waukegan and Champaign IL, Bloomington MN, Greenville NC, Newton MA, Santa Fe NM |
+| 45.1 | 2026-11-28 | City pages batch 43 | Done | Westminster, San Leandro, Santa Barbara (CA), Clifton NJ, Waukegan and Champaign IL, Bloomington MN, Greenville NC, Newton MA, Santa Fe NM |
+| 45.2 | 2026-11-28 | Keyword research | Done | Semrush US (220 units): pest control Westminster CA 50 (KD 5), pest control Clifton NJ 170 (KD 7), pest control Bloomington MN 70 (KD 10), pest control Greenville NC 590 (KD 13), pest control Newton MA 170 (KD 17), pest control Santa Fe 590 (KD 27) |
+| 45.3 | 2026-11-28 | QA | Done | 505 pages, 0 issues; batch uniqueness 67–80%; Westminster CA/CO and Greenville NC/SC fine; responsive clean |
+| 46 | Next | City pages batch 44 | Coming | Lawrence MA, Springdale AR, Troy MI, Citrus Heights, Manteca, Whittier (CA), Ogden UT, Deerfield Beach FL, Temple TX, Danbury CT |
 | 10+ | Later | Remaining city batches | Planned | Until all 1,866 places are live |
 | 4+ | Later | Blog | Planned | Per Blog Post Criteria doc |
 
