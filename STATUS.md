@@ -3,19 +3,19 @@
 **Site:** PestHalt · nationwide pest control referral site · target domain **pesthalt.us** (not yet purchased)
 **Repo:** github.com/bobee1/PestControlUSA · **Owner/operator:** Anjam Javed
 **Phone (temporary):** (800) 555-0199 → replace with the real toll-free number before launch
-**Last updated:** 2026-11-26 (Build 45)
+**Last updated:** 2026-11-26 (Build 46)
 
-## Previous step — Build 44: city pages batch 42 ✅
-- Chino, Indio, Hemet, Merced (CA), Alafaya FL, Lawton OK, Avondale AZ, Germantown MD, Trenton NJ, Fort Smith AR.
+## Previous step — Build 45: city pages batch 43 ✅
+- Westminster, San Leandro, Santa Barbara (CA), Clifton NJ, Waukegan and Champaign IL, Bloomington MN, Greenville NC, Newton MA, Santa Fe NM.
 
-## Current step — Build 45: city pages batch 43 ✅ complete
-- **Cities live:** Westminster, San Leandro, Santa Barbara (CA), Clifton NJ, Waukegan and Champaign IL, Bloomington MN, Greenville NC, Newton MA, Santa Fe NM. Site passes 500 pages.
-- **Keyword highlights (Semrush US):** pest control Westminster CA 50 (KD 5); pest control Clifton NJ 170 (KD 7); pest control Bloomington MN 70 (KD 10); pest control Greenville NC 590 (KD 13); pest control Newton MA 170 (KD 17); pest control Santa Fe 590 (KD 27). About 1,370 Semrush units left.
-- **City-specific topics:** Little Saigon restaurant pest control (Westminster), skunks under homes (San Leandro), roof rats under clay tile roofs (Santa Barbara), house centipedes (Clifton), lakefront spiders and midges (Waukegan), Campustown roaches (Champaign), deer ticks in the Minnesota River Valley (Bloomington), fire ant broadcast baiting (Greenville NC), mice in balloon-framed walls (Newton), pests in pueblo-style roofs and vigas (Santa Fe).
-- **Checks:** 505 pages, 0 issues; batch uniqueness 67–80%; responsive 360/768/1280 clean.
+## Current step — Build 46: city pages batch 44 ✅ complete
+- **Cities live:** Lawrence MA, Springdale AR, Troy MI, Citrus Heights, Manteca, Whittier (CA), Ogden UT, Deerfield Beach FL, Temple TX, Danbury CT.
+- **Keyword highlights (Semrush US):** pest control Citrus Heights 170 (KD 2); pest control Lawrence MA 140 (KD 8); pest control Whittier 170 (KD 8); pest control Ogden Utah 260 (KD 14); pest control Ogden 590 (KD 23); pest control Temple TX 390 (KD 23). About 1,160 Semrush units left.
+- **City-specific topics:** Massachusetts landlord pest duties (Lawrence), darkling beetles from poultry farms (Springdale), spongy moth caterpillars (Troy), yellowjackets in lawns (Citrus Heights), black widows in newer homes (Manteca), ticks near the Puente Hills (Whittier), earwigs (Ogden), no-see-ums at the beach (Deerfield Beach), squirrels in attics (Temple), deer ticks around Candlewood Lake (Danbury).
+- **Checks:** 515 pages, 0 issues; batch uniqueness 65–78%; responsive 360/768/1280 clean.
 
-## Coming next — Build 46: city pages batch 44 (10 cities)
-- Proposed: Lawrence MA, Springdale AR, Troy MI, Citrus Heights, Manteca and Whittier (CA), Ogden UT, Deerfield Beach FL, Temple TX, Danbury CT.
+## Coming next — Build 47: city pages batch 45 (10 cities)
+- Proposed: Town 'n' Country FL, Mission and Bryan TX, Hawthorne, Livermore, Lake Forest and San Ramon (CA), Medford OR, Sioux City IA, Franklin TN.
 - Scope rule (owner, 2026-11-27): all 50 states (Alaska and Hawaii stay) plus Washington, DC; no overseas territories.
 
 ## Later builds
