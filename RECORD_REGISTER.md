@@ -245,7 +245,10 @@ Every build step is logged here: what was done before, what is being done now, a
 | 56.2 | Done | Quality pass 8: FAQs | Live | 2 hand-written FAQs for the 39 cities from batches 30–33 (content/faqs2_h.py); 24 look-alike answers caught by neardup.py and rewritten; 339 of 489 cities now have 6 FAQs |
 | 57.1 | Done | City pages batch 53 | Live | Lynchburg VA, Jonesboro AR, Tustin CA, Upland CA, Napa CA (content/cities_b53.py), each with 5 FAQs; Upland HLB citrus rule and Jonesboro rice-field mosquito context from official sources |
 | 57.2 | Done | Quality pass 9: FAQs | Live | 2 hand-written FAQs for the 40 cities from batches 34–37 (content/faqs2_i.py); 16 look-alike answers caught by neardup.py and rewritten; 379 of 494 cities now have 6 FAQs |
-| 58 | Next | City pages batch 54 + quality pass 10 + low-uniqueness top-up | Coming | Next 5 cities, FAQs for batches 38–41, and fresh local sections for the 3 lowest-uniqueness pages (Alhambra 61%, Springfield IL 62%, Nashua 62%) |
+| 58.1 | Done | City pages batch 54 | Done | Georgetown TX, Bloomington IN, Auburn AL, Bloomington IL, Kendall FL (unincorporated Miami-Dade CDP; hoods use landmarks and corridors, no separate CDPs) |
+| 58.2 | Done | Quality pass 10 | Done | faqs2_j.py: 2 hand-written FAQs for the 40 batch 38–41 cities; 1 near-duplicate rewritten (Nashua). 419 cities now have 6 FAQs |
+| 58.3 | Done | Low-uniqueness top-up | Done | content/extras.py + `extra` sections in city_page(): Alhambra (citrus psyllid/HLB) 61→66%, Springfield IL (harvest, Lake Springfield) 62→65%, Nashua (mill buildings, Tree Streets) 62→71% |
+| 59 | Next | City pages batch 55 + quality pass 11 + top-up | Coming | Pasco WA, Milpitas CA, Carmichael CA, Chino Hills CA, Flower Mound TX; FAQs for batches 42–45; extra sections for South Jordan, Grand Rapids, Rancho Cordova (62–63%) |
 | 10+ | Later | Remaining city batches | Planned | Until all 1,866 places are live |
 | 4+ | Later | Blog | Planned | Per Blog Post Criteria doc |
 

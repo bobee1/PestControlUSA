@@ -110,6 +110,8 @@ from content.cities_b52 import CITIES_B52
 CITIES.update(CITIES_B52)
 from content.cities_b53 import CITIES_B53
 CITIES.update(CITIES_B53)
+from content.cities_b54 import CITIES_B54
+CITIES.update(CITIES_B54)
 
 WIKI_CITY = {"Houston": "Houston", "San Antonio": "San_Antonio", "Dallas": "Dallas", "Austin": "Austin,_Texas",
              "Fort Worth": "Fort_Worth,_Texas", "Jacksonville": "Jacksonville,_Florida", "Miami": "Miami",
@@ -141,6 +143,9 @@ def built_city_links():
 
 def city_page(key, row, allrows):
     c = CITIES[key]
+    from content.extras import EXTRAS
+    if key in EXTRAS and 'extra' not in c:
+        c = {**c, 'extra': EXTRAS[key]}
     ab = key[1]
     sslug, sname = BY_AB[ab][0], BY_AB[ab][1]
     nm0 = city_name(key)
@@ -193,7 +198,8 @@ def city_page(key, row, allrows):
     from content.faqs2_g import FAQS2_G
     from content.faqs2_h import FAQS2_H
     from content.faqs2_i import FAQS2_I
-    FAQS2 = {**FAQS2_A, **FAQS2_B, **FAQS2_C, **FAQS2_D, **FAQS2_E, **FAQS2_F, **FAQS2_G, **FAQS2_H, **FAQS2_I}
+    from content.faqs2_j import FAQS2_J
+    FAQS2 = {**FAQS2_A, **FAQS2_B, **FAQS2_C, **FAQS2_D, **FAQS2_E, **FAQS2_F, **FAQS2_G, **FAQS2_H, **FAQS2_I, **FAQS2_J}
     from content.costs import COSTS, COST_SOURCES, lc
     seen, crow = [], ""
     for pname, where, svc in c["problems"]:
@@ -241,6 +247,7 @@ def city_page(key, row, allrows):
 {S.cta_box(f"Pest trouble in {nm}?", f"Call to reach a licensed exterminator who works in {nm} and {c['county']}.")}
 <h2>{c["topic"][0]}</h2>
 {c["topic"][1]}
+{"".join(f"<h2>{h}</h2>{b}" for h, b in c.get("extra", []))}
 <h2>Pest calendar for {nm}</h2>
 <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Season</th><th>What {nm} homeowners usually see</th></tr></thead><tbody>{seasons}</tbody></table></div>
 <h2>Pest control tips for {nm} residents</h2>
