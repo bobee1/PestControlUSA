@@ -260,7 +260,9 @@ Every build step is logged here: what was done before, what is being done now, a
 | 62.2 | Done | Low-uniqueness top-up | Done | states_extra.py: new paragraphs for Wyoming (irrigated valleys, West Nile, Frontier Days) 63→67% and Oklahoma (scorpions, tarantulas, licensing) 64→67%; extras.py: Sparks NV (rail town, Victorian Square) 64→69% |
 | 63.1 | Done | City pages batch 59 (10 cities) | Done | Missoula MT, Apple Valley CA, Mansfield TX, Pawtucket RI, Iowa City IA, Missouri City TX, Broomfield CO (consolidated city-county), Appleton WI, Bismarck ND, Lauderhill FL. Word counts 1,443–1,542 vs median 1,474 |
 | 63.2 | Done | Low-uniqueness top-up | Done | extras.py: Brockton (old shoe factories) 64→69%, Carrollton (Elm Fork, 2012 West Nile outbreak) 64→66%, Lakewood CO (Japanese beetles) 64→67% |
-| 64 | Next | City pages batch 60 (10 cities) + top-up | Coming | Bolingbrook IL, Ellicott City MD, Bowling Green KY, Jacksonville NC, New Britain CT, Kalamazoo MI, Redlands CA, Dale City VA, Glen Burnie MD, Gulfport MS; extra sections for Sioux City IA (dropped to 63% after Iowa City), Minneapolis, Manchester NH |
+| 64.1 | Done | City pages batch 60 (10 cities) | Done | Bolingbrook IL, Ellicott City MD (unincorporated), Bowling Green KY, Jacksonville NC, New Britain CT, Kalamazoo MI, Redlands CA, Dale City VA (CDP), Glen Burnie MD (CDP), Gulfport MS. Word counts 1,442–1,542 vs median 1,475 |
+| 64.2 | Done | Low-uniqueness top-up | Done | extras.py: Sioux City (meatpacking, riverfront rats) 63→68%, Minneapolis (skyway commercial pest control) 65→69%, Manchester NH (EEE, Lake Massabesic) 65→69% |
+| 65 | Next | City pages batch 61 (10 cities) + top-up | Coming | Mount Vernon NY, Lakeville MN, Turlock CA, Rocklin CA, Framingham MA, Wesley Chapel FL, Noblesville IN, Tamarac FL, Centreville VA, Harlingen TX; extra sections for Danbury CT, Iowa City IA, Springfield MO (64%) |
 | 10+ | Later | Remaining city batches | Planned | Until all 1,866 places are live |
 | 4+ | Later | Blog | Planned | Per Blog Post Criteria doc |
 

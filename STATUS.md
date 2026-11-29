@@ -3,16 +3,16 @@
 **Site:** PestHalt · nationwide pest control referral site · target domain **pesthalt.us** (not yet purchased)
 **Repo:** github.com/bobee1/PestControlUSA · **Owner/operator:** Anjam Javed
 **Phone (temporary):** (800) 555-0199 → replace with the real toll-free number before launch
-**Last updated:** 2026-11-28 (Build 63)
+**Last updated:** 2026-11-28 (Build 64)
 
-## Previous step — Build 63: batch 59 (10 cities) + top-up ✅
-- New: Missoula MT, Apple Valley CA, Mansfield TX, Pawtucket RI, Iowa City IA, Missouri City TX, Broomfield CO, Appleton WI, Bismarck ND, Lauderhill FL. All 1,443–1,542 words (median 1,474).
-- New sections lifted Brockton to 69%, Lakewood CO to 67% and Carrollton to 66%.
-- 610 pages (534 city). Uniqueness average 72%, lowest 62.7% (Sioux City, after Iowa City was added). Audit: 0 issues.
+## Previous step — Build 64: batch 60 (10 cities) + top-up ✅
+- New: Bolingbrook IL, Ellicott City MD, Bowling Green KY, Jacksonville NC, New Britain CT, Kalamazoo MI, Redlands CA, Dale City VA, Glen Burnie MD, Gulfport MS. All 1,442–1,542 words (median 1,475).
+- New sections lifted Sioux City to 68% and Minneapolis and Manchester NH to 69%.
+- 620 pages (544 city). Uniqueness average 72%, lowest 63.7% (Danbury). Audit: 0 issues.
 
-## Next step — Build 64
-- Next 10 cities by population (Bolingbrook IL, Ellicott City MD, Bowling Green KY, Jacksonville NC, New Britain CT, Kalamazoo MI, Redlands CA, Dale City VA, Glen Burnie MD, Gulfport MS).
-- Extra sections for Sioux City, Minneapolis and Manchester NH.
+## Next step — Build 65
+- Next 10 cities by population (Mount Vernon NY, Lakeville MN, Turlock CA, Rocklin CA, Framingham MA, Wesley Chapel FL, Noblesville IN, Tamarac FL, Centreville VA, Harlingen TX).
+- Extra sections for Danbury CT, Iowa City IA and Springfield MO.
 
 ## Later builds
 - Remaining city batches until all 1,866 places are live; then towns under 25,000 if wanted.
