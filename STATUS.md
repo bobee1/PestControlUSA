@@ -3,16 +3,17 @@
 **Site:** PestHalt · nationwide pest control referral site · target domain **pesthalt.us** (not yet purchased)
 **Repo:** github.com/bobee1/PestControlUSA · **Owner/operator:** Anjam Javed
 **Phone (temporary):** (800) 555-0199 → replace with the real toll-free number before launch
-**Last updated:** 2026-11-28 (Build 55)
+**Last updated:** 2026-11-28 (Build 56)
 
-## Previous step — Build 55: batch 51 + quality pass 7 ✅
-- New: Rancho Cordova CA, Frederick MD, Boynton Beach FL, Somerville MA, North Port FL.
-- 2 hand-written FAQs for the 40 batch 26–29 cities; 12 look-alike answers rewritten before publishing.
-- 560 pages (484 city). 300 cities have 6 FAQs. Uniqueness average 72%, lowest 62%. Audit: 0 issues.
+## Previous step — Build 56: batch 52 + quality pass 8 ✅
+- New: Lakewood CA, South Jordan UT, Pharr TX, Plymouth MN, Perris CA.
+- 2 hand-written FAQs for the 39 batch 30–33 cities; 24 look-alike answers rewritten before publishing.
+- Lakewood reworded after it overlapped with Alhambra (Alhambra back to 62%).
+- 565 pages (489 city). 339 cities have 6 FAQs. Uniqueness average 72%, lowest 62%. Audit: 0 issues.
 
-## Next step — Build 56
+## Next step — Build 57
 - Next 5 cities by population.
-- Hand-written FAQs for batch 30–33 cities.
+- Hand-written FAQs for batch 34–37 cities.
 
 ## Later builds
 - Remaining city batches until all 1,866 places are live; then towns under 25,000 if wanted.

@@ -241,7 +241,9 @@ Every build step is logged here: what was done before, what is being done now, a
 | 54.2 | Done | Quality pass 6: FAQs | Live | 2 hand-written FAQs for the 40 cities from batches 22–25 (content/faqs2_f.py); neardup.py caught 20 look-alike answers before publish, all rewritten; 260 of 479 cities now have 6 FAQs |
 | 55.1 | Done | City pages batch 51 | Live | Rancho Cordova CA, Frederick MD, Boynton Beach FL, Somerville MA, North Port FL (content/cities_b51.py), each with 5 FAQs; Somerville rodent program and North Port gopher tortoise rules from city sources |
 | 55.2 | Done | Quality pass 7: FAQs | Live | 2 hand-written FAQs for the 40 cities from batches 26–29 (content/faqs2_g.py); 12 look-alike answers caught by neardup.py and rewritten; 300 of 484 cities now have 6 FAQs |
-| 56 | Next | City pages batch 52 + quality pass 8 | Coming | Next 5 cities by population, and hand-written FAQs for batches 30–33 |
+| 56.1 | Done | City pages batch 52 | Live | Lakewood CA, South Jordan UT, Pharr TX, Plymouth MN, Perris CA (content/cities_b52.py), each with 5 FAQs; Lakewood text reworked after it pulled Alhambra to 59.7% uniqueness (now 62%) |
+| 56.2 | Done | Quality pass 8: FAQs | Live | 2 hand-written FAQs for the 39 cities from batches 30–33 (content/faqs2_h.py); 24 look-alike answers caught by neardup.py and rewritten; 339 of 489 cities now have 6 FAQs |
+| 57 | Next | City pages batch 53 + quality pass 9 | Coming | Next 5 cities by population, and hand-written FAQs for batches 34–37 |
 | 10+ | Later | Remaining city batches | Planned | Until all 1,866 places are live |
 | 4+ | Later | Blog | Planned | Per Blog Post Criteria doc |
 

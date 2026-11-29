@@ -106,6 +106,8 @@ from content.cities_b50 import CITIES_B50
 CITIES.update(CITIES_B50)
 from content.cities_b51 import CITIES_B51
 CITIES.update(CITIES_B51)
+from content.cities_b52 import CITIES_B52
+CITIES.update(CITIES_B52)
 
 WIKI_CITY = {"Houston": "Houston", "San Antonio": "San_Antonio", "Dallas": "Dallas", "Austin": "Austin,_Texas",
              "Fort Worth": "Fort_Worth,_Texas", "Jacksonville": "Jacksonville,_Florida", "Miami": "Miami",
@@ -187,7 +189,8 @@ def city_page(key, row, allrows):
     from content.faqs2_e import FAQS2_E
     from content.faqs2_f import FAQS2_F
     from content.faqs2_g import FAQS2_G
-    FAQS2 = {**FAQS2_A, **FAQS2_B, **FAQS2_C, **FAQS2_D, **FAQS2_E, **FAQS2_F, **FAQS2_G}
+    from content.faqs2_h import FAQS2_H
+    FAQS2 = {**FAQS2_A, **FAQS2_B, **FAQS2_C, **FAQS2_D, **FAQS2_E, **FAQS2_F, **FAQS2_G, **FAQS2_H}
     from content.costs import COSTS, COST_SOURCES, lc
     seen, crow = [], ""
     for pname, where, svc in c["problems"]:
