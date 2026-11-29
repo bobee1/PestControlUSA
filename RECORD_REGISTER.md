@@ -226,7 +226,10 @@ Every build step is logged here: what was done before, what is being done now, a
 | 48.1 | 2026-11-28 | City pages batch 46 | Done | Auburn and Kennewick WA, Baytown TX, Brooklyn Park MN, Newport Beach and Buena Park CA, Westland and Farmington Hills MI, Cicero IL, Warwick RI |
 | 48.2 | 2026-11-28 | Keyword research | Done | Semrush US (180 units): pest control Auburn WA 110 (KD 8), pest control Buena Park 140 (KD 9), pest control Farmington Hills 210 (KD 9), exterminator Kennewick 320 (KD 12), pest control Newport Beach 390 (KD 13), pest control Baytown 320 (KD 17), pest control Kennewick 480 (KD 21) |
 | 48.3 | 2026-11-28 | QA | Done | 535 pages, 0 issues; batch uniqueness 69–76%; responsive clean |
-| 49 | Next | City pages batch 47 | Coming | Longview TX, Cranston RI, Waldorf and Silver Spring MD, Layton UT, Largo, Pine Hills and The Villages FL, Redwood City and Mountain View CA |
+| 49.1 | Done | Quality pass 1: cost section | Live | "What pest control costs in {city}" table on all 459 city pages, rows follow each city's problem services, national ranges from HomeGuide/HomeAdvisor 2025 (content/costs.py), license-check line linking the state guide |
+| 49.2 | Done | Quality pass 1: FAQs | Live | 2 new hand-written FAQs for the 40 cities from batches 1–4 (content/faqs2_a.py); those pages now have 6 FAQs |
+| 49.3 | Done | Quality pass 1: fact-check | Live | Sampled ~45 dated claims, 15 legal claims and 30 named agencies; checked Phoenix roof rats 2001, CT lanternfly 2020, Thomas Fire rebuild; no errors found |
+| 50 | Next | Quality pass 2 | Coming | Hand-written FAQs for batches 5–9 cities (about 50), then resume new cities at 5–8 per build: Longview TX, Cranston RI, Waldorf and Silver Spring MD, Layton UT, Largo, Pine Hills and The Villages FL, Redwood City and Mountain View CA |
 | 10+ | Later | Remaining city batches | Planned | Until all 1,866 places are live |
 | 4+ | Later | Blog | Planned | Per Blog Post Criteria doc |
 

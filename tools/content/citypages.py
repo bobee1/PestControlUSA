@@ -168,7 +168,33 @@ def city_page(key, row, allrows):
     cover = (f"Do you cover all of {nm}?",
              f"Yes. {S.BRAND} connects callers across {nm}, including {', '.join(c['hoods'][:-1])} and {c['hoods'][-1]}"
              + (f", in ZIP codes {zip_text}" if zips and len(zips) <= 60 else (f", in all {len(zips)} ZIP codes from {zips[0]} to {zips[-1]}" if zips else "")) + ".")
-    faqs = c["faqs"] + [cover]
+    from content.statepages import STATE_TEXT
+    law = STATE_TEXT.get(ab, {}).get("law", "")
+    from content.faqs2_a import FAQS2_A as FAQS2
+    from content.costs import COSTS, COST_SOURCES, lc
+    seen, crow = [], ""
+    for pname, where, svc in c["problems"]:
+        if svc in seen or svc not in COSTS:
+            continue
+        seen.append(svc)
+        crow += f'<tr><td><a href="/services/{svc}/">{SVC_NAME[svc]}</a></td><td>{COSTS[svc][0]}</td><td>{pname}</td></tr>'
+    if "general-pest-control" not in seen:
+        crow += f'<tr><td><a href="/services/general-pest-control/">{SVC_NAME["general-pest-control"]}</a></td><td>{COSTS["general-pest-control"][0]}</td><td>Ongoing prevention for {nm} homes</td></tr>'
+    p0, w0, s0 = c["problems"][0]
+    cost_intro = (f"What you pay in {nm} depends on the pest, the size of the property and how far the problem has spread. "
+                  f"The table follows the problems {nm} homes call about most, starting with {lc(p0)}.")
+    cost_html = (f'<section class="cost-box"><h2>What pest control costs in {nm}</h2><p>{cost_intro}</p>'
+                 f'<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Service</th><th>Typical cost</th><th>Most needed in {nm} for</th></tr></thead><tbody>{crow}</tbody></table></div>'
+                 f'<p class="note">{COST_SOURCES}</p>'
+                 + (f'<p>Before you hire, ask any {nm} company for its {sname} license number and proof of insurance. '
+                    f'Our <a href="/locations/{sslug}/">{sname} pest control guide</a> explains which agency issues licenses and how to check one.</p>' if law else '') + '</section>')
+    cost_faq = (f"How much does pest control cost in {nm}?",
+                f"A one-time general treatment usually runs $100 to $600 nationally, and quarterly plans run about $100 to $300 per visit. "
+                f"For {lc(p0)}, one of the most common problems in {nm}, expect roughly {COSTS[s0][0]} for {COSTS[s0][1]}. "
+                f"Many providers inspect for free, so it's worth comparing two or three local quotes.")
+    lic_faq = (f"How do I check that a pest control company in {nm} is licensed?",
+               law + f" A licensed {nm} provider should give you the number without hesitation, along with proof of insurance.") if law else None
+    faqs = c["faqs"] + c.get("faqs2", FAQS2.get(key, [])) + [cover]
     near_items = [nlink(r) for r in near_local] + c.get("nearby", [])
     near_txt = (", ".join(near_items[:-1]) + " and " + near_items[-1]) if len(near_items) > 1 else (near_items[0] if near_items else "")
     linked = {(r["name"], r["state"]) for r in near_local}
@@ -196,6 +222,7 @@ def city_page(key, row, allrows):
 <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Season</th><th>What {nm} homeowners usually see</th></tr></thead><tbody>{seasons}</tbody></table></div>
 <h2>Pest control tips for {nm} residents</h2>
 <ul class="checklist">{tips}</ul>
+{cost_html}
 {S.faq_html(faqs, f"Pest control in {nm}: common questions")}
 <h2>Pest control services in {nm}</h2>
 <p>Licensed {sname} providers serving {nm} handle every service below, from one-time visits to year-round plans.</p>

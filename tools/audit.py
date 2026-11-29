@@ -166,7 +166,7 @@ def uniqueness(prefix="/locations/", n=5, exclude_tables=False):
         url = os.path.relpath(dp, os.path.join(ROOT, "locations"))
         p = os.path.join(dp, "index.html")
         s = open(p).read()
-        s = re.sub(r'<(article|aside|section) class="(card svc-card|cta-box|callband)[^"]*".*?</\1>', " ", s, flags=re.S)
+        s = re.sub(r'<(article|aside|section) class="(card svc-card|cta-box|callband|cost-box)[^"]*".*?</\1>', " ", s, flags=re.S)
         m = re.search(r'<main.*?</main>', s, flags=re.S)
         txt = re.sub(r"<[^>]+>", " ", m.group(0)).lower()
         w = re.findall(r"[a-z0-9']+", txt)
