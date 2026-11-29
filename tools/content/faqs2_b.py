@@ -142,8 +142,8 @@ FAQS2_B = {
     ("Tacoma", "WA"): [
         ("Do Tacoma homes get mice in winter?",
          "Yes. Mice move into crawlspaces, garages and basements during the wet season. Seal gaps around pipes, vents and garage doors, store food sealed and trap along walls where you see droppings."),
-        ("Are spiders common in Tacoma homes?",
-         "Yes, especially in late summer and fall, when large house spiders wander indoors. Most are harmless. Seal gaps around doors and windows, reduce clutter and vacuum webs, and ask about a perimeter treatment if numbers are high."),
+        ('Do Tacoma homes get moisture ants?',
+         'Yes. Moisture ants are small yellowish ants that nest in wood softened by leaks and rot, often under bathrooms, around windows and in crawlspace sills. Seeing them is a sign of a moisture problem, so fix the leak and replace damaged wood along with treating the ants.'),
     ],
     ("Boise City", "ID"): [
         ("Do Boise homes get bed bugs?",
@@ -224,16 +224,16 @@ FAQS2_B = {
          "Yes. Paper wasps and yellow jackets nest under eaves, decks and in the ground from spring through fall. Yellow jacket colonies get most aggressive in late summer. Call a professional for nests in walls, the ground or high places."),
     ],
     ("Wichita", "KS"): [
-        ("Do Wichita homes get bed bugs?",
-         "Yes. Bed bugs turn up in apartments, hotels and homes across Wichita, usually after travel or used furniture. Check mattress seams for small dark spots, and treat early, since one room costs far less than a whole house."),
+        ('Are mosquitoes bad along the Arkansas River in Wichita?',
+         "They can be. The Arkansas and Little Arkansas rivers, Chisholm Creek and the city's drainage ditches and ponds breed mosquitoes from late spring into fall, and West Nile virus shows up in Kansas most summers. Dump standing water weekly and use repellent at dusk."),
         ("Why do I see so many crickets in Wichita?",
          "Field crickets swarm lights and garages in late summer and fall across Kansas. Switch outdoor lights to yellow bulbs, seal gaps under doors and garage seals, and keep grass trimmed near the foundation."),
     ],
     ("Madison", "WI"): [
         ("Do Madison homes get mice?",
          "Yes. Older homes on the isthmus and near campus have gaps around pipes and stone foundations, and mice move in as nights turn cold. Seal openings, keep food sealed and trap along walls in fall."),
-        ("Do Madison homes get termites?",
-         "Eastern subterranean termites are found in southern Wisconsin, though they're less common than in warmer states. Look for mud tubes on basement walls, and have any winged insects that appear indoors identified."),
+        ('Do Madison homes get bats?',
+         'Yes. Big brown bats roost in attics and wall voids, especially in older homes on the isthmus and near the lakes. Bats are protected and must be excluded with one-way devices, timed outside the summer pup season. Never handle a bat.'),
     ],
     ("Des Moines", "IA"): [
         ("Are ticks a problem in Des Moines?",
@@ -250,24 +250,24 @@ FAQS2_B = {
     ("Knoxville", "TN"): [
         ("Are ticks a problem in Knoxville?",
          "Yes. Ticks live in the wooded ridges, greenways and parks around Knoxville, including the Urban Wilderness. Lone star and American dog ticks are common in East Tennessee. Check yourself and pets after time outdoors."),
-        ("Do Knoxville homes get carpenter bees?",
-         "Yes. Carpenter bees drill round holes in porches, decks and eaves every spring. Painting or staining bare wood helps, and holes should be treated and sealed so bees don't reuse them."),
+        ('Do Knoxville homes get stink bugs?',
+         'Yes. Brown marmorated stink bugs are well established in East Tennessee and cluster on sunny walls in fall before slipping into attics and wall voids. Seal gaps around windows, siding and vents before September, and vacuum any that get in.'),
     ],
     ("Chattanooga", "TN"): [
         ("Are there bed bugs in Chattanooga?",
          "Yes. Bed bugs turn up in apartments, hotels and homes, including near UTC and in short-term rentals. Check mattress seams and luggage after travel, and treat early, before they spread."),
-        ("Do Chattanooga homes get carpenter bees?",
-         "Yes. Carpenter bees drill holes in porches, decks and eaves every spring across the Tennessee Valley. Painting or staining bare wood helps, and holes should be treated and sealed."),
+        ('Do Chattanooga homes on Lookout and Signal mountains get more wildlife?',
+         'Usually. Homes on the wooded ridges see more raccoons, squirrels, opossums, skunks and bats in attics and under decks. Trim branches back from the roof, cap chimneys and seal gaps with heavy mesh, and have animals already inside removed by a wildlife professional.'),
     ],
     ("Greensboro", "NC"): [
         ("Are ticks common in Greensboro?",
          "Yes. Ticks live in the wooded parks, greenways and lake trails around Greensboro. Lone star and American dog ticks are common in North Carolina. Keep grass short, clear brush along yard edges and check people and pets after time outdoors."),
-        ("Do Greensboro homes get carpenter bees?",
-         "Yes. Carpenter bees drill round holes in porches, decks and eaves every spring across the Piedmont. Painting or staining bare wood helps, and holes should be treated and sealed."),
+        ('Are spotted lanternflies in Greensboro?',
+         "Yes. North Carolina's first established population was found in 2022 near Kernersville, on the Forsyth-Guilford line, and Guilford County is one of the counties where the state says they're established. Kill adults, scrape egg masses and report sightings to the N.C. Department of Agriculture."),
     ],
     ("Durham", "NC"): [
-        ("Do Durham homes get carpenter bees?",
-         "Yes. Carpenter bees drill holes in porches, decks and eaves every spring, and older mill houses with exposed wood are a favorite. Painting or staining bare wood helps, and holes should be treated and sealed."),
+        ('Do Durham homes get bed bugs?',
+         'Bed bugs turn up in apartments and rentals near Duke and NCCU and in homes after travel. Check mattress seams and used furniture before bringing it inside, and treat early. In rentals, tell your landlord in writing.'),
         ("Do Durham homes get mice in winter?",
          "Yes. Cold weather pushes mice into crawlspaces, attics and garages. Seal gaps around pipes, vents and foundation vents with steel wool or metal mesh, and store food sealed."),
     ],
@@ -298,7 +298,7 @@ FAQS2_B = {
     ("Cape Coral", "FL"): [
         ("Are there rats in Cape Coral?",
          "Yes. Roof rats live in palms, fruit trees and attics across Southwest Florida, and canals give them easy access to yards and docks. Trim palms and trees away from the roof, pick up fallen fruit and seal gaps at the roofline."),
-        ("Do Cape Coral homes get bed bugs?",
-         "Yes. Seasonal residents, vacation rentals and visitors make bed bugs a regular call. Check mattress seams and luggage after stays, and treat early. Rental owners often ask cleaners to check beds between guests."),
+        ('Do Cape Coral homes get iguanas?',
+         'Green iguanas have spread along canals in Southwest Florida, digging burrows in seawalls and eating landscape plants. Under Florida rules they can be removed on your own property, and a wildlife professional can trap them humanely.'),
     ],
 }

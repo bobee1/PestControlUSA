@@ -234,7 +234,10 @@ Every build step is logged here: what was done before, what is being done now, a
 | 51.2 | Done | Quality pass 3: FAQs | Live | 2 hand-written FAQs for the 40 cities from batches 10–13 (content/faqs2_c.py); 135 of 464 cities now have 6 FAQs |
 | 52.1 | Done | City pages batch 48 | Live | Largo, Pine Hills and The Villages FL; Redwood City and Mountain View CA (content/cities_b48.py), each with 5 FAQs |
 | 52.2 | Done | Quality pass 4: FAQs | Live | 2 hand-written FAQs for the 40 cities from batches 14–17 (content/faqs2_d.py); 7 repeated carpenter-bee answers caught by the duplicate check and rewritten per city (incl. NC lanternfly first found in Kernersville, June 2022); 180 of 469 cities now have 6 FAQs |
-| 53 | Next | City pages batch 49 + quality pass 5 | Coming | 5 new cities from the 25k+ list plus hand-written FAQs for batches 18–21 |
+| 53.1 | Done | City pages batch 49 | Live | Folsom CA, Lake Charles LA, Gastonia NC, New Rochelle NY, Alhambra CA (content/cities_b49.py), each with 5 FAQs; Lake Charles uses the 1967 Calcasieu River Formosan colony study and Hurricanes Laura/Delta |
+| 53.2 | Done | Quality pass 5: FAQs | Live | 2 hand-written FAQs for the 40 cities from batches 18–21 (content/faqs2_e.py); 220 of 474 cities now have 6 FAQs |
+| 53.3 | Done | FAQ near-duplicate sweep | Live | New tools/neardup.py (4-word shingles, >70% overlap) found 50 near-identical answers across all 420 extra FAQs; all rewritten with city-specific topics; 0 remain |
+| 54 | Next | City pages batch 50 + quality pass 6 | Coming | Warner Robins GA plus the next 4 cities by population, and hand-written FAQs for batches 22–25 |
 | 10+ | Later | Remaining city batches | Planned | Until all 1,866 places are live |
 | 4+ | Later | Blog | Planned | Per Blog Post Criteria doc |
 

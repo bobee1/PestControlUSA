@@ -2,8 +2,8 @@
 
 FAQS2_D = {
     ("Fort Wayne", "IN"): [
-        ("Do Fort Wayne homes get bed bugs?",
-         "Yes. Bed bugs turn up in apartments, hotels and homes across Fort Wayne, usually after travel or used furniture. Check mattress seams and headboards for small dark spots and treat early, since one room costs far less than a whole house."),
+        ('Do Fort Wayne homes get carpenter ants?',
+         'Yes. Carpenter ants nest in damp or decayed wood around windows, porches and roof edges, and large black ants indoors in spring often mean a nest nearby. Fix leaks and rot, trim branches off the roof and have the nest found and treated.'),
         ("Why do I see so many spiders in my Fort Wayne basement?",
          "Damp basements in older homes give cellar and house spiders humidity and a steady supply of insects. Most are harmless. A dehumidifier, sealed window wells and less clutter on the floor bring their numbers down."),
     ],
@@ -16,8 +16,8 @@ FAQS2_D = {
     ("Akron", "OH"): [
         ("Are ticks a problem around Akron?",
          "Ticks live in the woods and trails of the Cuyahoga Valley, Summit Metro Parks and wooded yards across the city. Deer ticks have become more common in Ohio. Check people and pets after hikes and keep yard edges mowed."),
-        ("Do Akron homes get stink bugs?",
-         "Yes. Brown marmorated stink bugs cluster on sunny walls in fall and squeeze in through gaps around windows and siding. Seal gaps before September and vacuum any that get inside."),
+        ('Do Akron homes get bats?',
+         'Yes. Big brown bats roost in attics and wall voids in older homes in neighborhoods like Highland Square. Bats are protected and must be excluded with one-way devices, timed outside the summer pup season.'),
     ],
     ("Grand Rapids", "MI"): [
         ("Do Grand Rapids homes get termites?",
@@ -70,14 +70,14 @@ FAQS2_D = {
     ("Rochester", "NY"): [
         ("Are ticks a problem around Rochester, NY?",
          "Deer ticks have spread through the Finger Lakes region and Monroe County, and they live in wooded parks like Durand Eastman and Mendon Ponds. Check people and pets after time outdoors."),
-        ("Do Rochester homes get termites?",
-         "Eastern subterranean termites live in Western New York, though they're less common than in warmer states. They attack wood touching soil, like porch posts and sills. Have winged insects identified in spring."),
+        ('Do Rochester homes get carpenter ants after ice dams?',
+         'Often. Ice dams push water under shingles and into walls, and the damp framing draws carpenter ants by spring. Fix roof and gutter problems, replace soft wood and have the nest found and treated if large black ants show up indoors.'),
     ],
     ("Syracuse", "NY"): [
         ("Do Syracuse homes get cluster flies?",
          "Yes. Cluster flies lay eggs in lawns, and adults crawl into attics and wall voids in fall, then show up at sunny windows on warm winter days. Seal gaps around siding and windows in late summer, and vacuum the ones that get in."),
-        ("Are ticks a problem around Syracuse?",
-         "Deer ticks have spread across Central New York, and they live in wooded parks and trails. Check people and pets after time outdoors and keep grass short where yards meet the woods."),
+        ('Do Syracuse homes get mice in winter?',
+         'Yes. Long, snowy winters push mice into basements, walls and garages, and older homes have many gaps around pipes and stone foundations. Seal openings with steel wool or sealant, store food sealed and trap along basement walls.'),
     ],
     ("Yonkers", "NY"): [
         ("Are ticks a problem in Yonkers?",
@@ -88,8 +88,8 @@ FAQS2_D = {
     ("Worcester", "MA"): [
         ("Do Worcester homes get termites?",
          "Yes. Eastern subterranean termites live in Central Massachusetts and attack wood touching soil, such as porch posts, sills and basement framing. Swarms often appear indoors in spring."),
-        ("Do Worcester homes get bats?",
-         "Big brown bats roost in attics and wall voids in triple-deckers and older homes. Bats are protected, so they must be excluded with one-way devices, not killed, and exclusion should avoid summer while pups can't fly."),
+        ('Do Worcester triple-deckers get bed bugs?',
+         'They can. Bed bugs spread between units through shared walls, stairwells and on furniture. In buildings with two or more units, Massachusetts makes the owner responsible for pest control, so report signs to your landlord in writing.'),
     ],
     ("Springfield", "MA"): [
         ("Do Springfield homes get termites?",
@@ -100,14 +100,14 @@ FAQS2_D = {
     ("Hartford", "CT"): [
         ("Are spotted lanternflies in Hartford?",
          "Yes. Spotted lanternflies were first found in Connecticut in 2020 and have since spread across the state, including downtown Hartford. Kill adults, scrape egg masses and check vehicles before driving to other areas."),
-        ("Do Hartford homes get bats?",
-         "Big brown bats roost in attics and wall voids in older multi-family homes. Bats are protected, so they must be excluded with one-way devices, not killed, and exclusion should avoid summer while pups can't fly."),
+        ('Do Hartford homes get termites?',
+         'Yes. Eastern subterranean termites live in Connecticut and attack sills, porches and basement framing in older multi-family homes. Have any winged insects that appear indoors in spring identified, and look for mud tubes on foundation walls.'),
     ],
     ("New Haven", "CT"): [
         ("Are spotted lanternflies in New Haven?",
          "Yes. Spotted lanternflies are widespread in New Haven County, one of the most heavily infested areas in Connecticut. Kill adults, scrape egg masses off trees and cars, and check vehicles before driving elsewhere."),
-        ("Do New Haven homes get termites?",
-         "Yes. Eastern subterranean termites live in coastal Connecticut and attack sills, porches and basement framing in older homes. Have any winged insects that appear indoors in spring identified."),
+        ('Why are rats common in parts of New Haven?',
+         'Dense older neighborhoods, restaurants, alleys, backyard compost and construction give Norway rats food and places to burrow, especially around downtown, Wooster Square and Fair Haven. Store trash in sealed bins, fill burrows and seal gaps low on foundations.'),
     ],
     ("Bridgeport", "CT"): [
         ("Are spotted lanternflies in Bridgeport?",
@@ -122,8 +122,8 @@ FAQS2_D = {
          "Yes. Pennsylvania has some of the highest Lyme disease case counts in the country, and deer ticks live on South Mountain and in parks along the Little Lehigh. Check people and pets after time outdoors."),
     ],
     ("Columbia", "SC"): [
-        ("Do Columbia homes get carpenter bees?",
-         "Yes. Carpenter bees drill round holes in porches, decks and eaves every spring across the Midlands. Painting or staining bare wood helps, and holes should be treated and sealed so bees don't reuse them."),
+        ('Do Columbia homes get roof rats?',
+         'Yes. Roof rats climb oaks, pines and power lines into attics in older neighborhoods like Shandon and Forest Hills. Trim branches back from the roof, seal gaps at the roofline and keep pet food and birdseed sealed.'),
         ("Are ticks common in Columbia?",
          "Yes. Ticks live in the wooded areas, river trails and parks around Columbia, including along the Congaree and Saluda rivers. Lone star ticks are common in South Carolina. Check people and pets after time outdoors."),
     ],
@@ -170,8 +170,8 @@ FAQS2_D = {
          "Yes. Carpenter bees drill holes in porches, eaves and decks every spring, especially in older neighborhoods like Belhaven and Fondren. Paint or stain bare wood and have holes treated and sealed."),
     ],
     ("Little Rock", "AR"): [
-        ("Do Little Rock homes get carpenter bees?",
-         "Yes. Carpenter bees drill holes in porches, eaves and decks every spring, and older wood homes in the Quapaw Quarter and the Heights are favorites. Paint or stain bare wood and have holes treated and sealed."),
+        ('Do Little Rock homes get stink bugs?',
+         'Brown marmorated stink bugs have spread into Arkansas, and they gather on sunny walls in fall before moving inside. Seal gaps around windows and siding before September and vacuum any that get in.'),
         ("Are mosquitoes a problem in Little Rock?",
          "Yes. The Arkansas River, creeks and backyard containers breed mosquitoes from spring through fall, including daytime-biting Asian tiger mosquitoes. Dump standing water weekly and use repellent."),
     ],
@@ -200,14 +200,14 @@ FAQS2_D = {
          "Bed bugs turn up in apartments and homes, often after military and shipyard-related moves. Inspect mattresses and furniture after a move, and treat early before they spread."),
     ],
     ("Hampton", "VA"): [
-        ("Are ticks common in Hampton?",
-         "Yes. Ticks live in grassy and wooded areas, including around Sandy Bottom Nature Park and marsh edges. Lone star ticks are common in coastal Virginia. Keep grass short and check people and pets after time outdoors."),
+        ('Do Hampton homes get no-see-ums?',
+         'Yes, near the salt marshes in Grandview, Fox Hill and along the Back River. These tiny biting midges bite at dawn and dusk. Fine-mesh screens, porch fans and repellent help more than yard sprays.'),
         ("Do Hampton homes get bed bugs?",
          "Bed bugs turn up in apartments and homes, often after military moves to and from Langley. Inspect mattresses and furniture after a move and treat early."),
     ],
     ("Cary", "NC"): [
-        ("Do Cary homes get carpenter bees?",
-         "Yes. Carpenter bees drill holes in porches, decks and fascia every spring. Painting or staining bare wood helps, and holes should be treated and sealed so bees don't reuse them."),
+        ('Do Cary homes get stink bugs?',
+         'Yes. Brown marmorated stink bugs gather on sunny walls in fall across the Triangle and slip in through gaps around windows, siding and attic vents. Seal gaps before September and vacuum those that get inside.'),
         ("Do new Cary homes get mice?",
          "Often. Construction and cleared land push mice toward new subdivisions, and gaps around utility lines and garage doors let them in. Seal openings, store food sealed and trap along garage walls."),
     ],
