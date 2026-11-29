@@ -3,18 +3,19 @@
 **Site:** PestHalt · nationwide pest control referral site · target domain **pesthalt.us** (not yet purchased)
 **Repo:** github.com/bobee1/PestControlUSA · **Owner/operator:** Anjam Javed
 **Phone (temporary):** (800) 555-0199 → replace with the real toll-free number before launch
-**Last updated:** 2026-11-28 (Build 59)
+**Last updated:** 2026-11-28 (Build 60)
 
-## Previous step — Build 59: batch 55 + quality pass 11 + top-up ✅
-- New: Pasco WA, Milpitas CA, Carmichael CA, Chino Hills CA, Flower Mound TX.
-- 2 hand-written FAQs for the 40 batch 42–45 cities; 0 look-alikes.
-- New extra sections lifted South Jordan, Grand Rapids and Rancho Cordova to about 67%.
-- 580 pages (504 city). 459 cities have 6 FAQs. Uniqueness average 72%, lowest 63% (Lansing). Audit: 0 issues.
+## Previous step — Build 60: batch 56 + final FAQ pass + top-up ✅
+- New: Pleasanton CA, Cedar Park TX, Bellflower CA, Loveland CO, Racine WI.
+- Extra hand-written FAQs for the last 10 cities (batch 46): FAQ pass complete, all 509 city pages covered.
+- Fixed an outdated mosquito district name on the Norwalk and South Gate pages.
+- New extra sections lifted Lansing, Aurora CO and Springfield MO to 66–67%.
+- 585 pages (509 city). Uniqueness average 72%, lowest 63.5% (Lehi). Audit: 0 issues.
 
-## Next step — Build 60
-- Next 5 cities by population (Pleasanton CA, Cedar Park TX, Bellflower CA, Loveland CO, Racine WI).
-- Hand-written FAQs for batch 46–49 cities.
-- Extra local sections for Lansing, Aurora CO and Springfield MO.
+## Next step — Build 61
+- Next 5 cities by population (Hammond IN, Woodbury MN, Alameda CA, Wyoming MI, Rapid City SD).
+- Extra local sections for Lehi, Boynton Beach and Sioux Falls.
+- With the FAQ pass done, consider resuming larger city batches or starting the blog (read the blog rules doc first).
 
 ## Later builds
 - Remaining city batches until all 1,866 places are live; then towns under 25,000 if wanted.

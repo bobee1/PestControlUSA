@@ -11,7 +11,7 @@ FAQS2_J = {
         ("Why are roaches coming out of my Norwalk storm drain?",
          "Oriental and American cockroaches live in sewers and storm drains and come up through floor drains and cracked lines in warm months. Keep drain covers in place, run water in unused drains and seal cracks near the slab."),
         ("Do homes near the San Gabriel River get mosquitoes?",
-         "Yes. Neighborhoods along the San Gabriel River channel and Norwalk's parks see mosquitoes, and daytime biters breed in backyard containers. The Southeast Mosquito Abatement District handles public control in the area."),
+         "Yes. Neighborhoods along the San Gabriel River channel and Norwalk's parks see mosquitoes, and daytime biters breed in backyard containers. The Greater Los Angeles County Vector Control District handles public control in the area."),
     ],
     ("Hesperia", "CA"): [
         ("Why do I get mice when the Hesperia wind picks up?",
@@ -197,7 +197,7 @@ FAQS2_J = {
         ("Do South Gate homes near the Los Angeles River get rats?",
          "Homes along the Los Angeles River and Rio Hondo channels, and near the rail lines, see Norway rats moving from the channel banks into yards and garages. Keep trash lidded, store pet food indoors and seal foundation and vent gaps."),
         ("Who handles mosquitoes in South Gate?",
-         "The Southeast Mosquito Abatement District covers South Gate. Daytime-biting Aedes mosquitoes breed in tiny amounts of water in yards, so dump plant saucers, buckets and tires weekly and report neglected pools to the district."),
+         "The Greater Los Angeles County Vector Control District covers South Gate. Daytime-biting Aedes mosquitoes breed in tiny amounts of water in yards, so dump plant saucers, buckets and tires weekly and report neglected pools to the district."),
     ],
     ("Santa Monica", "CA"): [
         ("Do Santa Monica homes near the pier and beach get rats?",

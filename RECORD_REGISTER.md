@@ -251,7 +251,10 @@ Every build step is logged here: what was done before, what is being done now, a
 | 59.1 | Done | City pages batch 55 | Done | Pasco WA, Milpitas CA, Carmichael CA (unincorporated CDP), Chino Hills CA, Flower Mound TX |
 | 59.2 | Done | Quality pass 11 | Done | faqs2_k.py: 2 hand-written FAQs for the 40 batch 42–45 cities; thin first-draft answers rewritten before publishing; 0 near-duplicates. 459 cities now have 6 FAQs |
 | 59.3 | Done | Low-uniqueness top-up | Done | extras.py: South Jordan (gophers, skunks, former Kennecott land) 62→67%, Grand Rapids (Grand River hatches, downtown rats) 62→67%, Rancho Cordova (Mather vernal pools, wildlife) 63→67% |
-| 60 | Next | City pages batch 56 + quality pass 12 + top-up | Coming | Pleasanton CA, Cedar Park TX, Bellflower CA, Loveland CO, Racine WI; FAQs for batches 46–49; extra sections for Lansing, Aurora CO, Springfield MO (63%) |
+| 60.1 | Done | City pages batch 56 | Done | Pleasanton CA, Cedar Park TX, Bellflower CA, Loveland CO, Racine WI |
+| 60.2 | Done | Quality pass 12 (final) | Done | faqs2_l.py: 2 hand-written FAQs for the 10 batch-46 cities. All 509 city pages now have extra FAQs. Fixed outdated "Southeast Mosquito Abatement District" (renamed Greater Los Angeles County Vector Control District in 1994) on Norwalk and South Gate |
+| 60.3 | Done | Low-uniqueness top-up | Done | extras.py: Lansing (rivers) 63→67%, Aurora CO (prairie dogs, plague fleas) 63→67%, Springfield MO (student rentals) 63→66% |
+| 61 | Next | City pages batch 57 + top-up | Coming | Hammond IN, Woodbury MN, Alameda CA, Wyoming MI, Rapid City SD; extra sections for Lehi, Boynton Beach, Sioux Falls (64%) |
 | 10+ | Later | Remaining city batches | Planned | Until all 1,866 places are live |
 | 4+ | Later | Blog | Planned | Per Blog Post Criteria doc |
 
