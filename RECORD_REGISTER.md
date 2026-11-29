@@ -254,7 +254,9 @@ Every build step is logged here: what was done before, what is being done now, a
 | 60.1 | Done | City pages batch 56 | Done | Pleasanton CA, Cedar Park TX, Bellflower CA, Loveland CO, Racine WI |
 | 60.2 | Done | Quality pass 12 (final) | Done | faqs2_l.py: 2 hand-written FAQs for the 10 batch-46 cities. All 509 city pages now have extra FAQs. Fixed outdated "Southeast Mosquito Abatement District" (renamed Greater Los Angeles County Vector Control District in 1994) on Norwalk and South Gate |
 | 60.3 | Done | Low-uniqueness top-up | Done | extras.py: Lansing (rivers) 63→67%, Aurora CO (prairie dogs, plague fleas) 63→67%, Springfield MO (student rentals) 63→66% |
-| 61 | Next | City pages batch 57 + top-up | Coming | Hammond IN, Woodbury MN, Alameda CA, Wyoming MI, Rapid City SD; extra sections for Lehi, Boynton Beach, Sioux Falls (64%) |
+| 61.1 | Done | City pages batch 57 | Done | Hammond IN, Woodbury MN, Alameda CA, Wyoming MI, Rapid City SD |
+| 61.2 | Done | Low-uniqueness top-up | Done | extras.py: Lehi (foothill wildlife) 63.5→67%, Boynton Beach (hurricane damage and pests) 64→68%, Sioux Falls (emerald ash borer, confirmed 2018) 64→69% |
+| 62 | Next | City pages batch 58 + top-up | Coming | Schaumburg IL, Castle Rock CO, Evanston IL, Doral FL, Cheektowaga NY; extra sections for the Wyoming and Oklahoma state pages and Sparks NV (63–64%) |
 | 10+ | Later | Remaining city batches | Planned | Until all 1,866 places are live |
 | 4+ | Later | Blog | Planned | Per Blog Post Criteria doc |
 

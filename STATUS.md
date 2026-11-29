@@ -3,19 +3,17 @@
 **Site:** PestHalt · nationwide pest control referral site · target domain **pesthalt.us** (not yet purchased)
 **Repo:** github.com/bobee1/PestControlUSA · **Owner/operator:** Anjam Javed
 **Phone (temporary):** (800) 555-0199 → replace with the real toll-free number before launch
-**Last updated:** 2026-11-28 (Build 60)
+**Last updated:** 2026-11-28 (Build 61)
 
-## Previous step — Build 60: batch 56 + final FAQ pass + top-up ✅
-- New: Pleasanton CA, Cedar Park TX, Bellflower CA, Loveland CO, Racine WI.
-- Extra hand-written FAQs for the last 10 cities (batch 46): FAQ pass complete, all 509 city pages covered.
-- Fixed an outdated mosquito district name on the Norwalk and South Gate pages.
-- New extra sections lifted Lansing, Aurora CO and Springfield MO to 66–67%.
-- 585 pages (509 city). Uniqueness average 72%, lowest 63.5% (Lehi). Audit: 0 issues.
+## Previous step — Build 61: batch 57 + top-up ✅
+- New: Hammond IN, Woodbury MN, Alameda CA, Wyoming MI, Rapid City SD.
+- New extra sections lifted Lehi, Boynton Beach and Sioux Falls to 67–69%.
+- 590 pages (514 city). Uniqueness average 72%, lowest 63.4% (Wyoming state page). Audit: 0 issues.
 
-## Next step — Build 61
-- Next 5 cities by population (Hammond IN, Woodbury MN, Alameda CA, Wyoming MI, Rapid City SD).
-- Extra local sections for Lehi, Boynton Beach and Sioux Falls.
-- With the FAQ pass done, consider resuming larger city batches or starting the blog (read the blog rules doc first).
+## Next step — Build 62
+- Next 5 cities by population (Schaumburg IL, Castle Rock CO, Evanston IL, Doral FL, Cheektowaga NY).
+- Extra sections for the Wyoming and Oklahoma state pages and Sparks NV.
+- Open question for the owner: larger city batches (about 10 per build) or start the blog.
 
 ## Later builds
 - Remaining city batches until all 1,866 places are live; then towns under 25,000 if wanted.

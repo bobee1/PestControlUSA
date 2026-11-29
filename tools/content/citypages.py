@@ -116,6 +116,8 @@ from content.cities_b55 import CITIES_B55
 CITIES.update(CITIES_B55)
 from content.cities_b56 import CITIES_B56
 CITIES.update(CITIES_B56)
+from content.cities_b57 import CITIES_B57
+CITIES.update(CITIES_B57)
 
 WIKI_CITY = {"Houston": "Houston", "San Antonio": "San_Antonio", "Dallas": "Dallas", "Austin": "Austin,_Texas",
              "Fort Worth": "Fort_Worth,_Texas", "Jacksonville": "Jacksonville,_Florida", "Miami": "Miami",
