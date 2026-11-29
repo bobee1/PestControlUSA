@@ -237,7 +237,9 @@ Every build step is logged here: what was done before, what is being done now, a
 | 53.1 | Done | City pages batch 49 | Live | Folsom CA, Lake Charles LA, Gastonia NC, New Rochelle NY, Alhambra CA (content/cities_b49.py), each with 5 FAQs; Lake Charles uses the 1967 Calcasieu River Formosan colony study and Hurricanes Laura/Delta |
 | 53.2 | Done | Quality pass 5: FAQs | Live | 2 hand-written FAQs for the 40 cities from batches 18–21 (content/faqs2_e.py); 220 of 474 cities now have 6 FAQs |
 | 53.3 | Done | FAQ near-duplicate sweep | Live | New tools/neardup.py (4-word shingles, >70% overlap) found 50 near-identical answers across all 420 extra FAQs; all rewritten with city-specific topics; 0 remain |
-| 54 | Next | City pages batch 50 + quality pass 6 | Coming | Warner Robins GA plus the next 4 cities by population, and hand-written FAQs for batches 22–25 |
+| 54.1 | Done | City pages batch 50 | Live | Warner Robins GA, Miami Beach FL, Lehi UT, Flint MI, Homestead FL (content/cities_b50.py), each with 5 FAQs; Miami Beach iguana contractors and Flint rodent/demolition program from city sources |
+| 54.2 | Done | Quality pass 6: FAQs | Live | 2 hand-written FAQs for the 40 cities from batches 22–25 (content/faqs2_f.py); neardup.py caught 20 look-alike answers before publish, all rewritten; 260 of 479 cities now have 6 FAQs |
+| 55 | Next | City pages batch 51 + quality pass 7 | Coming | Rancho Cordova CA plus the next 4 cities by population, and hand-written FAQs for batches 26–29 |
 | 10+ | Later | Remaining city batches | Planned | Until all 1,866 places are live |
 | 4+ | Later | Blog | Planned | Per Blog Post Criteria doc |
 
