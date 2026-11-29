@@ -274,8 +274,8 @@ FAQS2_B = {
     ("Winston-Salem", "NC"): [
         ("Are ticks common in Winston-Salem?",
          "Yes. Ticks live in the wooded parks, greenways and yards around the city. Lone star and American dog ticks are common in the Piedmont. Keep grass short, clear brush along yard edges and check people and pets after time outdoors."),
-        ("Do Winston-Salem homes get carpenter bees?",
-         "Yes. Carpenter bees drill holes in porches, decks and eaves every spring. Painting or staining bare wood helps, and holes should be treated and sealed so bees don't reuse them."),
+        ('Are spotted lanternflies in Winston-Salem?',
+         "Yes. North Carolina's first established population of spotted lanternflies was found in June 2022 in Kernersville, just east of Winston-Salem in Forsyth County, and they have since spread along the I-40 and I-85 corridors. Kill adults, scrape egg masses off trees and cars, and report sightings to the N.C. Department of Agriculture."),
     ],
     ("Norfolk", "VA"): [
         ("Who controls mosquitoes in Norfolk?",
@@ -286,8 +286,8 @@ FAQS2_B = {
     ("Chesapeake", "VA"): [
         ("Are bed bugs in Chesapeake?",
          "Yes. Bed bugs turn up in apartments, hotels and homes across Hampton Roads, often after military moves or travel. Check mattress seams and luggage, and treat early, before they spread."),
-        ("Do Chesapeake homes get carpenter bees?",
-         "Yes. Carpenter bees drill holes in porches, decks and eaves every spring. Painting or staining bare wood helps, and holes should be treated and sealed."),
+        ('Why do big roaches come inside my Chesapeake home?',
+         'American and smokybrown cockroaches live in the swamps, woods, mulch and storm drains around Chesapeake, and they move into garages and kitchens after heavy rain or during hot spells. A perimeter treatment, door sweeps and thinner mulch near the foundation keep most of them out.'),
     ],
     ("Tallahassee", "FL"): [
         ("Are ticks common in Tallahassee?",
