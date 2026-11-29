@@ -248,7 +248,10 @@ Every build step is logged here: what was done before, what is being done now, a
 | 58.1 | Done | City pages batch 54 | Done | Georgetown TX, Bloomington IN, Auburn AL, Bloomington IL, Kendall FL (unincorporated Miami-Dade CDP; hoods use landmarks and corridors, no separate CDPs) |
 | 58.2 | Done | Quality pass 10 | Done | faqs2_j.py: 2 hand-written FAQs for the 40 batch 38–41 cities; 1 near-duplicate rewritten (Nashua). 419 cities now have 6 FAQs |
 | 58.3 | Done | Low-uniqueness top-up | Done | content/extras.py + `extra` sections in city_page(): Alhambra (citrus psyllid/HLB) 61→66%, Springfield IL (harvest, Lake Springfield) 62→65%, Nashua (mill buildings, Tree Streets) 62→71% |
-| 59 | Next | City pages batch 55 + quality pass 11 + top-up | Coming | Pasco WA, Milpitas CA, Carmichael CA, Chino Hills CA, Flower Mound TX; FAQs for batches 42–45; extra sections for South Jordan, Grand Rapids, Rancho Cordova (62–63%) |
+| 59.1 | Done | City pages batch 55 | Done | Pasco WA, Milpitas CA, Carmichael CA (unincorporated CDP), Chino Hills CA, Flower Mound TX |
+| 59.2 | Done | Quality pass 11 | Done | faqs2_k.py: 2 hand-written FAQs for the 40 batch 42–45 cities; thin first-draft answers rewritten before publishing; 0 near-duplicates. 459 cities now have 6 FAQs |
+| 59.3 | Done | Low-uniqueness top-up | Done | extras.py: South Jordan (gophers, skunks, former Kennecott land) 62→67%, Grand Rapids (Grand River hatches, downtown rats) 62→67%, Rancho Cordova (Mather vernal pools, wildlife) 63→67% |
+| 60 | Next | City pages batch 56 + quality pass 12 + top-up | Coming | ; FAQs for batches 46–49; extra sections for Lansing, Aurora CO, Springfield MO (63%) |
 | 10+ | Later | Remaining city batches | Planned | Until all 1,866 places are live |
 | 4+ | Later | Blog | Planned | Per Blog Post Criteria doc |
 

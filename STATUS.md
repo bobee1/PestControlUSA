@@ -3,18 +3,18 @@
 **Site:** PestHalt · nationwide pest control referral site · target domain **pesthalt.us** (not yet purchased)
 **Repo:** github.com/bobee1/PestControlUSA · **Owner/operator:** Anjam Javed
 **Phone (temporary):** (800) 555-0199 → replace with the real toll-free number before launch
-**Last updated:** 2026-11-28 (Build 58)
+**Last updated:** 2026-11-28 (Build 59)
 
-## Previous step — Build 58: batch 54 + quality pass 10 + top-up ✅
-- New: Georgetown TX, Bloomington IN, Auburn AL, Bloomington IL, Kendall FL.
-- 2 hand-written FAQs for the 40 batch 38–41 cities; 1 look-alike rewritten before publishing.
-- New `extra` local sections (content/extras.py) lifted Alhambra to 66%, Springfield IL to 65%, Nashua to 71%.
-- 575 pages (499 city). 419 cities have 6 FAQs. Uniqueness average 72%, lowest 62% (South Jordan, Grand Rapids). Audit: 0 issues.
+## Previous step — Build 59: batch 55 + quality pass 11 + top-up ✅
+- New: Pasco WA, Milpitas CA, Carmichael CA, Chino Hills CA, Flower Mound TX.
+- 2 hand-written FAQs for the 40 batch 42–45 cities; 0 look-alikes.
+- New extra sections lifted South Jordan, Grand Rapids and Rancho Cordova to about 67%.
+- 580 pages (504 city). 459 cities have 6 FAQs. Uniqueness average 72%, lowest 63% (Lansing). Audit: 0 issues.
 
-## Next step — Build 59
-- Next 5 cities by population (Pasco WA, Milpitas CA, Carmichael CA, Chino Hills CA, Flower Mound TX).
-- Hand-written FAQs for batch 42–45 cities.
-- Extra local sections for South Jordan, Grand Rapids and Rancho Cordova.
+## Next step — Build 60
+- Next 5 cities by population ().
+- Hand-written FAQs for batch 46–49 cities.
+- Extra local sections for Lansing, Aurora CO and Springfield MO.
 
 ## Later builds
 - Remaining city batches until all 1,866 places are live; then towns under 25,000 if wanted.
