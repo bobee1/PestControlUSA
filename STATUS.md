@@ -12,7 +12,7 @@
 - 580 pages (504 city). 459 cities have 6 FAQs. Uniqueness average 72%, lowest 63% (Lansing). Audit: 0 issues.
 
 ## Next step — Build 60
-- Next 5 cities by population ().
+- Next 5 cities by population (Pleasanton CA, Cedar Park TX, Bellflower CA, Loveland CO, Racine WI).
 - Hand-written FAQs for batch 46–49 cities.
 - Extra local sections for Lansing, Aurora CO and Springfield MO.
 
