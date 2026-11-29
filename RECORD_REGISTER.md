@@ -229,7 +229,8 @@ Every build step is logged here: what was done before, what is being done now, a
 | 49.1 | Done | Quality pass 1: cost section | Live | "What pest control costs in {city}" table on all 459 city pages, rows follow each city's problem services, national ranges from HomeGuide/HomeAdvisor 2025 (content/costs.py), license-check line linking the state guide |
 | 49.2 | Done | Quality pass 1: FAQs | Live | 2 new hand-written FAQs for the 40 cities from batches 1–4 (content/faqs2_a.py); those pages now have 6 FAQs |
 | 49.3 | Done | Quality pass 1: fact-check | Live | Sampled ~45 dated claims, 15 legal claims and 30 named agencies; checked Phoenix roof rats 2001, CT lanternfly 2020, Thomas Fire rebuild; no errors found |
-| 50 | Next | Quality pass 2 | Coming | Hand-written FAQs for batches 5–9 cities (about 50), then resume new cities at 5–8 per build: Longview TX, Cranston RI, Waldorf and Silver Spring MD, Layton UT, Largo, Pine Hills and The Villages FL, Redwood City and Mountain View CA |
+| 50 | Done | Quality pass 2: FAQs | Live | 2 new hand-written FAQs for the 50 cities from batches 5–9 (content/faqs2_b.py); 90 cities now have 6 FAQs. Fact fixes while writing: Norfolk mosquito control credited to the Norfolk Department of Public Health's Vector Control Division; Las Vegas roof rats dated to 1990 per Southern Nevada Health District. Checked: Baltimore City in Maryland lanternfly quarantine |
+| 51 | Next | City pages batch 47 + quality pass 3 | Coming | 5 new cities (Longview TX, Cranston RI, Waldorf MD, Silver Spring MD, Layton UT) plus hand-written FAQs for batches 10–13 |
 | 10+ | Later | Remaining city batches | Planned | Until all 1,866 places are live |
 | 4+ | Later | Blog | Planned | Per Blog Post Criteria doc |
 

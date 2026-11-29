@@ -170,7 +170,9 @@ def city_page(key, row, allrows):
              + (f", in ZIP codes {zip_text}" if zips and len(zips) <= 60 else (f", in all {len(zips)} ZIP codes from {zips[0]} to {zips[-1]}" if zips else "")) + ".")
     from content.statepages import STATE_TEXT
     law = STATE_TEXT.get(ab, {}).get("law", "")
-    from content.faqs2_a import FAQS2_A as FAQS2
+    from content.faqs2_a import FAQS2_A
+    from content.faqs2_b import FAQS2_B
+    FAQS2 = {**FAQS2_A, **FAQS2_B}
     from content.costs import COSTS, COST_SOURCES, lc
     seen, crow = [], ""
     for pname, where, svc in c["problems"]:
