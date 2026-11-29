@@ -243,7 +243,9 @@ Every build step is logged here: what was done before, what is being done now, a
 | 55.2 | Done | Quality pass 7: FAQs | Live | 2 hand-written FAQs for the 40 cities from batches 26–29 (content/faqs2_g.py); 12 look-alike answers caught by neardup.py and rewritten; 300 of 484 cities now have 6 FAQs |
 | 56.1 | Done | City pages batch 52 | Live | Lakewood CA, South Jordan UT, Pharr TX, Plymouth MN, Perris CA (content/cities_b52.py), each with 5 FAQs; Lakewood text reworked after it pulled Alhambra to 59.7% uniqueness (now 62%) |
 | 56.2 | Done | Quality pass 8: FAQs | Live | 2 hand-written FAQs for the 39 cities from batches 30–33 (content/faqs2_h.py); 24 look-alike answers caught by neardup.py and rewritten; 339 of 489 cities now have 6 FAQs |
-| 57 | Next | City pages batch 53 + quality pass 9 | Coming | Next 5 cities by population, and hand-written FAQs for batches 34–37 |
+| 57.1 | Done | City pages batch 53 | Live | Lynchburg VA, Jonesboro AR, Tustin CA, Upland CA, Napa CA (content/cities_b53.py), each with 5 FAQs; Upland HLB citrus rule and Jonesboro rice-field mosquito context from official sources |
+| 57.2 | Done | Quality pass 9: FAQs | Live | 2 hand-written FAQs for the 40 cities from batches 34–37 (content/faqs2_i.py); 16 look-alike answers caught by neardup.py and rewritten; 379 of 494 cities now have 6 FAQs |
+| 58 | Next | City pages batch 54 + quality pass 10 + low-uniqueness top-up | Coming | Next 5 cities, FAQs for batches 38–41, and fresh local sections for the 3 lowest-uniqueness pages (Alhambra 61%, Springfield IL 62%, Nashua 62%) |
 | 10+ | Later | Remaining city batches | Planned | Until all 1,866 places are live |
 | 4+ | Later | Blog | Planned | Per Blog Post Criteria doc |
 
