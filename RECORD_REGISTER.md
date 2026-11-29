@@ -239,7 +239,9 @@ Every build step is logged here: what was done before, what is being done now, a
 | 53.3 | Done | FAQ near-duplicate sweep | Live | New tools/neardup.py (4-word shingles, >70% overlap) found 50 near-identical answers across all 420 extra FAQs; all rewritten with city-specific topics; 0 remain |
 | 54.1 | Done | City pages batch 50 | Live | Warner Robins GA, Miami Beach FL, Lehi UT, Flint MI, Homestead FL (content/cities_b50.py), each with 5 FAQs; Miami Beach iguana contractors and Flint rodent/demolition program from city sources |
 | 54.2 | Done | Quality pass 6: FAQs | Live | 2 hand-written FAQs for the 40 cities from batches 22–25 (content/faqs2_f.py); neardup.py caught 20 look-alike answers before publish, all rewritten; 260 of 479 cities now have 6 FAQs |
-| 55 | Next | City pages batch 51 + quality pass 7 | Coming | Rancho Cordova CA plus the next 4 cities by population, and hand-written FAQs for batches 26–29 |
+| 55.1 | Done | City pages batch 51 | Live | Rancho Cordova CA, Frederick MD, Boynton Beach FL, Somerville MA, North Port FL (content/cities_b51.py), each with 5 FAQs; Somerville rodent program and North Port gopher tortoise rules from city sources |
+| 55.2 | Done | Quality pass 7: FAQs | Live | 2 hand-written FAQs for the 40 cities from batches 26–29 (content/faqs2_g.py); 12 look-alike answers caught by neardup.py and rewritten; 300 of 484 cities now have 6 FAQs |
+| 56 | Next | City pages batch 52 + quality pass 8 | Coming | Next 5 cities by population, and hand-written FAQs for batches 30–33 |
 | 10+ | Later | Remaining city batches | Planned | Until all 1,866 places are live |
 | 4+ | Later | Blog | Planned | Per Blog Post Criteria doc |
 

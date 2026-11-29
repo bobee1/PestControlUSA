@@ -5,8 +5,9 @@ from content.faqs2_c import FAQS2_C
 from content.faqs2_d import FAQS2_D
 from content.faqs2_e import FAQS2_E
 from content.faqs2_f import FAQS2_F
+from content.faqs2_g import FAQS2_G
 items=[]
-for name,src in (('a',FAQS2_A),('b',FAQS2_B),('c',FAQS2_C),('d',FAQS2_D),('e',FAQS2_E),('f',FAQS2_F)):
+for name,src in (('a',FAQS2_A),('b',FAQS2_B),('c',FAQS2_C),('d',FAQS2_D),('e',FAQS2_E),('f',FAQS2_F),('g',FAQS2_G)):
   for k,v in src.items():
     for q,a in v: items.append((name,k,q,a))
 def sh(t):
