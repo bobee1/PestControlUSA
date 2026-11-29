@@ -3,16 +3,16 @@
 **Site:** PestHalt · nationwide pest control referral site · target domain **pesthalt.us** (not yet purchased)
 **Repo:** github.com/bobee1/PestControlUSA · **Owner/operator:** Anjam Javed
 **Phone (temporary):** (800) 555-0199 → replace with the real toll-free number before launch
-**Last updated:** 2026-11-28 (Build 64)
+**Last updated:** 2026-11-29 (Build 65)
 
-## Previous step — Build 64: batch 60 (10 cities) + top-up ✅
-- New: Bolingbrook IL, Ellicott City MD, Bowling Green KY, Jacksonville NC, New Britain CT, Kalamazoo MI, Redlands CA, Dale City VA, Glen Burnie MD, Gulfport MS. All 1,442–1,542 words (median 1,475).
-- New sections lifted Sioux City to 68% and Minneapolis and Manchester NH to 69%.
-- 620 pages (544 city). Uniqueness average 72%, lowest 63.7% (Danbury). Audit: 0 issues.
+## Previous step — Build 65: batch 61 (10 cities) + top-up ✅
+- New: Mount Vernon NY, Lakeville MN, Turlock CA, Rocklin CA, Framingham MA, Wesley Chapel FL, Noblesville IN, Tamarac FL, Centreville VA, Harlingen TX. All 1,492–1,576 words (median 1,477).
+- New sections lifted Danbury to 68.2%, Iowa City to 68.1% and Springfield MO to 67.0%.
+- 630 pages (554 city). Uniqueness average 72%, lowest 63.9% (Fishers). Audit: 0 issues.
 
-## Next step — Build 65
-- Next 10 cities by population (Mount Vernon NY, Lakeville MN, Turlock CA, Rocklin CA, Framingham MA, Wesley Chapel FL, Noblesville IN, Tamarac FL, Centreville VA, Harlingen TX).
-- Extra sections for Danbury CT, Iowa City IA and Springfield MO.
+## Next step — Build 66
+- Next 10 cities by population (Poinciana FL, Marysville WA, Saint Joseph MO, Lake Elsinore CA, Camden NJ, Johnson City TN, Rogers AR, Blaine MN, Wilmington DE, Dothan AL).
+- Extra sections for Fishers IN, Yonkers NY and Cranston RI.
 
 ## Later builds
 - Remaining city batches until all 1,866 places are live; then towns under 25,000 if wanted.
