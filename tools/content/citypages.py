@@ -96,6 +96,8 @@ from content.cities_b45 import CITIES_B45
 CITIES.update(CITIES_B45)
 from content.cities_b46 import CITIES_B46
 CITIES.update(CITIES_B46)
+from content.cities_b47 import CITIES_B47
+CITIES.update(CITIES_B47)
 
 WIKI_CITY = {"Houston": "Houston", "San Antonio": "San_Antonio", "Dallas": "Dallas", "Austin": "Austin,_Texas",
              "Fort Worth": "Fort_Worth,_Texas", "Jacksonville": "Jacksonville,_Florida", "Miami": "Miami",
@@ -172,7 +174,8 @@ def city_page(key, row, allrows):
     law = STATE_TEXT.get(ab, {}).get("law", "")
     from content.faqs2_a import FAQS2_A
     from content.faqs2_b import FAQS2_B
-    FAQS2 = {**FAQS2_A, **FAQS2_B}
+    from content.faqs2_c import FAQS2_C
+    FAQS2 = {**FAQS2_A, **FAQS2_B, **FAQS2_C}
     from content.costs import COSTS, COST_SOURCES, lc
     seen, crow = [], ""
     for pname, where, svc in c["problems"]:

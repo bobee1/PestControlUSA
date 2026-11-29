@@ -230,7 +230,9 @@ Every build step is logged here: what was done before, what is being done now, a
 | 49.2 | Done | Quality pass 1: FAQs | Live | 2 new hand-written FAQs for the 40 cities from batches 1–4 (content/faqs2_a.py); those pages now have 6 FAQs |
 | 49.3 | Done | Quality pass 1: fact-check | Live | Sampled ~45 dated claims, 15 legal claims and 30 named agencies; checked Phoenix roof rats 2001, CT lanternfly 2020, Thomas Fire rebuild; no errors found |
 | 50 | Done | Quality pass 2: FAQs | Live | 2 new hand-written FAQs for the 50 cities from batches 5–9 (content/faqs2_b.py); 90 cities now have 6 FAQs. Fact fixes while writing: Norfolk mosquito control credited to the Norfolk Department of Public Health's Vector Control Division; Las Vegas roof rats dated to 1990 per Southern Nevada Health District. Checked: Baltimore City in Maryland lanternfly quarantine |
-| 51 | Next | City pages batch 47 + quality pass 3 | Coming | 5 new cities (Longview TX, Cranston RI, Waldorf MD, Silver Spring MD, Layton UT) plus hand-written FAQs for batches 10–13 |
+| 51.1 | Done | City pages batch 47 | Live | Longview TX, Cranston RI, Waldorf MD, Silver Spring MD, Layton UT (content/cities_b47.py), each with 5 FAQs; verified Montgomery County DHCA code enforcement and Mosquito Abatement District-Davis |
+| 51.2 | Done | Quality pass 3: FAQs | Live | 2 hand-written FAQs for the 40 cities from batches 10–13 (content/faqs2_c.py); 135 of 464 cities now have 6 FAQs |
+| 52 | Next | City pages batch 48 + quality pass 4 | Coming | 5 new cities (Largo, Pine Hills and The Villages FL, Redwood City and Mountain View CA) plus hand-written FAQs for batches 14–17 |
 | 10+ | Later | Remaining city batches | Planned | Until all 1,866 places are live |
 | 4+ | Later | Blog | Planned | Per Blog Post Criteria doc |
 

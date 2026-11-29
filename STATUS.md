@@ -3,16 +3,16 @@
 **Site:** PestHalt · nationwide pest control referral site · target domain **pesthalt.us** (not yet purchased)
 **Repo:** github.com/bobee1/PestControlUSA · **Owner/operator:** Anjam Javed
 **Phone (temporary):** (800) 555-0199 → replace with the real toll-free number before launch
-**Last updated:** 2026-11-28 (Build 50)
+**Last updated:** 2026-11-28 (Build 51)
 
-## Previous step — Build 50: quality pass 2 ✅
-- 2 hand-written FAQs for the 50 batch 5–9 cities (90 of 459 cities now have 6 FAQs).
-- Two facts corrected while writing (Norfolk vector control agency, Las Vegas roof rat history).
-- City page median 1,126 words. Uniqueness average 73%, lowest 62%. Audit: 535 pages, 0 issues.
+## Previous step — Build 51: batch 47 + quality pass 3 ✅
+- New: Longview TX, Cranston RI, Waldorf MD, Silver Spring MD, Layton UT (1,150–1,250 words each).
+- 2 hand-written FAQs for the 40 batch 10–13 cities (135 of 464 cities now have 6 FAQs).
+- 540 pages (464 city). City median 1,129 words. Uniqueness average 73%, lowest 62%. Audit: 0 issues.
 
-## Next step — Build 51
-- 5 new cities: Longview TX, Cranston RI, Waldorf MD, Silver Spring MD, Layton UT.
-- Hand-written FAQs for batch 10–13 cities.
+## Next step — Build 52
+- 5 new cities: Largo, Pine Hills, The Villages FL; Redwood City, Mountain View CA.
+- Hand-written FAQs for batch 14–17 cities.
 
 ## Later builds
 - Remaining city batches until all 1,866 places are live; then towns under 25,000 if wanted.
