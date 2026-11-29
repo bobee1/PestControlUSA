@@ -10,6 +10,10 @@
 - New sections lifted Danbury to 68.2%, Iowa City to 68.1% and Springfield MO to 67.0%.
 - 630 pages (554 city). Uniqueness average 72%, lowest 63.9% (Fishers). Audit: 0 issues.
 
+## Semrush catch-up (Build 65) ✅ partial
+- 800 units checked 21 of the 95 pages built without Semrush data (Longview TX through Rancho Cordova CA); keywords updated, details in the register.
+- 74 pages still to check, starting with Frederick MD (batch 51) through Harlingen TX (batch 61). Needs about 2,960 units at 40 per page.
+
 ## Next step — Build 66
 - Next 10 cities by population (Poinciana FL, Marysville WA, Saint Joseph MO, Lake Elsinore CA, Camden NJ, Johnson City TN, Rogers AR, Blaine MN, Wilmington DE, Dothan AL).
 - Extra sections for Fishers IN, Yonkers NY and Cranston RI.

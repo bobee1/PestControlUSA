@@ -1,9 +1,9 @@
-"""City pages, batch 51 (CA, MD, FL, MA). Standard keywords; no new Semrush pulls."""
+"""City pages, batch 51 (CA, MD, FL, MA). Semrush US data for Rancho Cordova only (Nov 2026); others standard keywords."""
 
 CITIES_B51 = {
 ("Rancho Cordova", "CA"): dict(
  slug="rancho-cordova", county="Sacramento County", county_wiki="Sacramento_County,_California", wiki="Rancho_Cordova,_California", kw="pest control Rancho Cordova",
- secondary=["exterminator Rancho Cordova"],
+ secondary=["pest control Rancho Cordova CA", "exterminator Rancho Cordova CA"],
  hoods=["Cordova Meadows", "Cordova Gardens", "Mills Ranch", "Sun River", "Capital Village", "Anatolia", "Sunridge Park", "Kavala Ranch", "Montelena", "Rio del Oro", "the Zinfandel Drive corridor", "the American River Parkway area"],
  lead="Rancho Cordova homes from Cordova Meadows and Mills Ranch to Anatolia, Sunridge Park and Rio del Oro deal with ants, black widows, rodents, yellow jackets and mosquitoes.",
  quick="Pest control in Rancho Cordova usually covers Argentine ants, black widows in garages and block walls, roof rats near the American River and mice in new subdivisions, yellow jackets in late summer, and mosquitoes near the river and open-space preserves.",

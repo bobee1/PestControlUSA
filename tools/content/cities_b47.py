@@ -1,9 +1,9 @@
-"""City pages, batch 47 (TX, RI, MD, UT). Standard keywords; no new Semrush pulls."""
+"""City pages, batch 47 (TX, RI, MD, UT). Keyword data: Semrush US, Nov 2026."""
 
 CITIES_B47 = {
 ("Longview", "TX"): dict(
  slug="longview", county="Gregg and Harrison counties", county_wiki="Gregg_County,_Texas", wiki="Longview,_Texas", kw="pest control Longview TX",
- secondary=["exterminator Longview TX"],
+ secondary=["exterminator Longview TX", "pest control Longview"],
  nearby=["White Oak", "Hallsville", "Kilgore"],
  hoods=["Downtown Longview", "Spring Hill", "Greggton", "Pine Tree", "Longview Heights", "the LeTourneau University area", "the Grace Creek area", "the Guthrie Creek area", "the Loop 281 corridor", "the Judson Road corridor", "the Gilmer Road corridor", "South Longview near the Sabine River"],
  lead="Longview homes from Downtown and Spring Hill to Greggton, Pine Tree and South Longview deal with termites, fire ants, mosquitoes, brown recluses and roaches.",
@@ -31,8 +31,8 @@ CITIES_B47 = {
          "American and smokybrown cockroaches live in mulch, leaf litter, woodpiles and tree holes in East Texas's shady yards. Heavy rain floods those spots, and they move into garages, bathrooms and kitchens. A perimeter treatment, door sweeps and keeping mulch thin near the foundation help.")],
 ),
 ("Cranston", "RI"): dict(
- slug="cranston", county="Providence County", county_wiki="Providence_County,_Rhode_Island", wiki="Cranston,_Rhode_Island", kw="pest control Cranston RI",
- secondary=["exterminator Cranston RI"],
+ slug="cranston", county="Providence County", county_wiki="Providence_County,_Rhode_Island", wiki="Cranston,_Rhode_Island", kw="pest control Cranston",
+ secondary=["exterminator Cranston"],
  hoods=["Edgewood", "Pawtuxet Village", "Knightsville", "Garden City", "Eden Park", "Auburn", "Arlington", "Oaklawn", "Budlong", "Dean Estates", "Meshanticut", "Western Cranston"],
  lead="Cranston homes from Edgewood and Pawtuxet Village to Knightsville, Garden City and Western Cranston deal with mice, carpenter ants, ticks, termites and fall invaders.",
  quick="Pest control in Cranston usually covers house mice in older homes, carpenter ants in damp wood, deer ticks in Western Cranston's wooded lots, subterranean termites, and stink bugs and lanternflies.",
@@ -60,7 +60,7 @@ CITIES_B47 = {
 ),
 ("Waldorf", "MD"): dict(
  slug="waldorf", county="Charles County", county_wiki="Charles_County,_Maryland", wiki="Waldorf,_Maryland", kw="pest control Waldorf MD",
- secondary=["exterminator Waldorf MD"],
+ secondary=["exterminator Waldorf", "pest control Waldorf"],
  nearby=["La Plata", "Brandywine", "Accokeek"],
  hoods=["Old Waldorf", "St. Charles", "Smallwood Village", "Westlake Village", "Fairway Village", "Piney Reach", "Wooded Glen", "the St. Charles Towne Center area", "the Crain Highway (US 301) corridor", "the Mattawoman Creek area", "the Berry Road corridor", "the Billingsley Road corridor"],
  lead="Waldorf homes from Old Waldorf and St. Charles to Smallwood Village, Westlake Village and the Mattawoman Creek area deal with termites, ticks, mosquitoes, stink bugs and mice.",
@@ -116,8 +116,8 @@ CITIES_B47 = {
          "Yes. Montgomery County is inside Maryland's spotted lanternfly quarantine, which covers the whole state. Kill adults, scrape egg masses off trees, fences and cars, and check vehicles before driving out of the area.")],
 ),
 ("Layton", "UT"): dict(
- slug="layton", county="Davis County", county_wiki="Davis_County,_Utah", wiki="Layton,_Utah", kw="pest control Layton UT",
- secondary=["exterminator Layton UT"],
+ slug="layton", county="Davis County", county_wiki="Davis_County,_Utah", wiki="Layton,_Utah", kw="pest control Layton",
+ secondary=["exterminator Layton"],
  hoods=["Downtown Layton", "East Layton", "West Layton", "Hill Villa", "the Kays Creek area", "the Layton Commons Park area", "the Layton Hills Mall area", "the Antelope Drive corridor", "the Gordon Avenue corridor", "the Fort Lane area", "the east bench", "the west side toward Farmington Bay"],
  lead="Layton homes from Downtown and East Layton to West Layton, Hill Villa and the Kays Creek area deal with mosquitoes, black widows, boxelder bugs, mice and wasps.",
  quick="Pest control in Layton usually covers mosquitoes from the Great Salt Lake wetlands, black widows in window wells and garages, boxelder bugs and other fall invaders, mice and voles, and yellowjackets and paper wasps.",

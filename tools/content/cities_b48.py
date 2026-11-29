@@ -1,9 +1,9 @@
-"""City pages, batch 48 (FL, CA). Standard keywords; no new Semrush pulls."""
+"""City pages, batch 48 (FL, CA). Keyword data: Semrush US, Nov 2026."""
 
 CITIES_B48 = {
 ("Largo", "FL"): dict(
- slug="largo", county="Pinellas County", county_wiki="Pinellas_County,_Florida", wiki="Largo,_Florida", kw="pest control Largo FL",
- secondary=["exterminator Largo FL"],
+ slug="largo", county="Pinellas County", county_wiki="Pinellas_County,_Florida", wiki="Largo,_Florida", kw="pest control Largo",
+ secondary=["pest control Largo FL", "exterminator Largo FL"],
  hoods=["Downtown Largo", "North Largo", "the West Bay Drive area", "the Largo Central Park area", "the Eagle Lake Park area", "the Taylor Lake area", "the McGough Nature Park area", "Shadow Pines", "the East Bay Drive corridor", "the Missouri Avenue corridor", "the Ulmerton Road corridor", "the Walsingham Road corridor"],
  lead="Largo homes from Downtown and North Largo to the Taylor Lake and McGough Nature Park areas deal with termites, palmetto bugs, ghost ants, roof rats and mosquitoes.",
  quick="Pest control in Largo usually covers drywood and subterranean termites, palmetto bugs, ghost ants and fire ants, roof rats in palms and attics, and mosquitoes and no-see-ums near the lakes and the Narrows.",
@@ -58,8 +58,8 @@ CITIES_B48 = {
          "Bed bugs turn up in apartments and homes, usually after travel or used furniture. In apartments, report signs to management in writing right away so they can inspect your unit and the ones around it.")],
 ),
 ("The Villages", "FL"): dict(
- slug="the-villages", county="Sumter and Marion counties", county_wiki="Sumter_County,_Florida", wiki="The_Villages,_Florida", kw="pest control The Villages FL",
- secondary=["exterminator The Villages FL"],
+ slug="the-villages", county="Sumter and Marion counties", county_wiki="Sumter_County,_Florida", wiki="The_Villages,_Florida", kw="pest control The Villages",
+ secondary=["exterminator The Villages"],
  nearby=["Wildwood", "Lady Lake", "Fruitland Park", "Leesburg"],
  hoods=["the Lake Sumter Landing area", "the Brownwood Paddock Square area", "the Lake Miona area", "the Lake Sumter area", "the Village of Fenney", "the southern villages along Florida's Turnpike", "the Marion County villages", "the Sumter County villages", "the County Road 466 corridor", "the County Road 466A corridor", "the Morse Boulevard corridor", "the golf course communities"],
  lead="Homes in The Villages, from the Lake Sumter Landing and Brownwood areas to the newest southern villages, deal with fire ants, termites, ghost ants, mosquitoes and pests in seasonal homes.",
@@ -115,8 +115,8 @@ CITIES_B48 = {
          "Bed bugs turn up in apartments, hotels and homes across the Peninsula. California law requires landlords to give tenants bed bug information and to notify affected tenants of inspection results. Report signs early.")],
 ),
 ("Mountain View", "CA"): dict(
- slug="mountain-view", county="Santa Clara County", county_wiki="Santa_Clara_County,_California", wiki="Mountain_View,_California", kw="pest control Mountain View CA",
- secondary=["exterminator Mountain View CA"],
+ slug="mountain-view", county="Santa Clara County", county_wiki="Santa_Clara_County,_California", wiki="Mountain_View,_California", kw="pest control Mountain View",
+ secondary=["exterminator Mountain View"],
  hoods=["Old Mountain View", "Cuesta Park", "Waverly Park", "Monta Loma", "Shoreline West", "Rex Manor", "North Whisman", "Sylvan Park", "Martens-Carmelita", "Cuernavaca", "Blossom Valley", "North Bayshore"],
  lead="Mountain View homes and apartments from Old Mountain View and Cuesta Park to Monta Loma, North Whisman and North Bayshore deal with roof rats, Argentine ants, termites, yellow jackets and bed bugs.",
  quick="Pest control in Mountain View usually covers roof rats in fruit trees and attics, Argentine ants, drywood and subterranean termites, yellow jackets in late summer, and bed bugs and German cockroaches in apartments.",

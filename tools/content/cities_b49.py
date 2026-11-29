@@ -1,9 +1,9 @@
-"""City pages, batch 49 (CA, LA, NC, NY). Standard keywords; no new Semrush pulls."""
+"""City pages, batch 49 (CA, LA, NC, NY). Keyword data: Semrush US, Nov 2026."""
 
 CITIES_B49 = {
 ("Folsom", "CA"): dict(
- slug="folsom", county="Sacramento County", county_wiki="Sacramento_County,_California", wiki="Folsom,_California", kw="pest control Folsom CA",
- secondary=["exterminator Folsom CA"],
+ slug="folsom", county="Sacramento County", county_wiki="Sacramento_County,_California", wiki="Folsom,_California", kw="pest control Folsom",
+ secondary=["pest control Folsom CA", "exterminator Folsom CA"],
  nearby=["Orangevale", "El Dorado Hills", "Rancho Cordova"],
  hoods=["Historic Folsom", "the Central District", "Briggs Ranch", "Empire Ranch", "Broadstone", "The Parkway", "Natoma Station", "Prairie Oaks", "American River Canyon", "Willow Creek", "Folsom Ranch", "the Lake Natoma area"],
  lead="Folsom homes from Historic Folsom and Natoma Station to Empire Ranch, Broadstone and Folsom Ranch deal with ants, yellow jackets, black widows, rodents and termites.",
@@ -32,7 +32,7 @@ CITIES_B49 = {
 ),
 ("Lake Charles", "LA"): dict(
  slug="lake-charles", county="Calcasieu Parish", county_wiki="Calcasieu_Parish,_Louisiana", wiki="Lake_Charles,_Louisiana", kw="pest control Lake Charles",
- secondary=["exterminator Lake Charles"],
+ secondary=["exterminator Lake Charles", "pest control Lake Charles LA"],
  nearby=["Sulphur", "Westlake", "Moss Bluff"],
  hoods=["Downtown Lake Charles", "the Charpentier Historic District", "the Lakefront", "Margaret Place", "North Lake Charles", "South Lake Charles", "the McNeese State area", "the Prien Lake area", "the Contraband Bayou area", "the Ryan Street corridor", "the Nelson Road corridor", "the Country Club Road area"],
  lead="Lake Charles homes from Downtown and the Charpentier Historic District to South Lake Charles and the Prien Lake area deal with Formosan termites, mosquitoes, roaches, fire ants and rodents.",
@@ -60,8 +60,8 @@ CITIES_B49 = {
          "Yes. Wet framing, new wood and gaps left during repairs can give Formosan and native termites a way in. Ask for an inspection once repairs are done, and keep any termite contract or bait system active.")],
 ),
 ("Gastonia", "NC"): dict(
- slug="gastonia", county="Gaston County", county_wiki="Gaston_County,_North_Carolina", wiki="Gastonia,_North_Carolina", kw="pest control Gastonia",
- secondary=["exterminator Gastonia NC"],
+ slug="gastonia", county="Gaston County", county_wiki="Gaston_County,_North_Carolina", wiki="Gastonia,_North_Carolina", kw="pest control Gastonia NC",
+ secondary=["exterminator Gastonia NC", "pest control Gastonia"],
  hoods=["Downtown Gastonia", "York-Chester", "Loray Village", "Brookwood", "Highland", "Fairmount Park", "Franklin-Craig", "Forest Hills", "Northeast Gastonia", "Southeast Gastonia", "Northwest Gastonia", "the Franklin Boulevard corridor"],
  lead="Gastonia homes from Downtown and York-Chester to Loray Village, Brookwood and Forest Hills deal with termites, carpenter bees, ticks, stink bugs and roaches.",
  quick="Pest control in Gastonia usually covers subterranean termites in mill houses and crawlspace homes, carpenter bees in porches, ticks near Crowders Mountain and wooded lots, stink bugs and kudzu bugs, and smokybrown cockroaches.",
@@ -89,7 +89,7 @@ CITIES_B49 = {
 ),
 ("New Rochelle", "NY"): dict(
  slug="new-rochelle", county="Westchester County", county_wiki="Westchester_County,_New_York", wiki="New_Rochelle,_New_York", kw="pest control New Rochelle",
- secondary=["exterminator New Rochelle NY"],
+ secondary=["exterminator New Rochelle"],
  hoods=["Downtown New Rochelle", "Wykagyl", "Wykagyl Park", "Beechmont", "Rochelle Park", "Rochelle Heights", "Davenport Neck", "Hudson Park", "Huguenot Park", "Pinebrook", "Dorchester Hills", "the Isle of San Souci"],
  lead="New Rochelle homes and apartments from Downtown and Rochelle Park to Wykagyl, Beechmont and Davenport Neck deal with mice, rats, ticks, carpenter ants and mosquitoes.",
  quick="Pest control in New Rochelle usually covers mice in older homes and apartment buildings, Norway rats near downtown construction, deer ticks in wooded North End yards, carpenter ants, and mosquitoes near Long Island Sound's marshes.",
@@ -117,7 +117,7 @@ CITIES_B49 = {
 ),
 ("Alhambra", "CA"): dict(
  slug="alhambra", county="Los Angeles County", county_wiki="Los_Angeles_County,_California", wiki="Alhambra,_California", kw="pest control Alhambra CA",
- secondary=["exterminator Alhambra CA"],
+ secondary=["exterminator Alhambra"],
  hoods=["Downtown Alhambra", "the Main Street corridor", "the Valley Boulevard corridor", "Emery Park", "the Midwick Tract", "the Bean Tract", "the Airport Tract", "the Alhambra Tract", "Lindaraxa Park", "Granada Park", "the Almansor Park area", "the Fremont Avenue corridor"],
  lead="Alhambra homes and apartments from Downtown and the Valley Boulevard corridor to Emery Park and the Midwick Tract deal with drywood termites, roof rats, roaches, ants and mosquitoes.",
  quick="Pest control in Alhambra usually covers drywood termites in 1920s to 1940s homes, roof rats in mature trees, German cockroaches in apartments and restaurants, Argentine ants, and daytime-biting mosquitoes.",

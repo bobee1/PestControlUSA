@@ -1,8 +1,8 @@
-"""City pages, batch 50 (GA, FL, UT, MI). Standard keywords; no new Semrush pulls."""
+"""City pages, batch 50 (GA, FL, UT, MI). Keyword data: Semrush US, Nov 2026."""
 
 CITIES_B50 = {
 ("Warner Robins", "GA"): dict(
- slug="warner-robins", county="Houston County", county_wiki="Houston_County,_Georgia", wiki="Warner_Robins,_Georgia", kw="pest control Warner Robins",
+ slug="warner-robins", county="Houston County", county_wiki="Houston_County,_Georgia", wiki="Warner_Robins,_Georgia", kw="pest control Warner Robins GA",
  secondary=["exterminator Warner Robins GA"],
  nearby=["Centerville", "Perry", "Bonaire", "Byron"],
  hoods=["Downtown Warner Robins", "the Watson Boulevard corridor", "the Russell Parkway corridor", "the Houston Lake area", "the Lake Joy Road area", "the Highway 96 corridor", "the Robins Air Force Base gate area", "North Warner Robins", "South Warner Robins", "the Commodore Drive area", "the Highway 247 corridor", "west Warner Robins subdivisions"],
@@ -60,7 +60,7 @@ CITIES_B50 = {
 ),
 ("Lehi", "UT"): dict(
  slug="lehi", county="Utah County", county_wiki="Utah_County,_Utah", wiki="Lehi,_Utah", kw="pest control Lehi",
- secondary=["exterminator Lehi UT"],
+ secondary=["exterminator Lehi"],
  hoods=["Downtown Lehi", "Traverse Mountain", "the Thanksgiving Point area", "Holbrook Farms", "Cold Spring Ranch", "Ivory Ridge", "Pilgrim's Landing", "Spring Creek Ranch", "Gray Farms", "Pointe Meadow", "the Lehi FrontRunner station area", "the Jordan River area"],
  lead="Lehi homes from Downtown and Thanksgiving Point to Traverse Mountain, Holbrook Farms and Ivory Ridge deal with mice, voles, wasps, black widows and boxelder bugs.",
  quick="Pest control in Lehi usually covers house mice and voles from former farmland and foothills, yellowjackets and paper wasps, black widows in window wells and garages, boxelder bugs and other fall invaders, and mosquitoes near the Jordan River and Utah Lake.",
@@ -87,8 +87,8 @@ CITIES_B50 = {
          "Utah County's mosquito abatement program monitors and treats mosquitoes across the county, including areas near Utah Lake and the Jordan River. At home, dump standing water weekly and keep gutters clear.")],
 ),
 ("Flint", "MI"): dict(
- slug="flint", county="Genesee County", county_wiki="Genesee_County,_Michigan", wiki="Flint,_Michigan", kw="pest control Flint MI",
- secondary=["exterminator Flint MI"],
+ slug="flint", county="Genesee County", county_wiki="Genesee_County,_Michigan", wiki="Flint,_Michigan", kw="pest control Flint",
+ secondary=["pest control Flint MI", "exterminator Flint MI"],
  hoods=["Downtown Flint", "Carriage Town", "Civic Park", "East Village", "Mott Park", "the College Cultural area", "the Grand Traverse District", "Kearsley Park", "Woodcroft Estates", "the Eastside", "the Northside", "the Southside"],
  lead="Flint homes from Downtown and Carriage Town to Civic Park, Mott Park and the College Cultural area deal with rats, mice, raccoons, roaches and bed bugs.",
  quick="Pest control in Flint usually covers Norway rats and mice near vacant and blighted properties, raccoons, skunks and squirrels, German cockroaches and bed bugs, carpenter ants in older homes, and stink bugs in fall.",
@@ -115,7 +115,7 @@ CITIES_B50 = {
          "Eastern subterranean termites are found in southern Michigan, including Genesee County, though they're less common than in warmer states. Look for mud tubes on basement walls and have any winged insects that appear in spring identified.")],
 ),
 ("Homestead", "FL"): dict(
- slug="homestead", county="Miami-Dade County", county_wiki="Miami-Dade_County,_Florida", wiki="Homestead,_Florida", kw="pest control Homestead FL",
+ slug="homestead", county="Miami-Dade County", county_wiki="Miami-Dade_County,_Florida", wiki="Homestead,_Florida", kw="pest control Homestead",
  secondary=["exterminator Homestead FL"],
  nearby=["Florida City", "Leisure City", "Naranja", "Princeton"],
  hoods=["Downtown Homestead", "the Krome Avenue corridor", "Keys Gate", "Waterstone", "the Campbell Drive corridor", "the US 1 corridor", "Northeast Homestead", "Southwest Homestead", "the Homestead-Miami Speedway area", "the Homestead Air Reserve Base area", "the Old Town district", "the Biscayne National Park side"],
