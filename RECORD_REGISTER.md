@@ -256,7 +256,9 @@ Every build step is logged here: what was done before, what is being done now, a
 | 60.3 | Done | Low-uniqueness top-up | Done | extras.py: Lansing (rivers) 63→67%, Aurora CO (prairie dogs, plague fleas) 63→67%, Springfield MO (student rentals) 63→66% |
 | 61.1 | Done | City pages batch 57 | Done | Hammond IN, Woodbury MN, Alameda CA, Wyoming MI, Rapid City SD |
 | 61.2 | Done | Low-uniqueness top-up | Done | extras.py: Lehi (foothill wildlife) 63.5→67%, Boynton Beach (hurricane damage and pests) 64→68%, Sioux Falls (emerald ash borer, confirmed 2018) 64→69% |
-| 62 | Next | City pages batch 58 + top-up | Coming | Schaumburg IL, Castle Rock CO, Evanston IL, Doral FL, Cheektowaga NY; extra sections for the Wyoming and Oklahoma state pages and Sparks NV (63–64%) |
+| 62.1 | Done | City pages batch 58 (first 10-city batch) | Done | Schaumburg IL, Castle Rock CO, Evanston IL, Doral FL, Cheektowaga NY (CDP), Arlington Heights IL, Rochester Hills MI, Southfield MI, Pittsburg CA, Redmond WA. Word counts 1,449–1,541 vs site median 1,473 |
+| 62.2 | Done | Low-uniqueness top-up | Done | states_extra.py: new paragraphs for Wyoming (irrigated valleys, West Nile, Frontier Days) 63→67% and Oklahoma (scorpions, tarantulas, licensing) 64→67%; extras.py: Sparks NV (rail town, Victorian Square) 64→69% |
+| 63 | Next | City pages batch 59 (10 cities) + top-up | Coming | Missoula MT, Apple Valley CA, Mansfield TX, Pawtucket RI, Iowa City IA, Missouri City TX, Broomfield CO, Appleton WI, Bismarck ND, Lauderhill FL; extra sections for Brockton MA, Carrollton TX, Lakewood CO (64%) |
 | 10+ | Later | Remaining city batches | Planned | Until all 1,866 places are live |
 | 4+ | Later | Blog | Planned | Per Blog Post Criteria doc |
 

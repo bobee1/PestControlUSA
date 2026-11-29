@@ -3,17 +3,17 @@
 **Site:** PestHalt · nationwide pest control referral site · target domain **pesthalt.us** (not yet purchased)
 **Repo:** github.com/bobee1/PestControlUSA · **Owner/operator:** Anjam Javed
 **Phone (temporary):** (800) 555-0199 → replace with the real toll-free number before launch
-**Last updated:** 2026-11-28 (Build 61)
+**Last updated:** 2026-11-28 (Build 62)
 
-## Previous step — Build 61: batch 57 + top-up ✅
-- New: Hammond IN, Woodbury MN, Alameda CA, Wyoming MI, Rapid City SD.
-- New extra sections lifted Lehi, Boynton Beach and Sioux Falls to 67–69%.
-- 590 pages (514 city). Uniqueness average 72%, lowest 63.4% (Wyoming state page). Audit: 0 issues.
+## Previous step — Build 62: batch 58 (10 cities) + top-up ✅
+- Owner approved 10-city batches with no cut to page length or quality.
+- New: Schaumburg IL, Castle Rock CO, Evanston IL, Doral FL, Cheektowaga NY, Arlington Heights IL, Rochester Hills MI, Southfield MI, Pittsburg CA, Redmond WA. All 1,449–1,541 words (site median 1,473).
+- New sections lifted the Wyoming and Oklahoma state pages to 67% and Sparks NV to 69%.
+- 600 pages (524 city). Uniqueness average 72%, lowest 64.1% (Brockton). Audit: 0 issues.
 
-## Next step — Build 62
-- Next 5 cities by population (Schaumburg IL, Castle Rock CO, Evanston IL, Doral FL, Cheektowaga NY).
-- Extra sections for the Wyoming and Oklahoma state pages and Sparks NV.
-- Open question for the owner: larger city batches (about 10 per build) or start the blog.
+## Next step — Build 63
+- Next 10 cities by population (Missoula MT, Apple Valley CA, Mansfield TX, Pawtucket RI, Iowa City IA, Missouri City TX, Broomfield CO, Appleton WI, Bismarck ND, Lauderhill FL).
+- Extra sections for Brockton MA, Carrollton TX and Lakewood CO.
 
 ## Later builds
 - Remaining city batches until all 1,866 places are live; then towns under 25,000 if wanted.
