@@ -3,12 +3,12 @@
 **Site:** PestHalt · nationwide pest control referral site · target domain **pesthalt.us** (not yet purchased)
 **Repo:** github.com/bobee1/PestControlUSA · **Owner/operator:** Anjam Javed
 **Phone (temporary):** (800) 555-0199 → replace with the real toll-free number before launch
-**Last updated:** 2026-11-30 (Build 65 + Semrush catch-up)
+**Last updated:** 2026-12-01 (Build 66)
 
-## Previous step — Build 65: batch 61 (10 cities) + top-up ✅
-- New: Mount Vernon NY, Lakeville MN, Turlock CA, Rocklin CA, Framingham MA, Wesley Chapel FL, Noblesville IN, Tamarac FL, Centreville VA, Harlingen TX. All 1,492–1,576 words (median 1,477).
-- New sections lifted Danbury to 68.2%, Iowa City to 68.1% and Springfield MO to 67.0%.
-- 630 pages (554 city). Uniqueness average 72%, lowest 63.9% (Fishers). Audit: 0 issues.
+## Previous step — Build 66: batch 62 (10 cities) + top-up ✅
+- New: Poinciana FL, Marysville WA, St. Joseph MO, Lake Elsinore CA, Camden NJ, Johnson City TN, Rogers AR, Blaine MN, Wilmington DE, Dothan AL. All 1,470–1,559 words (median 1,479). Semrush checked per city (390 units).
+- New sections lifted Fishers to 65.7%, Yonkers to 67.5% and Cranston to 65.3%.
+- 640 pages (564 city). Uniqueness average 72%, lowest 64.3% (Bloomington IL). Audit: 0 issues.
 
 ## Semrush catch-up ✅ complete (2026-11-30)
 - All 95 pages built without Semrush data are now checked and their target keywords set (21 on 2026-11-29, 74 on 2026-11-30). Details in the register.
@@ -16,9 +16,9 @@
 - On-page pass: "exterminator" wording in intro and meta for Pharr, Lake Charles, Bismarck, Waldorf, Lakeville MN, Pasco and Centreville; Woodbridge, VA added to Dale City.
 - Semrush balance after the run: 47,290 units. New batches go back to a Semrush check per city.
 
-## Next step — Build 66
-- Next 10 cities by population (Poinciana FL, Marysville WA, Saint Joseph MO, Lake Elsinore CA, Camden NJ, Johnson City TN, Rogers AR, Blaine MN, Wilmington DE, Dothan AL).
-- Extra sections for Fishers IN, Yonkers NY and Cranston RI.
+## Next step — Build 67
+- Next 10 cities by population (Saint Charles MO, Waukesha WI, Casas Adobes AZ, Baldwin Park CA, Lafayette IN, Dublin CA, Ankeny IA, Maple Grove MN, Bayonne NJ, Decatur IL), each checked in Semrush.
+- Extra sections for Bloomington IL, Folsom CA and Elk Grove CA.
 
 ## Later builds
 - Remaining city batches until all 1,866 places are live; then towns under 25,000 if wanted.
