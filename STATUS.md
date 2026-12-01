@@ -13,6 +13,7 @@
 ## Semrush catch-up ✅ complete (2026-11-30)
 - All 95 pages built without Semrush data are now checked and their target keywords set (21 on 2026-11-29, 74 on 2026-11-30). Details in the register.
 - Template: when a city's best keyword uses the full state name (e.g. "Hammond Indiana"), the page text now uses "City, State".
+- On-page pass: "exterminator" wording in intro and meta for Pharr, Lake Charles, Bismarck, Waldorf, Lakeville MN, Pasco and Centreville; Woodbridge, VA added to Dale City.
 - Semrush balance after the run: 47,290 units. New batches go back to a Semrush check per city.
 
 ## Next step — Build 66

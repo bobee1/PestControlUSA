@@ -289,6 +289,8 @@ def city_page(key, row, allrows):
         meta = f"Pest control in {nm0}, {ab}: {top3[0]} and {top3[1]}. Licensed local exterminators. Call {S.PHONE_DISPLAY}."
     if len(meta) > 155:
         meta = f"Pest control in {nm0}, {ab} for termites, roaches, rodents and more. Licensed local exterminators. Call {S.PHONE_DISPLAY}."
+    if c.get("meta"):
+        meta = f"{c['meta']} Call {S.PHONE_DISPLAY}."
 
     full = S.BASE + url
     county_wiki = "https://en.wikipedia.org/wiki/" + (c["county_wiki"] if c.get("county_wiki") else c["county"].replace(" ", "_") + ",_" + STATE_FULL[ab])
