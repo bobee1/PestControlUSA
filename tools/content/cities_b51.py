@@ -1,4 +1,4 @@
-"""City pages, batch 51 (CA, MD, FL, MA). Semrush US data for Rancho Cordova only (Nov 2026); others standard keywords."""
+"""City pages, batch 51 (CA, MD, FL, MA). Keyword data: Semrush US, Nov 2026."""
 
 CITIES_B51 = {
 ("Rancho Cordova", "CA"): dict(
@@ -31,7 +31,7 @@ CITIES_B51 = {
 ),
 ("Frederick", "MD"): dict(
  slug="frederick", county="Frederick County", county_wiki="Frederick_County,_Maryland", wiki="Frederick,_Maryland", kw="pest control Frederick MD",
- secondary=["exterminator Frederick MD"],
+ secondary=["exterminator Frederick MD", "pest control Frederick"],
  hoods=["Downtown Frederick", "Baker Park", "the Carroll Creek area", "the Golden Mile", "Villa Estates", "Carrollton", "East Frederick", "Taskers Chance", "Clover Hill", "Whittier", "the Hood College area", "the Monocacy Boulevard area"],
  lead="Frederick homes from Downtown and Baker Park to East Frederick, Clover Hill and Whittier deal with stink bugs, lanternflies, ticks, termites and mice.",
  quick="Pest control in Frederick usually covers brown marmorated stink bugs and spotted lanternflies, deer and lone star ticks, subterranean termites in older homes, house mice in fall, and carpenter ants in damp framing.",
@@ -59,7 +59,7 @@ CITIES_B51 = {
 ),
 ("Boynton Beach", "FL"): dict(
  slug="boynton-beach", county="Palm Beach County", county_wiki="Palm_Beach_County,_Florida", wiki="Boynton_Beach,_Florida", kw="pest control Boynton Beach",
- secondary=["exterminator Boynton Beach"],
+ secondary=["exterminator Boynton Beach", "pest control Boynton Beach FL"],
  hoods=["Downtown Boynton", "the Heart of Boynton", "Leisureville", "Golfview Harbour", "Renaissance Commons", "Quantum Park", "Hunters Run", "Lake Eden", "the Boynton Harbor Marina area", "the Intracoastal Waterway area", "the Woolbright Road corridor", "the Gateway Boulevard corridor"],
  lead="Boynton Beach homes and condos from Downtown and the Heart of Boynton to Leisureville, Hunters Run and the Intracoastal deal with termites, roof rats, iguanas, roaches and mosquitoes.",
  quick="Pest control in Boynton Beach usually covers drywood and subterranean termites, roof rats in palms and hedges, green iguanas along canals and the Intracoastal, American and German cockroaches, ghost ants, and mosquitoes and no-see-ums.",
@@ -114,8 +114,8 @@ CITIES_B51 = {
          "Yes. Eastern subterranean termites live in the Boston area and attack sills, porches and basement framing in older wood-frame homes. Have any winged insects that appear indoors in spring identified.")],
 ),
 ("North Port", "FL"): dict(
- slug="north-port", county="Sarasota County", county_wiki="Sarasota_County,_Florida", wiki="North_Port,_Florida", kw="pest control North Port",
- secondary=["exterminator North Port FL"],
+ slug="north-port", county="Sarasota County", county_wiki="Sarasota_County,_Florida", wiki="North_Port,_Florida", kw="pest control North Port FL",
+ secondary=["exterminator North Port FL", "pest control North Port"],
  hoods=["Wellen Park", "Warm Mineral Springs", "North Port Estates", "Heron Creek", "Bobcat Trail", "the City Center area", "the Myakkahatchee Creek area", "the Sumter Boulevard corridor", "the Price Boulevard corridor", "the Toledo Blade Boulevard corridor", "the US 41 corridor", "the Myakka River area"],
  lead="North Port homes from Wellen Park and Warm Mineral Springs to North Port Estates, Heron Creek and Bobcat Trail deal with fire ants, termites, mosquitoes, roaches and wildlife.",
  quick="Pest control in North Port usually covers fire ants in lawns and new sod, subterranean termites, mosquitoes from canals and creeks, palmetto bugs, and armadillos and rodents near wooded lots.",

@@ -165,7 +165,7 @@ def city_page(key, row, allrows):
     nm0 = city_name(key)
     from collections import Counter as _C
     _dups = {n for n, k in _C(city_name(k) for k in CITIES).items() if k > 1}
-    nm = f"{nm0}, {sname}" if nm0 in _dups else nm0
+    nm = f"{nm0}, {sname}" if (nm0 in _dups or c["kw"].endswith(" " + sname)) else nm0
     url = city_url(key)
     crumbs = [("Home", "/"), ("Locations", "/locations/"), (sname, f"/locations/{sslug}/"), (nm, url)]
     zips = ZIPS.get(f"{key[0]}|{ab}", [])

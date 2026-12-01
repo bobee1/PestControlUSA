@@ -1,9 +1,9 @@
-"""City pages, batch 56 (CA, TX, CO, WI). Standard keywords; no new Semrush pulls."""
+"""City pages, batch 56 (CA, TX, CO, WI). Keyword data: Semrush US, Nov 2026."""
 
 CITIES_B56 = {
 ("Pleasanton", "CA"): dict(
  slug="pleasanton", county="Alameda County", county_wiki="Alameda_County,_California", wiki="Pleasanton,_California", kw="pest control Pleasanton",
- secondary=["exterminator Pleasanton CA"],
+ secondary=["exterminator Pleasanton"],
  nearby=["Dublin", "Livermore", "San Ramon", "Sunol"],
  hoods=["Downtown Pleasanton", "Ruby Hill", "Vintage Hills", "Valley Trails", "Pheasant Ridge", "Golden Eagle", "Kottinger Ranch", "Birdland", "Mission Park", "the Amador Valley area", "the Alameda County Fairgrounds area", "the Pleasanton Ridge area"],
  lead="Pleasanton homes from Downtown and Vintage Hills to Ruby Hill, Kottinger Ranch and the foot of Pleasanton Ridge deal with invasive mosquitoes, ground squirrels, roof rats, Argentine ants and yellowjackets.",
@@ -31,8 +31,8 @@ CITIES_B56 = {
          "Homes next to vineyards and open land see more ground squirrels, gophers and voles, especially after harvest and when fields are disked. Trap early, protect new plants with wire baskets and seal gaps under decks and sheds.")],
 ),
 ("Cedar Park", "TX"): dict(
- slug="cedar-park", county="Williamson County", county_wiki="Williamson_County,_Texas", wiki="Cedar_Park,_Texas", kw="pest control Cedar Park TX",
- secondary=["exterminator Cedar Park TX"],
+ slug="cedar-park", county="Williamson County", county_wiki="Williamson_County,_Texas", wiki="Cedar_Park,_Texas", kw="pest control Cedar Park",
+ secondary=["exterminator Cedar Park", "pest control Cedar Park TX"],
  nearby=["Leander", "Round Rock", "Austin", "Liberty Hill"],
  hoods=["Buttercup Creek", "Westside at Buttercup Creek", "Twin Creeks", "the Ranch at Brushy Creek", "Cedar Park Ranchettes", "Caballo Ranch", "Walsh Trails", "Lakeline Oaks", "Silverado West", "the Ranch at Deer Creek", "the Cedar Park Town Center area", "the Brushy Creek Lake Park area"],
  lead="Cedar Park homes from Buttercup Creek and Twin Creeks to the Ranch at Brushy Creek and Walsh Trails deal with cave crickets, scorpions, fire ants, termites and roof rats.",
@@ -61,7 +61,7 @@ CITIES_B56 = {
 ),
 ("Bellflower", "CA"): dict(
  slug="bellflower", county="Los Angeles County", county_wiki="Los_Angeles_County,_California", wiki="Bellflower,_California", kw="pest control Bellflower",
- secondary=["exterminator Bellflower CA"],
+ secondary=["pest control Bellflower CA"],
  nearby=["Downey", "Lakewood", "Paramount", "Norwalk"],
  hoods=["Downtown Bellflower", "the Bellflower Boulevard corridor", "the Simms Park area", "the Caruthers Park area", "the Thompson Park area", "the San Gabriel River Trail area", "the Palm Street area", "the Artesia Boulevard corridor", "the Rosecrans Avenue corridor", "the Somerset Boulevard corridor", "the Woodruff Avenue corridor", "the Flower Street area"],
  lead="Bellflower homes from Downtown and the Simms Park area to the Somerset and Woodruff corridors deal with drywood termites, roof rats, German cockroaches, Argentine ants and day-biting mosquitoes.",
@@ -119,7 +119,7 @@ CITIES_B56 = {
 ),
 ("Racine", "WI"): dict(
  slug="racine", county="Racine County", county_wiki="Racine_County,_Wisconsin", wiki="Racine,_Wisconsin", kw="pest control Racine WI",
- secondary=["exterminator Racine WI"],
+ secondary=["pest control Racine", "exterminator Racine WI"],
  nearby=["Mount Pleasant", "Caledonia", "Sturtevant", "Kenosha"],
  hoods=["Downtown Racine", "the Southside Historic District", "Lakecrest", "Shorecrest", "School Section-Towerview", "Wolffs Town", "Island Park", "Cedar Bend", "Riverview", "Midtown", "the Lower First Ward", "the 12th Ward"],
  lead="Racine homes from Downtown and the Southside Historic District to Shorecrest, Riverview and Cedar Bend deal with mice, carpenter ants, bats, boxelder bugs and German cockroaches.",

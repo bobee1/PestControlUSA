@@ -1,9 +1,9 @@
-"""City pages, batch 59 (MT, CA, TX x2, RI, IA, CO, WI, ND, FL). 10-city batch. Standard keywords."""
+"""City pages, batch 59 (MT, CA, TX x2, RI, IA, CO, WI, ND, FL). 10-city batch. Keyword data: Semrush US, Nov 2026."""
 
 CITIES_B59 = {
 ("Missoula", "MT"): dict(
  slug="missoula", county="Missoula County", county_wiki="Missoula_County,_Montana", wiki="Missoula,_Montana", kw="pest control Missoula MT",
- secondary=["exterminator Missoula MT"],
+ secondary=["pest control Missoula", "exterminator Missoula MT"],
  nearby=["Lolo", "Frenchtown", "East Missoula", "Bonner"],
  hoods=["Lower Rattlesnake", "Upper Rattlesnake", "the Northside", "the Westside", "the Heart of Missoula", "the University District", "the South Hills", "Lewis and Clark", "Two Rivers", "River Road", "the Riverfront", "Franklin to the Fort"],
  lead="Missoula homes from the Lower Rattlesnake and Northside to the University District, the South Hills and Two Rivers deal with deer mice, yellowjackets, boxelder bugs, ticks and bears drawn to fruit and garbage.",
@@ -90,7 +90,7 @@ CITIES_B59 = {
 ),
 ("Pawtucket", "RI"): dict(
  slug="pawtucket", county="Providence County", county_wiki="Providence_County,_Rhode_Island", wiki="Pawtucket,_Rhode_Island", kw="pest control Pawtucket RI",
- secondary=["exterminator Pawtucket RI"],
+ secondary=["exterminator Pawtucket"],
  nearby=["Central Falls", "Providence", "East Providence", "Cumberland"],
  hoods=["Downtown Pawtucket", "Fairlawn", "Darlington", "Woodlawn", "Oak Hill", "Quality Hill", "Park Terrace", "Pleasant View", "the Slater Memorial Park area", "the Arts District", "the Blackstone River waterfront", "the Ten Mile River area"],
  lead="Pawtucket homes from Downtown and Fairlawn to Darlington, Oak Hill and Quality Hill deal with rats, mice, German cockroaches, bed bugs and carpenter ants.",
@@ -119,7 +119,7 @@ CITIES_B59 = {
 ),
 ("Iowa City", "IA"): dict(
  slug="iowa-city", county="Johnson County", county_wiki="Johnson_County,_Iowa", wiki="Iowa_City,_Iowa", kw="pest control Iowa City",
- secondary=["exterminator Iowa City IA"],
+ secondary=["exterminator Iowa City"],
  nearby=["Coralville", "North Liberty", "University Heights", "Hills"],
  hoods=["the Northside", "Goosetown", "Downtown Iowa City", "College Hill", "Longfellow", "Manville Heights", "Shimek", "Morningside-Glendale", "Lucas Farms", "Bluffwood", "Windsor Ridge", "the University of Iowa area"],
  lead="Iowa City homes from the Northside and Goosetown to College Hill, Manville Heights and Windsor Ridge deal with bed bugs, German cockroaches, mice, Asian lady beetles and mosquitoes.",
@@ -147,7 +147,7 @@ CITIES_B59 = {
          "Yes. Japanese beetles feed on roses, lindens and grapes in early summer, and their grubs eat lawn roots. Hand-pick adults into soapy water and treat lawns for grubs if damage is heavy.")],
 ),
 ("Missouri City", "TX"): dict(
- slug="missouri-city", county="Fort Bend County", county_wiki="Fort_Bend_County,_Texas", wiki="Missouri_City,_Texas", kw="pest control Missouri City TX",
+ slug="missouri-city", county="Fort Bend County", county_wiki="Fort_Bend_County,_Texas", wiki="Missouri_City,_Texas", kw="pest control Missouri City",
  secondary=["exterminator Missouri City TX"],
  nearby=["Sugar Land", "Stafford", "Pearland", "Houston"],
  hoods=["Quail Valley", "Sienna", "Lake Olympia", "the Riverstone area", "Fondren Park", "Buffalo Run", "the Texas Parkway corridor", "the Cartwright Road corridor", "the Highway 6 corridor", "the Oyster Creek area", "the Brazos River corridor", "the Fort Bend Parkway corridor"],
@@ -176,7 +176,7 @@ CITIES_B59 = {
          "Homes near the Brazos River corridor, lakes and greenbelts see water snakes, rat snakes and occasionally venomous species. Keep grass short, clear brush and control rodents.")],
 ),
 ("Broomfield", "CO"): dict(
- slug="broomfield", county="the City and County of Broomfield", county_wiki="Broomfield,_Colorado", wiki="Broomfield,_Colorado", kw="pest control Broomfield CO",
+ slug="broomfield", county="the City and County of Broomfield", county_wiki="Broomfield,_Colorado", wiki="Broomfield,_Colorado", kw="pest control Broomfield",
  secondary=["exterminator Broomfield CO"],
  nearby=["Westminster", "Louisville", "Superior", "Thornton"],
  hoods=["Anthem Highlands", "Anthem Ranch", "Arista", "Aspen Creek", "Brandywine", "Broadlands", "Broomfield Heights", "Cimarron Village", "Interlocken", "Palisade Park", "Wildgrass", "the Broomfield County Commons area"],
@@ -205,8 +205,8 @@ CITIES_B59 = {
          "Offices, hotels and restaurants in the Interlocken business park and near FlatIron Crossing see mice, ants and cockroaches in break rooms, kitchens and loading areas. Regular monitoring and sealing gaps keep problems down.")],
 ),
 ("Appleton", "WI"): dict(
- slug="appleton", county="Outagamie County", county_wiki="Outagamie_County,_Wisconsin", wiki="Appleton,_Wisconsin", kw="pest control Appleton WI",
- secondary=["exterminator Appleton WI"],
+ slug="appleton", county="Outagamie County", county_wiki="Outagamie_County,_Wisconsin", wiki="Appleton,_Wisconsin", kw="pest control Appleton",
+ secondary=["pest control Appleton WI", "exterminator Appleton WI"],
  nearby=["Grand Chute", "Kimberly", "Menasha", "Neenah"],
  hoods=["Downtown Appleton", "the College Avenue corridor", "the Lawrence University area", "the Fox River flats", "the Erb Park area", "the Pierce Park area", "the Telulah Park area", "the Memorial Park area", "the Lutz Park area", "the Jones Park area", "the Richmond Street corridor", "the Northland Avenue corridor"],
  lead="Appleton homes from Downtown and the Lawrence University area to the Fox River flats and the Erb and Pierce Park neighborhoods deal with lake flies, mice, carpenter ants, cluster flies and bats.",
@@ -263,8 +263,8 @@ CITIES_B59 = {
          "Older homes in the Cathedral District and Highland Acres often have bats in attics and cluster flies in wall voids. Bats must be excluded after pups can fly in late summer, and sealing gaps before fall stops most flies.")],
 ),
 ("Lauderhill", "FL"): dict(
- slug="lauderhill", county="Broward County", county_wiki="Broward_County,_Florida", wiki="Lauderhill,_Florida", kw="pest control Lauderhill FL",
- secondary=["exterminator Lauderhill FL"],
+ slug="lauderhill", county="Broward County", county_wiki="Broward_County,_Florida", wiki="Lauderhill,_Florida", kw="pest control Lauderhill",
+ secondary=["exterminator Lauderhill"],
  nearby=["Plantation", "Sunrise", "Lauderdale Lakes", "Tamarac"],
  hoods=["Inverrary", "the Hills of Inverrary", "the Falls of Inverrary", "the Courts of Inverrary", "the Central Broward Regional Park area", "the Lauderhill Performing Arts Center area", "the Oakland Park Boulevard corridor", "the Sunrise Boulevard corridor", "the University Drive corridor", "the NW 44th Street corridor", "the Florida's Turnpike corridor", "the Lauderhill Mall area"],
  lead="Lauderhill homes and condos from Inverrary and the Hills of Inverrary to the Central Broward Regional Park area deal with German cockroaches, termites, ghost ants, mosquitoes and rats.",

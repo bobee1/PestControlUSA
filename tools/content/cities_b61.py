@@ -1,4 +1,4 @@
-"""City pages, batch 61 (NY, MN, CA x2, MA, FL x2, IN, VA, TX). 10-city batch. Standard keywords."""
+"""City pages, batch 61 (NY, MN, CA x2, MA, FL x2, IN, VA, TX). 10-city batch. Keyword data: Semrush US, Nov 2026."""
 
 CITIES_B61 = {
 ("Mount Vernon", "NY"): dict(
@@ -60,8 +60,8 @@ CITIES_B61 = {
          "Warehouses and plants there face mice, rats, birds and stored product pests, especially around loading docks. Regular service with bait stations, door seals and written logs helps with audits and inspections.")],
 ),
 ("Turlock", "CA"): dict(
- slug="turlock", county="Stanislaus County", county_wiki="Stanislaus_County,_California", wiki="Turlock,_California", kw="pest control Turlock CA",
- secondary=["exterminator Turlock CA"],
+ slug="turlock", county="Stanislaus County", county_wiki="Stanislaus_County,_California", wiki="Turlock,_California", kw="pest control Turlock",
+ secondary=["pest control Turlock CA", "exterminator Turlock"],
  nearby=["Modesto", "Merced", "Ceres"],
  hoods=["Downtown Turlock", "the Stanislaus State area", "the Monte Vista Avenue corridor", "the Geer Road corridor", "the Golden State Boulevard corridor", "the Countryside Drive corridor", "the Highway 99 corridor", "the Donnelly Park area", "the Pedretti Park area", "the Columbia Park area", "the Stanislaus County Fairgrounds area", "the west side industrial area"],
  lead="Turlock homes, rentals and businesses from downtown and the Stanislaus State area to Monte Vista Avenue and the west side industrial area deal with ants, mosquitoes, rats, black widows and yellowjackets.",
@@ -90,7 +90,7 @@ CITIES_B61 = {
 ),
 ("Rocklin", "CA"): dict(
  slug="rocklin", county="Placer County", county_wiki="Placer_County,_California", wiki="Rocklin,_California", kw="pest control Rocklin CA",
- secondary=["exterminator Rocklin CA"],
+ secondary=["exterminator Rocklin"],
  nearby=["Roseville", "Lincoln", "Loomis", "Auburn"],
  hoods=["Stanford Ranch", "Whitney Oaks", "Whitney Ranch", "Downtown Rocklin", "Clover Valley", "the Sunset Whitney area", "the Quarry Park area", "the Johnson-Springview Park area", "the Sierra College area", "the Rocklin Road corridor", "the Sunset Boulevard corridor", "the I-80 corridor"],
  lead="Rocklin homes from Stanford Ranch and Whitney Oaks to Whitney Ranch, Clover Valley and downtown deal with ants, roof rats, black widows, yellowjackets and ticks.",
@@ -147,8 +147,8 @@ CITIES_B61 = {
          "German cockroaches show up in busy apartment buildings and restaurant kitchens downtown and along Route 9. Regular service, gel baits, good cleaning and sealing gaps around pipes keep them under control.")],
 ),
 ("Wesley Chapel", "FL"): dict(
- slug="wesley-chapel", county="Pasco County", county_wiki="Pasco_County,_Florida", wiki="Wesley_Chapel,_Florida", kw="pest control Wesley Chapel FL",
- secondary=["exterminator Wesley Chapel FL"],
+ slug="wesley-chapel", county="Pasco County", county_wiki="Pasco_County,_Florida", wiki="Wesley_Chapel,_Florida", kw="pest control Wesley Chapel",
+ secondary=["exterminator Wesley Chapel", "exterminator Wesley Chapel FL"],
  nearby=["Tampa", "Zephyrhills", "Land O' Lakes"],
  hoods=["Seven Oaks", "Meadow Pointe", "Wiregrass Ranch", "Saddlebrook", "Lexington Oaks", "Chapel Pines", "Country Walk", "Watergrass", "Bridgewater", "the Shops at Wiregrass area", "the Bruce B. Downs Boulevard corridor", "the State Road 54 and 56 corridor"],
  lead="Wesley Chapel homes from Seven Oaks and Meadow Pointe to Wiregrass Ranch, Saddlebrook and Lexington Oaks deal with fire ants, termites, cockroaches, mosquitoes and lawn pests.",
@@ -176,8 +176,8 @@ CITIES_B61 = {
          "Homes next to preserves, ponds and wooded edges can see raccoons, opossums, armadillos and snakes, and alligators sometimes turn up in ponds. Secure trash, seal gaps under decks and never feed wildlife.")],
 ),
 ("Noblesville", "IN"): dict(
- slug="noblesville", county="Hamilton County", county_wiki="Hamilton_County,_Indiana", wiki="Noblesville,_Indiana", kw="pest control Noblesville IN",
- secondary=["exterminator Noblesville IN"],
+ slug="noblesville", county="Hamilton County", county_wiki="Hamilton_County,_Indiana", wiki="Noblesville,_Indiana", kw="pest control Noblesville",
+ secondary=["exterminator Noblesville"],
  nearby=["Fishers", "Carmel", "Westfield", "Indianapolis"],
  hoods=["Downtown Noblesville", "the Courthouse Square area", "West Noblesville", "the Morse Reservoir area", "the Forest Park area", "the Potter's Bridge Park area", "the White River Greenway area", "the Hamilton Town Center area", "the Hamilton County Fairgrounds area", "the State Road 37 corridor", "the Conner Street corridor", "the historic neighborhoods near downtown"],
  lead="Noblesville homes and businesses from downtown and the Courthouse Square to West Noblesville, Morse Reservoir and Hamilton Town Center deal with mosquitoes, ticks, mice, carpenter ants and Asian lady beetles.",
@@ -205,7 +205,7 @@ CITIES_B61 = {
          "Yes. New homes near open fields often see mice in fall when crops are harvested. Seal gaps around garage doors, utility lines and foundations, and keep bird seed and pet food in sealed bins.")],
 ),
 ("Tamarac", "FL"): dict(
- slug="tamarac", county="Broward County", county_wiki="Broward_County,_Florida", wiki="Tamarac,_Florida", kw="pest control Tamarac FL",
+ slug="tamarac", county="Broward County", county_wiki="Broward_County,_Florida", wiki="Tamarac,_Florida", kw="pest control Tamarac",
  secondary=["exterminator Tamarac FL"],
  nearby=["Fort Lauderdale", "Coral Springs", "Sunrise", "Lauderhill", "Margate"],
  hoods=["Mainlands of Tamarac Lakes", "Kings Point", "the Woodlands", "Tamarac Lakes South", "the Westwood communities", "the Colony West Golf Club area", "the Tamarac Sports Complex area", "the Commercial Boulevard corridor", "the University Drive corridor", "the State Road 7 corridor", "the McNab Road corridor", "the Prospect Road area"],
@@ -235,7 +235,7 @@ CITIES_B61 = {
 ),
 ("Centreville", "VA"): dict(
  slug="centreville", county="Fairfax County", county_wiki="Fairfax_County,_Virginia", wiki="Centreville,_Virginia", kw="pest control Centreville VA",
- secondary=["exterminator Centreville VA"],
+ secondary=["exterminator Centreville"],
  nearby=["Chantilly", "Fairfax", "Manassas", "Reston"],
  hoods=["Little Rocky Run", "Centre Ridge", "Country Club Manor", "Centre Heights", "Historic Centreville", "the Centreville Square area", "the Cub Run Stream Valley area", "the Rocky Run area", "the Route 29 corridor", "the Route 28 corridor", "the Braddock Road corridor", "the Old Centreville Road area"],
  lead="Centreville homes and townhouses from Little Rocky Run and Centre Ridge to Country Club Manor and Historic Centreville deal with deer ticks, stink bugs, termites, mice and camel crickets.",
@@ -263,8 +263,8 @@ CITIES_B61 = {
          "Camel crickets love cool, damp basements and garages. Run a dehumidifier, fix leaks and drainage, seal gaps around doors and windows, and use sticky traps along walls to cut their numbers.")],
 ),
 ("Harlingen", "TX"): dict(
- slug="harlingen", county="Cameron County", county_wiki="Cameron_County,_Texas", wiki="Harlingen,_Texas", kw="pest control Harlingen TX",
- secondary=["exterminator Harlingen TX"],
+ slug="harlingen", county="Cameron County", county_wiki="Cameron_County,_Texas", wiki="Harlingen,_Texas", kw="pest control Harlingen",
+ secondary=["pest control Harlingen TX", "exterminator Harlingen TX"],
  nearby=["Brownsville", "McAllen", "San Benito", "Weslaco"],
  hoods=["Downtown Harlingen", "the Jackson Street district", "Treasure Hills", "the Arroyo Colorado area", "the Arroyo Hike and Bike Trail area", "the Harlingen Thicket area", "the Lon C. Hill Park area", "the Tony Butler Golf Course area", "the Marine Military Academy area", "the Valley International Airport area", "the Ed Carey Drive corridor", "the Expressway 83 corridor"],
  lead="Harlingen homes and businesses from downtown and Jackson Street to Treasure Hills, the Arroyo Colorado and Ed Carey Drive deal with mosquitoes, fire ants, termites, cockroaches and rats.",

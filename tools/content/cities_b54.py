@@ -1,4 +1,4 @@
-"""City pages, batch 54 (TX, IN, AL, IL, FL). Standard keywords; no new Semrush pulls."""
+"""City pages, batch 54 (TX, IN, AL, IL, FL). Keyword data: Semrush US, Nov 2026."""
 
 CITIES_B54 = {
 ("Georgetown", "TX"): dict(
@@ -31,8 +31,8 @@ CITIES_B54 = {
          "The Georgetown salamander is a federally threatened species found in springs and caves in the area, and rules protect the water around its habitat. Licensed pros choose products and methods that keep runoff away from creeks and springs.")],
 ),
 ("Bloomington", "IN"): dict(
- slug="bloomington", county="Monroe County", county_wiki="Monroe_County,_Indiana", wiki="Bloomington,_Indiana", kw="pest control Bloomington IN",
- secondary=["exterminator Bloomington IN"],
+ slug="bloomington", county="Monroe County", county_wiki="Monroe_County,_Indiana", wiki="Bloomington,_Indiana", kw="pest control Bloomington Indiana",
+ secondary=["exterminator Bloomington Indiana"],
  nearby=["Ellettsville", "Spencer", "Bedford", "Nashville"],
  hoods=["Downtown Bloomington", "Prospect Hill", "Elm Heights", "Bryan Park", "McDoel Gardens", "Garden Hill", "Maple Heights", "the Near West Side", "Old Northeast", "Park Ridge", "Blue Ridge", "the Indiana University area"],
  lead="Bloomington homes from Prospect Hill and Elm Heights to Bryan Park, Park Ridge and the IU campus area deal with ticks, brown recluses, stink bugs, mice and bed bugs.",
@@ -119,7 +119,7 @@ CITIES_B54 = {
 ),
 ("Kendall", "FL"): dict(
  slug="kendall", county="unincorporated Miami-Dade County", county_wiki="Miami-Dade_County,_Florida", wiki="Kendall,_Florida", kw="pest control Kendall FL",
- secondary=["exterminator Kendall FL"],
+ secondary=["pest control Kendall", "exterminator Kendall FL"],
  nearby=["Pinecrest", "South Miami", "Palmetto Bay", "Kendale Lakes"],
  hoods=["Dadeland", "the Dadeland North station area", "the Kendall Drive corridor", "the Snapper Creek canal area", "the Baptist Hospital area", "the Miami Dade College Kendall Campus area", "the Kendall Indian Hammocks Park area", "the Killian Parkway area", "the Sunset Drive corridor", "the Galloway Road corridor", "the SW 104th Street corridor", "the Kings Creek area"],
  lead="Kendall homes from Dadeland and the Kendall Drive corridor to the Snapper Creek canal area and Killian Parkway deal with termites, roaches, mosquitoes, ghost ants and rats.",

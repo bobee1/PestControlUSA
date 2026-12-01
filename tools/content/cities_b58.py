@@ -1,9 +1,9 @@
-"""City pages, batch 58 (IL x3, CO, FL, NY, MI x2, CA, WA). First 10-city batch. Standard keywords."""
+"""City pages, batch 58 (IL x3, CO, FL, NY, MI x2, CA, WA). First 10-city batch. Keyword data: Semrush US, Nov 2026."""
 
 CITIES_B58 = {
 ("Schaumburg", "IL"): dict(
  slug="schaumburg", county="Cook County", county_wiki="Cook_County,_Illinois", wiki="Schaumburg,_Illinois", kw="pest control Schaumburg IL",
- secondary=["exterminator Schaumburg IL"],
+ secondary=["exterminator Schaumburg"],
  nearby=["Hoffman Estates", "Elk Grove Village", "Rolling Meadows", "Palatine"],
  hoods=["Town Square", "the Woodfield area", "the Spring Valley area", "Weathersfield", "Lexington Village", "the Schaumburg Road corridor", "the Atcher Island area", "Olde Schaumburg Centre", "the Busse Woods area", "the Golf Road corridor", "the Meacham Road corridor", "the Roselle Road corridor"],
  lead="Schaumburg homes and businesses from Town Square and the Woodfield area to Weathersfield, Lexington Village and the edge of Busse Woods deal with mice, German cockroaches, bed bugs, deer ticks and mosquitoes.",
@@ -31,8 +31,8 @@ CITIES_B58 = {
          "Yes. Busse Woods' flatwoods include black ash, which emerald ash borer threatens, and many ash trees across Schaumburg have been lost. Talk to a licensed arborist about treating valuable ash trees and removing dead ones before they fall.")],
 ),
 ("Castle Rock", "CO"): dict(
- slug="castle-rock", county="Douglas County", county_wiki="Douglas_County,_Colorado", wiki="Castle_Rock,_Colorado", kw="pest control Castle Rock CO",
- secondary=["exterminator Castle Rock CO"],
+ slug="castle-rock", county="Douglas County", county_wiki="Douglas_County,_Colorado", wiki="Castle_Rock,_Colorado", kw="pest control Castle Rock",
+ secondary=["exterminator Castle Rock", "pest control Castle Rock CO"],
  nearby=["Castle Pines", "Parker", "Larkspur", "Franktown"],
  hoods=["Downtown Castle Rock", "The Meadows", "Crystal Valley Ranch", "Plum Creek", "Red Hawk", "Castlewood Ranch", "Cobblestone Ranch", "Founders Village", "Diamond Ridge", "Castle Highlands", "Terrain", "the Rock Park area"],
  lead="Castle Rock homes from Downtown and The Meadows to Crystal Valley Ranch, Plum Creek and Castlewood Ranch deal with rattlesnakes, mice, voles, yellowjackets and miller moths.",
@@ -61,7 +61,7 @@ CITIES_B58 = {
 ),
 ("Evanston", "IL"): dict(
  slug="evanston", county="Cook County", county_wiki="Cook_County,_Illinois", wiki="Evanston,_Illinois", kw="pest control Evanston IL",
- secondary=["exterminator Evanston IL"],
+ secondary=["exterminator Evanston"],
  nearby=["Skokie", "Wilmette", "Chicago"],
  hoods=["Downtown Evanston", "Northwestern University area", "the Lakeshore Historic District", "Southeast Evanston", "Central Street", "Northwest Evanston", "West Evanston", "the Main-Dempster Mile", "the Ridge Historic District", "the Dempster Street area", "the Chicago Avenue corridor", "the Canal Shores area"],
  lead="Evanston homes and businesses from Downtown and Northwestern to Central Street, Southeast Evanston and the Main-Dempster Mile deal with rats, mice, German cockroaches, bed bugs and mosquitoes.",
@@ -89,8 +89,8 @@ CITIES_B58 = {
          "Contact the North Shore Mosquito Abatement District, which serves Evanston, to report stagnant water in roadside ditches, flooded yards and similar spots. At home, empty containers weekly and clean gutters.")],
 ),
 ("Doral", "FL"): dict(
- slug="doral", county="Miami-Dade County", county_wiki="Miami-Dade_County,_Florida", wiki="Doral,_Florida", kw="pest control Doral FL",
- secondary=["exterminator Doral FL"],
+ slug="doral", county="Miami-Dade County", county_wiki="Miami-Dade_County,_Florida", wiki="Doral,_Florida", kw="pest control Doral",
+ secondary=[],
  nearby=["Miami Springs", "Sweetwater", "Medley", "Fontainebleau"],
  hoods=["Downtown Doral", "Doral Estates", "Doral Isles", "Doral Park", "Costa del Sol", "the Doral Central Park area", "the Trump National Doral area", "the CityPlace Doral area", "the NW 41st Street corridor", "the NW 107th Avenue corridor", "the Doral warehouse district", "the Doral Legacy Park area"],
  lead="Doral homes and businesses from Downtown Doral and Doral Isles to Doral Park, Costa del Sol and the warehouse district deal with Aedes mosquitoes, termites, German cockroaches, ghost ants and rats.",
@@ -118,8 +118,8 @@ CITIES_B58 = {
          "Homes near golf course lakes and canals see more mosquitoes in the rainy season, though most backyard Aedes mosquitoes breed in small containers at home. Empty and scrub containers weekly and repair screens.")],
 ),
 ("Cheektowaga", "NY"): dict(
- slug="cheektowaga", county="Erie County", county_wiki="Erie_County,_New_York", wiki="Cheektowaga,_New_York", kw="pest control Cheektowaga NY",
- secondary=["exterminator Cheektowaga NY"],
+ slug="cheektowaga", county="Erie County", county_wiki="Erie_County,_New_York", wiki="Cheektowaga,_New_York", kw="pest control Cheektowaga",
+ secondary=["exterminator Cheektowaga"],
  nearby=["Depew", "Sloan", "Buffalo", "Amherst"],
  hoods=["Cleveland Hill", "Pine Hill", "Maryvale", "Bellevue", "Doyle", "U-Crest", "the Walden Galleria area", "the Buffalo Niagara International Airport area", "the Harlem Road corridor", "the Union Road corridor", "the Reinstein Woods area", "the Cheektowaga Town Park area"],
  lead="Cheektowaga homes from Cleveland Hill and Pine Hill to Maryvale, Bellevue and the airport area deal with house mice, cluster flies, stink bugs, carpenter ants and yellowjackets.",
@@ -147,8 +147,8 @@ CITIES_B58 = {
          "Hotels, restaurants and stores near Buffalo Niagara International Airport and the Walden Galleria see mice, German cockroaches and bed bugs from heavy traffic. Regular service, sealing gaps and quick response keep problems from spreading.")],
 ),
 ("Arlington Heights", "IL"): dict(
- slug="arlington-heights", county="Cook County", county_wiki="Cook_County,_Illinois", wiki="Arlington_Heights,_Illinois", kw="pest control Arlington Heights IL",
- secondary=["exterminator Arlington Heights IL"],
+ slug="arlington-heights", county="Cook County", county_wiki="Cook_County,_Illinois", wiki="Arlington_Heights,_Illinois", kw="pest control Arlington Heights",
+ secondary=["pest control Arlington Heights IL", "exterminator Arlington Heights IL"],
  nearby=["Palatine", "Mount Prospect", "Rolling Meadows", "Buffalo Grove"],
  hoods=["Downtown Arlington Heights", "the Historic Arlington Neighborhood Association area", "the Lake Arlington area", "the Arlington Park area", "the Recreation Park area", "the Frontier Park area", "the Camelot Park area", "the Pioneer Park area", "the Rand Road corridor", "the Northwest Highway corridor", "the Arlington Heights Road corridor", "the Palatine Road corridor"],
  lead="Arlington Heights homes from Downtown and the historic district to Lake Arlington, Frontier Park and the Arlington Park area deal with mice, rats, carpenter ants, mosquitoes and yellowjackets.",
@@ -205,8 +205,8 @@ CITIES_B58 = {
          "Rental homes and apartments near Oakland University turn over often, and used furniture can carry bed bugs and German cockroaches. Inspect secondhand items and report problems to the landlord quickly.")],
 ),
 ("Southfield", "MI"): dict(
- slug="southfield", county="Oakland County", county_wiki="Oakland_County,_Michigan", wiki="Southfield,_Michigan", kw="pest control Southfield MI",
- secondary=["exterminator Southfield MI"],
+ slug="southfield", county="Oakland County", county_wiki="Oakland_County,_Michigan", wiki="Southfield,_Michigan", kw="pest control Southfield",
+ secondary=["pest control Southfield MI"],
  nearby=["Lathrup Village", "Oak Park", "Farmington Hills", "Detroit"],
  hoods=["Southfield City Centre", "the Southfield Town Center area", "the Northland area", "the Evergreen Road corridor", "the Telegraph Road corridor", "the Northwestern Highway corridor", "the Civic Center area", "the Lawrence Technological University area", "the Beech Woods Park area", "the Carpenter Lake Nature Preserve area", "the Eight Mile Road corridor", "the Rouge River parks area"],
  lead="Southfield homes and businesses from City Centre and the Town Center to the Northland area and the Rouge River parks deal with mice, rats, German cockroaches, carpenter ants and bed bugs.",
@@ -235,7 +235,7 @@ CITIES_B58 = {
 ),
 ("Pittsburg", "CA"): dict(
  slug="pittsburg", county="Contra Costa County", county_wiki="Contra_Costa_County,_California", wiki="Pittsburg,_California", kw="pest control Pittsburg CA",
- secondary=["exterminator Pittsburg CA"],
+ secondary=[],
  nearby=["Antioch", "Bay Point", "Concord", "Clayton"],
  hoods=["Old Town Pittsburg", "the Pittsburg Marina area", "the Pittsburg Waterfront", "Oak Hills", "San Marco", "Vista Del Mar", "the Delta View Golf Course area", "the Railroad Avenue corridor", "the Leland Road corridor", "the Bailey Road corridor", "the Buchanan Road corridor", "the Los Medanos College area"],
  lead="Pittsburg homes from Old Town and the marina to Oak Hills, San Marco and Vista Del Mar deal with mosquitoes, roof rats, Argentine ants, black widows and yellowjackets.",

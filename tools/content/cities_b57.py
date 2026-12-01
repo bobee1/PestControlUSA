@@ -1,9 +1,9 @@
-"""City pages, batch 57 (IN, MN, CA, MI, SD). Standard keywords; no new Semrush pulls."""
+"""City pages, batch 57 (IN, MN, CA, MI, SD). Keyword data: Semrush US, Nov 2026."""
 
 CITIES_B57 = {
 ("Hammond", "IN"): dict(
- slug="hammond", county="Lake County", county_wiki="Lake_County,_Indiana", wiki="Hammond,_Indiana", kw="pest control Hammond IN",
- secondary=["exterminator Hammond IN"],
+ slug="hammond", county="Lake County", county_wiki="Lake_County,_Indiana", wiki="Hammond,_Indiana", kw="pest control Hammond Indiana",
+ secondary=["exterminator Hammond Indiana"],
  nearby=["Munster", "Highland", "Whiting", "East Chicago"],
  hoods=["Robertsdale", "North Hammond", "Central Hammond", "Downtown Hammond", "South Hammond", "Woodmar", "Hessville", "Schleicher", "Five Points", "Pulaski Park", "Water Gardens", "the Marina District"],
  lead="Hammond homes from Robertsdale and North Hammond to Woodmar, Hessville and South Hammond deal with Norway rats, house mice, German cockroaches, mosquitoes and lake insects.",
@@ -90,7 +90,7 @@ CITIES_B57 = {
 ),
 ("Wyoming", "MI"): dict(
  slug="wyoming", county="Kent County", county_wiki="Kent_County,_Michigan", wiki="Wyoming,_Michigan", kw="pest control Wyoming MI",
- secondary=["exterminator Wyoming MI"],
+ secondary=[],
  nearby=["Grand Rapids", "Kentwood", "Grandville", "Byron Center"],
  hoods=["Godwin Heights", "Home Acres", "Wyoming Park", "the Burlingame Avenue area", "the 28th Street corridor", "the Buck Creek Nature Preserve area", "the Lemery Park area", "the Division Avenue corridor", "the Rogers Plaza area", "the Gezon Parkway area", "the Kent Trails area", "the 44th Street corridor"],
  lead="Wyoming homes from Godwin Heights and Wyoming Park to Home Acres and the Buck Creek area deal with house mice, carpenter ants, yellowjackets, stink bugs and mosquitoes.",
@@ -118,8 +118,8 @@ CITIES_B57 = {
          "28th Street has been Wyoming's main commercial strip since Rogers Plaza, the first shopping mall in Kent County, opened there, and its restaurants, groceries and stores see mice, German cockroaches and flies in kitchens, storerooms and loading areas. Regular service, sealing gaps around doors and pipes, and lidded dumpsters away from entrances keep problems down.")],
 ),
 ("Rapid City", "SD"): dict(
- slug="rapid-city", county="Pennington County", county_wiki="Pennington_County,_South_Dakota", wiki="Rapid_City,_South_Dakota", kw="pest control Rapid City SD",
- secondary=["exterminator Rapid City SD"],
+ slug="rapid-city", county="Pennington County", county_wiki="Pennington_County,_South_Dakota", wiki="Rapid_City,_South_Dakota", kw="pest control Rapid City",
+ secondary=["pest control Rapid City SD", "exterminator Rapid City SD"],
  nearby=["Box Elder", "Black Hawk", "Summerset", "Piedmont"],
  hoods=["Downtown Rapid City", "the West Boulevard Historic District", "the Canyon Lake area", "Robbinsdale", "North Rapid", "the Rapid Creek greenway area", "the Skyline Drive area", "Red Rocks", "the Meadowbrook area", "the Sheridan Lake Road corridor", "the Jackson Boulevard corridor", "the Baken Park area"],
  lead="Rapid City homes from Downtown and West Boulevard to Robbinsdale, Red Rocks and the Canyon Lake area deal with deer mice, raccoons and skunks, yellowjackets, boxelder bugs and mosquitoes.",

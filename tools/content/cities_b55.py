@@ -1,4 +1,4 @@
-"""City pages, batch 55 (WA, CA, TX). Standard keywords; no new Semrush pulls."""
+"""City pages, batch 55 (WA, CA, TX). Keyword data: Semrush US, Nov 2026."""
 
 CITIES_B55 = {
 ("Pasco", "WA"): dict(
@@ -32,7 +32,7 @@ CITIES_B55 = {
 ),
 ("Milpitas", "CA"): dict(
  slug="milpitas", county="Santa Clara County", county_wiki="Santa_Clara_County,_California", wiki="Milpitas,_California", kw="pest control Milpitas",
- secondary=["exterminator Milpitas CA"],
+ secondary=["pest control Milpitas CA"],
  hoods=["the Main Street area", "the Great Mall area", "the Milpitas Transit Area", "the Park Victoria area", "Sunnyhills", "Summitpointe", "the Milpitas foothills", "the Calaveras Boulevard corridor", "the Coyote Creek Trail area", "the Berryessa Creek area", "the Dixon Landing Road area", "the Murphy Ranch Road area"],
  lead="Milpitas homes from the Main Street area and Sunnyhills to Park Victoria, Summitpointe and the Transit Area deal with mosquitoes, ground squirrels, Argentine ants, roof rats and German cockroaches.",
  quick="Pest control in Milpitas usually covers mosquitoes along Coyote Creek and the bay, including invasive Aedes aegypti, ground squirrels in the eastern foothills, Argentine ants, roof rats, and German cockroaches in apartments and restaurants.",
@@ -59,8 +59,8 @@ CITIES_B55 = {
          "German cockroaches spread through shared walls, plumbing chases and trash rooms in large apartment and condo complexes. Ask management to treat neighboring units together and seal gaps under sinks and around appliances.")],
 ),
 ("Carmichael", "CA"): dict(
- slug="carmichael", county="unincorporated Sacramento County", county_wiki="Sacramento_County,_California", wiki="Carmichael,_California", kw="pest control Carmichael CA",
- secondary=["exterminator Carmichael CA"],
+ slug="carmichael", county="unincorporated Sacramento County", county_wiki="Sacramento_County,_California", wiki="Carmichael,_California", kw="pest control Carmichael",
+ secondary=["pest control Carmichael CA"],
  nearby=["Fair Oaks", "Citrus Heights", "Arden-Arcade", "Rancho Cordova"],
  hoods=["Wilhaggin", "Del Dayo", "the Carmichael Town Center area", "the Ancil Hoffman Park area", "the Carmichael Park area", "the Fair Oaks Boulevard corridor", "the Marconi Avenue corridor", "the Manzanita Avenue corridor", "the Carmichael Creek area", "the Jensen Botanical Garden area", "the Gibbons Park area", "the Winding Way area"],
  lead="Carmichael homes from Wilhaggin and Del Dayo to the Ancil Hoffman Park area and Carmichael Creek deal with ticks, yellowjackets, roof rats, termites and gophers.",
@@ -89,7 +89,7 @@ CITIES_B55 = {
 ),
 ("Chino Hills", "CA"): dict(
  slug="chino-hills", county="San Bernardino County", county_wiki="San_Bernardino_County,_California", wiki="Chino_Hills,_California", kw="pest control Chino Hills",
- secondary=["exterminator Chino Hills CA"],
+ secondary=["exterminator Chino Hills"],
  hoods=["Los Serranos", "Carbon Canyon", "Sleepy Hollow", "Butterfield Ranch", "Vellano", "Rolling Ridge", "Woodview", "the Shoppes at Chino Hills area", "the Chino Hills State Park area", "the Grand Avenue corridor", "the Chino Hills Parkway corridor", "the Peyton Drive corridor"],
  lead="Chino Hills homes from Los Serranos and Carbon Canyon to Butterfield Ranch, Vellano and Rolling Ridge deal with rattlesnakes, ground squirrels, roof rats, black widows and ticks.",
  quick="Pest control in Chino Hills usually covers rattlesnakes near Chino Hills State Park and the canyons, ground squirrels and gophers on slopes, roof rats in trees and ivy, black widows, and ticks along the trails.",
@@ -116,8 +116,8 @@ CITIES_B55 = {
          "They can. Fires and fuel-break clearing push ground squirrels, rats, rattlesnakes and coyotes out of the burned hills toward the nearest homes. After a fire or major brush clearing nearby, walk the house, close gaps under decks and sheds and set traps at the first sign of rodents.")],
 ),
 ("Flower Mound", "TX"): dict(
- slug="flower-mound", county="Denton County", county_wiki="Denton_County,_Texas", wiki="Flower_Mound,_Texas", kw="pest control Flower Mound TX",
- secondary=["exterminator Flower Mound TX"],
+ slug="flower-mound", county="Denton County", county_wiki="Denton_County,_Texas", wiki="Flower_Mound,_Texas", kw="pest control Flower Mound",
+ secondary=["pest control Flower Mound TX", "exterminator Flower Mound TX"],
  nearby=["Lewisville", "Highland Village", "Grapevine", "Argyle"],
  hoods=["Bridlewood", "Wellington", "Lake Forest", "Lake Bluff", "Stone Creek", "Point Noble", "Bella Lago", "River Oaks", "Wichita Chase", "Emerald Bay", "Chateau Du Lac", "the Twin Coves Park area"],
  lead="Flower Mound homes from Bridlewood and Wellington to Lake Forest, Point Noble and Emerald Bay deal with fire ants, termites, mosquitoes, copperheads and scorpions.",

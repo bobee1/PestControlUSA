@@ -3,16 +3,17 @@
 **Site:** PestHalt · nationwide pest control referral site · target domain **pesthalt.us** (not yet purchased)
 **Repo:** github.com/bobee1/PestControlUSA · **Owner/operator:** Anjam Javed
 **Phone (temporary):** (800) 555-0199 → replace with the real toll-free number before launch
-**Last updated:** 2026-11-29 (Build 65)
+**Last updated:** 2026-11-30 (Build 65 + Semrush catch-up)
 
 ## Previous step — Build 65: batch 61 (10 cities) + top-up ✅
 - New: Mount Vernon NY, Lakeville MN, Turlock CA, Rocklin CA, Framingham MA, Wesley Chapel FL, Noblesville IN, Tamarac FL, Centreville VA, Harlingen TX. All 1,492–1,576 words (median 1,477).
 - New sections lifted Danbury to 68.2%, Iowa City to 68.1% and Springfield MO to 67.0%.
 - 630 pages (554 city). Uniqueness average 72%, lowest 63.9% (Fishers). Audit: 0 issues.
 
-## Semrush catch-up (Build 65) ✅ partial
-- 800 units checked 21 of the 95 pages built without Semrush data (Longview TX through Rancho Cordova CA); keywords updated, details in the register.
-- 74 pages still to check, starting with Frederick MD (batch 51) through Harlingen TX (batch 61). Needs about 2,960 units at 40 per page.
+## Semrush catch-up ✅ complete (2026-11-30)
+- All 95 pages built without Semrush data are now checked and their target keywords set (21 on 2026-11-29, 74 on 2026-11-30). Details in the register.
+- Template: when a city's best keyword uses the full state name (e.g. "Hammond Indiana"), the page text now uses "City, State".
+- Semrush balance after the run: 47,290 units. New batches go back to a Semrush check per city.
 
 ## Next step — Build 66
 - Next 10 cities by population (Poinciana FL, Marysville WA, Saint Joseph MO, Lake Elsinore CA, Camden NJ, Johnson City TN, Rogers AR, Blaine MN, Wilmington DE, Dothan AL).

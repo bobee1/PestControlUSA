@@ -1,4 +1,4 @@
-"""City pages, batch 52 (CA, UT, TX, MN). Standard keywords; no new Semrush pulls."""
+"""City pages, batch 52 (CA, UT, TX, MN). Keyword data: Semrush US, Nov 2026."""
 
 CITIES_B52 = {
 ("Lakewood", "CA"): dict(
@@ -31,7 +31,7 @@ CITIES_B52 = {
 ),
 ("South Jordan", "UT"): dict(
  slug="south-jordan", county="Salt Lake County", county_wiki="Salt_Lake_County,_Utah", wiki="South_Jordan,_Utah", kw="pest control South Jordan",
- secondary=["exterminator South Jordan UT"],
+ secondary=["exterminator South Jordan"],
  hoods=["Daybreak", "the Oquirrh Lake area", "Lake Village", "North Station", "Glenmoor", "the Jordan River Parkway area", "the Towne Center area", "the South Jordan Parkway corridor", "the Redwood Road corridor", "the Bangerter Highway corridor", "the 10400 South corridor", "the Equestrian Park area"],
  lead="South Jordan homes from Daybreak and the Oquirrh Lake area to Glenmoor and the Jordan River Parkway deal with mosquitoes, mice, wasps, black widows and boxelder bugs.",
  quick="Pest control in South Jordan usually covers mosquitoes near the Jordan River and Daybreak's lake and watercourse, house mice and voles in new construction, yellowjackets and paper wasps, black widows in window wells, and boxelder bugs in fall.",
@@ -58,8 +58,8 @@ CITIES_B52 = {
          "Those are usually vole runways. Voles tunnel under snow cover and chew grass, roots and bark, especially near open land. Rake out damaged areas, keep grass trimmed in fall and wrap young tree trunks with wire mesh.")],
 ),
 ("Pharr", "TX"): dict(
- slug="pharr", county="Hidalgo County", county_wiki="Hidalgo_County,_Texas", wiki="Pharr,_Texas", kw="pest control Pharr TX",
- secondary=["exterminator Pharr TX"],
+ slug="pharr", county="Hidalgo County", county_wiki="Hidalgo_County,_Texas", wiki="Pharr,_Texas", kw="pest control Pharr",
+ secondary=["exterminator Pharr", "pest control Pharr TX"],
  hoods=["Downtown Pharr", "North Pharr", "South Pharr", "Las Milpas", "Buchanan Estates", "the Pharr International Bridge area", "the US 281 corridor", "the Cage Boulevard corridor", "the Business 83 corridor", "the Jackson Road corridor", "the Sugar Road corridor", "the Hike and Bike Trail area"],
  lead="Pharr homes and businesses from Downtown and North Pharr to South Pharr, Las Milpas and the bridge area deal with roaches, fire ants, mosquitoes, termites and rodents.",
  quick="Pest control in Pharr usually covers American and German cockroaches, fire ants after rain, mosquitoes including Aedes aegypti, subterranean termites, and rodents and flies around produce warehouses and cold storage.",
@@ -115,7 +115,7 @@ CITIES_B52 = {
 ),
 ("Perris", "CA"): dict(
  slug="perris", county="Riverside County", county_wiki="Riverside_County,_California", wiki="Perris,_California", kw="pest control Perris CA",
- secondary=["exterminator Perris CA"],
+ secondary=["exterminator Perris"],
  hoods=["Downtown Perris", "May Ranch", "Green Valley", "Monument Park", "Monument Ranch", "the Lake Perris area", "the Perris Valley Airport area", "the Ramona Expressway corridor", "the Interstate 215 corridor", "the Perris Boulevard corridor", "the Nuevo Road corridor", "the Harley Knox Boulevard industrial area"],
  lead="Perris homes from Downtown and May Ranch to Green Valley, Monument Park and the Lake Perris area deal with mosquitoes, black widows, ants, rodents and termites.",
  quick="Pest control in Perris usually covers mosquitoes including invasive Aedes aegypti, black widows in block walls and garages, Argentine and harvester ants, mice and ground squirrels near open land and warehouses, and subterranean termites.",

@@ -1,9 +1,9 @@
-"""City pages, batch 53 (VA, AR, CA). Standard keywords; no new Semrush pulls."""
+"""City pages, batch 53 (VA, AR, CA). Keyword data: Semrush US, Nov 2026."""
 
 CITIES_B53 = {
 ("Lynchburg", "VA"): dict(
  slug="lynchburg", county="the independent City of Lynchburg", county_wiki="Lynchburg,_Virginia", wiki="Lynchburg,_Virginia", kw="pest control Lynchburg VA",
- secondary=["exterminator Lynchburg VA"],
+ secondary=["exterminator Lynchburg VA", "pest control Lynchburg"],
  nearby=["Madison Heights", "Forest", "Timberlake", "Rustburg"],
  hoods=["Downtown Lynchburg", "Daniel's Hill", "Diamond Hill", "Garland Hill", "Federal Hill", "College Hill", "White Rock Hill", "Rivermont", "Fairview Heights", "Tinbridge Hill", "the Liberty University area", "the Boonsboro area"],
  lead="Lynchburg homes from Downtown and Daniel's Hill to Rivermont, Garland Hill and the Liberty University area deal with termites, carpenter bees, stink bugs, mice and ticks.",
@@ -61,7 +61,7 @@ CITIES_B53 = {
 ),
 ("Tustin", "CA"): dict(
  slug="tustin", county="Orange County", county_wiki="Orange_County,_California", wiki="Tustin,_California", kw="pest control Tustin",
- secondary=["exterminator Tustin CA"],
+ secondary=["exterminator Tustin"],
  hoods=["Old Town Tustin", "Tustin Legacy", "Tustin Ranch", "Tustin Meadows", "Peppertree", "Laurelwood", "Columbus Grove", "Columbus Square", "Greenwood", "Aliso", "the Citrus Ranch Park area", "the Peters Canyon area"],
  lead="Tustin homes from Old Town and Tustin Meadows to Tustin Ranch and Tustin Legacy deal with drywood termites, roof rats, Argentine ants, mosquitoes and ground squirrels.",
  quick="Pest control in Tustin usually covers drywood termites in older homes and mature trees, roof rats in the city's large tree canopy and backyard citrus, Argentine ants, daytime-biting mosquitoes, and ground squirrels near open space.",
@@ -88,8 +88,8 @@ CITIES_B53 = {
          "Yes. The Asian citrus psyllid spreads huanglongbing, a disease that kills citrus trees, and it's found across Southern California. If you see tiny mottled-brown insects on new citrus leaves, contact the California Department of Food and Agriculture's citrus program, and don't move citrus plants or cuttings.")],
 ),
 ("Upland", "CA"): dict(
- slug="upland", county="San Bernardino County", county_wiki="San_Bernardino_County,_California", wiki="Upland,_California", kw="pest control Upland CA",
- secondary=["exterminator Upland CA"],
+ slug="upland", county="San Bernardino County", county_wiki="San_Bernardino_County,_California", wiki="Upland,_California", kw="pest control Upland",
+ secondary=["pest control Upland CA", "exterminator Upland CA"],
  hoods=["Historic Downtown Upland", "the Euclid Avenue corridor", "the Victorian Row district", "the Stowell district", "the Arrow/Laurel bungalow district", "The Colonies", "North Upland", "the Foothill Boulevard corridor", "the San Antonio Creek area", "the Memorial Park area", "the Cable Airport area", "Upland Hills"],
  lead="Upland homes from Historic Downtown and Euclid Avenue to The Colonies and North Upland deal with roof rats, termites, black widows, bees and mosquitoes.",
  quick="Pest control in Upland usually covers roof rats in mature trees and old citrus, drywood and subterranean termites in historic homes, black widows in block walls and garages, honey bee swarms, and mosquitoes.",
@@ -117,7 +117,7 @@ CITIES_B53 = {
 ),
 ("Napa", "CA"): dict(
  slug="napa", county="Napa County", county_wiki="Napa_County,_California", wiki="Napa,_California", kw="pest control Napa",
- secondary=["exterminator Napa CA"],
+ secondary=["pest control Napa CA", "exterminator Napa CA"],
  hoods=["Downtown Napa", "Fuller Park", "Alta Heights", "Browns Valley", "Napa Abajo", "Linda Vista", "Bel Aire", "Westwood", "Coventry Manor", "Riverpark", "Shurtleff", "the Napa River area"],
  lead="Napa homes from Downtown and Fuller Park to Alta Heights, Browns Valley and the Napa River area deal with roof rats, yellow jackets, Argentine ants, termites and mosquitoes.",
  quick="Pest control in Napa usually covers roof rats in mature trees and older homes, yellow jackets in late summer, Argentine ants, subterranean and drywood termites, and mosquitoes from the Napa River marshes.",

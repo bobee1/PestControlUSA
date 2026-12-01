@@ -1,8 +1,8 @@
-"""City pages, batch 60 (IL, MD x2, KY, NC, CT, MI, CA, VA, MS). 10-city batch. Standard keywords."""
+"""City pages, batch 60 (IL, MD x2, KY, NC, CT, MI, CA, VA, MS). 10-city batch. Keyword data: Semrush US, Nov 2026."""
 
 CITIES_B60 = {
 ("Bolingbrook", "IL"): dict(
- slug="bolingbrook", county="Will County", county_wiki="Will_County,_Illinois", wiki="Bolingbrook,_Illinois", kw="pest control Bolingbrook IL",
+ slug="bolingbrook", county="Will County", county_wiki="Will_County,_Illinois", wiki="Bolingbrook,_Illinois", kw="pest control Bolingbrook",
  secondary=["exterminator Bolingbrook IL"],
  nearby=["Naperville", "Romeoville", "Woodridge", "Plainfield"],
  hoods=["Cider Creek", "West Bolingbrook", "Barclay Estates", "Freedom Park", "River Hills", "the Promenade area", "the Hidden Lakes area", "the Hidden Oaks area", "the Remington Lakes area", "the DuPage River Greenway area", "the Boughton Road corridor", "the Route 53 corridor"],
@@ -31,8 +31,8 @@ CITIES_B60 = {
          "Yes. Decades-old windows, decks and roofs often have damp wood where carpenter ants nest. Fix leaks, replace rotted wood and trim branches back from the roof.")],
 ),
 ("Ellicott City", "MD"): dict(
- slug="ellicott-city", county="Howard County", county_wiki="Howard_County,_Maryland", wiki="Ellicott_City,_Maryland", kw="pest control Ellicott City MD",
- secondary=["exterminator Ellicott City MD"],
+ slug="ellicott-city", county="Howard County", county_wiki="Howard_County,_Maryland", wiki="Ellicott_City,_Maryland", kw="pest control Ellicott City",
+ secondary=["exterminator Ellicott City"],
  nearby=["Columbia", "Catonsville", "Elkridge", "Clarksville"],
  hoods=["Historic Ellicott City", "the Main Street area", "Dunloggin", "Valley Mede", "Turf Valley", "the Centennial Park area", "Chatham", "Font Hill", "the St. Johns Lane area", "the Route 40 corridor", "the Patapsco Valley State Park area", "the Frederick Road corridor"],
  lead="Ellicott City homes from Historic Ellicott City and Main Street to Dunloggin, Valley Mede and Turf Valley deal with termites, moisture pests, ticks, stink bugs and mice.",
@@ -147,8 +147,8 @@ CITIES_B60 = {
          "Spotted lanternflies have been found in several Connecticut counties. Look for gray egg masses on trees and outdoor surfaces in fall and winter, scrape them off and report sightings to the Connecticut Agricultural Experiment Station.")],
 ),
 ("Kalamazoo", "MI"): dict(
- slug="kalamazoo", county="Kalamazoo County", county_wiki="Kalamazoo_County,_Michigan", wiki="Kalamazoo,_Michigan", kw="pest control Kalamazoo MI",
- secondary=["exterminator Kalamazoo MI"],
+ slug="kalamazoo", county="Kalamazoo County", county_wiki="Kalamazoo_County,_Michigan", wiki="Kalamazoo,_Michigan", kw="pest control Kalamazoo",
+ secondary=["pest control Kalamazoo MI", "exterminator Kalamazoo"],
  nearby=["Portage", "Parchment", "Comstock", "Oshtemo"],
  hoods=["Vine", "Stuart", "Edison", "Northside", "Eastside", "Milwood", "Oakwood", "Knollwood", "West Main Hill", "Westnedge Hill", "Burke Acres", "Downtown Kalamazoo"],
  lead="Kalamazoo homes from Vine, Stuart and West Main Hill to Edison, Milwood and the Eastside deal with bats, squirrels, carpenter ants, mice and bed bugs.",
@@ -176,8 +176,8 @@ CITIES_B60 = {
          "Mostly in October and November, as nights cool. Seal gaps where pipes enter the basement and around garage doors before fall, and set traps along walls at the first sign of droppings.")],
 ),
 ("Redlands", "CA"): dict(
- slug="redlands", county="San Bernardino County", county_wiki="San_Bernardino_County,_California", wiki="Redlands,_California", kw="pest control Redlands CA",
- secondary=["exterminator Redlands CA"],
+ slug="redlands", county="San Bernardino County", county_wiki="San_Bernardino_County,_California", wiki="Redlands,_California", kw="pest control Redlands",
+ secondary=["pest control Redlands CA"],
  nearby=["Loma Linda", "Yucaipa", "Mentone", "Highland"],
  hoods=["Downtown Redlands", "the Smiley Park Historic District", "Smiley Heights", "the University of Redlands area", "the Prospect Park area", "South Redlands", "North Redlands", "the Sylvan Park area", "the Citrus Plaza area", "the San Timoteo Canyon area", "the Orange Street corridor", "the Brookside Avenue corridor"],
  lead="Redlands homes from Downtown and the Smiley Park Historic District to Smiley Heights, South Redlands and San Timoteo Canyon deal with roof rats, rattlesnakes, ground squirrels, black widows and drywood termites.",
@@ -206,7 +206,7 @@ CITIES_B60 = {
 ),
 ("Dale City", "VA"): dict(
  slug="dale-city", county="Prince William County", county_wiki="Prince_William_County,_Virginia", wiki="Dale_City,_Virginia", kw="pest control Dale City VA",
- secondary=["exterminator Dale City VA"],
+ secondary=["pest control Woodbridge VA", "exterminator Woodbridge VA"],
  nearby=["Woodbridge", "Lake Ridge", "Montclair", "Dumfries"],
  hoods=["Ashdale", "Birchdale", "Cloverdale", "Evansdale", "Forestdale", "Glendale", "Hillendale", "Kerrydale", "Lindendale", "Mapledale", "Ridgedale", "Silverdale"],
  lead="Dale City homes from Cloverdale and Mapledale to Lindendale, Silverdale and the other dales deal with termites, stink bugs, ticks, mice and mosquitoes.",
@@ -234,8 +234,8 @@ CITIES_B60 = {
          "Restaurants and stores around Potomac Mills and along Dale Boulevard see mice, German cockroaches and flies in kitchens and storerooms. Regular service and sealing gaps keep problems down.")],
 ),
 ("Glen Burnie", "MD"): dict(
- slug="glen-burnie", county="Anne Arundel County", county_wiki="Anne_Arundel_County,_Maryland", wiki="Glen_Burnie,_Maryland", kw="pest control Glen Burnie MD",
- secondary=["exterminator Glen Burnie MD"],
+ slug="glen-burnie", county="Anne Arundel County", county_wiki="Anne_Arundel_County,_Maryland", wiki="Glen_Burnie,_Maryland", kw="pest control Glen Burnie",
+ secondary=["exterminator Glen Burnie"],
  nearby=["Pasadena", "Linthicum", "Severn", "Brooklyn Park"],
  hoods=["Southgate", "Glen Burnie Park", "Point Pleasant", "Marley", "Harundale", "Fox Chase", "Glen Chester", "Tanyard Springs", "Garland Park", "Acresley", "Glen Gardens", "the Marley Station area"],
  lead="Glen Burnie homes from Harundale and Glen Burnie Park to Marley, Point Pleasant and Tanyard Springs deal with mosquitoes, termites, stink bugs, mice and German cockroaches.",
