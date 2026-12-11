@@ -1,0 +1,101 @@
+keyword,volume_us,kd,cpc_usd,intent
+pest control,673000,11,16.93,Commercial
+air duct cleaning,165000,65,12.40,
+exterminator,165000,70,17.88,Commercial
+dryer vent cleaning,90500,44,9.19,Commercial
+rodent control,60500,49,13.68,
+termite treatment,60500,52,10.65,Commercial
+crawl space encapsulation,49500,37,15.38,Commercial
+mosquito control,40500,63,10.42,Commercial
+termite inspection,33100,43,24.65,Commercial
+bed bug exterminator,27100,46,10.09,
+mole removal,22200,26,1.44,Commercial
+commercial pest control,18100,32,34.42,Commercial
+mouse exterminator,18100,31,11.31,Commercial
+ant exterminator,14800,37,12.36,Commercial
+pantry moths,14800,38,0.12,Informational
+rat exterminator,14800,33,13.77,Commercial
+wasp nest removal,14800,27,7.95,
+bed bug heat treatment,12100,29,4.74,Commercial
+cockroach exterminator,9900,24,9.94,
+spider exterminator,9900,27,8.46,Commercial
+wasp removal,9900,36,0.00,Commercial
+earwig control,8100,23,0.49,Informational
+rodent exterminator,8100,16,13.57,Commercial
+wildlife removal,8100,40,6.73,
+bat removal,6600,26,6.41,Commercial
+flea exterminator,6600,22,10.14,Commercial
+squirrel removal,6600,14,8.69,Commercial
+termite bait stations,6600,37,1.52,Informational/Commercial
+bee removal,5400,50,7.94,Commercial
+bird control,5400,30,5.16,Commercial
+ladybug infestation,5400,27,0.86,Informational
+raccoon removal,5400,24,6.65,
+wildlife control,5400,38,5.77,Transactional
+bed bug inspection,4400,39,10.91,Commercial
+carpenter ant control,4400,26,6.01,Informational
+fire ant control,4400,44,2.53,Informational
+grub control,4400,11,1.14,Informational
+chimney cap installation,3600,28,7.27,Commercial
+termite tenting,3600,44,13.40,Transactional
+fly control,2900,31,2.72,Commercial
+gopher control,2900,32,5.69,Commercial
+hornet nest removal,2900,30,0.00,Commercial
+skunk removal,2900,19,4.52,Commercial
+carpenter bee control,2400,28,3.36,Commercial
+groundhog removal,2400,20,3.91,Commercial
+mice in walls,2400,12,2.49,Informational
+snake removal,2400,9,5.52,Commercial
+termite fumigation,2400,46,12.00,Commercial
+vole control,2400,35,1.06,Informational
+mole control,1900,10,0.00,Informational
+mosquito misting system,1900,27,2.36,Commercial
+rats in attic,1900,11,7.33,Informational
+tick control for yard,1900,44,2.80,Informational
+attic insulation removal,1600,19,0.00,Commercial
+bird removal,1600,23,10.09,Commercial
+carpet beetle control,1600,1,0.51,Informational
+dead animal removal,1600,10,3.43,Commercial
+drain fly treatment,1600,37,0.45,Informational
+flea and tick control,1600,67,2.94,Commercial
+pigeon control,1600,42,6.22,Commercial
+restaurant pest control,1600,7,25.20,Informational
+rodent exclusion,1600,19,10.51,Informational
+stink bug control,1600,33,2.53,Informational
+armadillo removal,1300,18,8.17,Commercial
+scorpion control,1300,19,6.11,Informational
+silverfish control,1300,24,0.54,Informational
+tap insulation,1300,16,5.25,Navigational/Commercial
+wdo inspection,1300,6,16.31,Informational
+yellow jacket removal,1300,30,7.73,Commercial
+bat exclusion,1000,39,5.16,Informational
+boxelder bug control,1000,28,2.47,Informational
+chinch bug treatment,1000,22,1.98,Informational
+honey bee removal,1000,45,5.34,Commercial
+opossum removal,1000,14,6.43,Commercial
+scorpion exterminator,1000,24,8.64,Commercial
+millipede control,880,10,2.84,Informational
+rodent proofing,880,13,9.36,Transactional
+cricket control,720,36,2.24,Informational
+drywood termite treatment,720,26,5.83,
+iguana removal,720,26,5.05,Informational/Transactional
+wood destroying insect inspection,720,24,16.08,Commercial
+dryer vent bird guard,590,21,1.42,Informational
+spotted lanternfly treatment,590,45,1.38,Informational
+clothes moth control,480,23,0.89,Informational
+beehive removal,390,33,8.14,Commercial
+bird nest in dryer vent,390,17,6.45,Informational
+brown recluse control,390,8,1.63,Informational
+powderpost beetle treatment,390,28,1.70,Informational
+attic cleanup,320,12,9.76,Commercial
+pest exclusion,320,23,11.65,Informational
+centipede control,260,31,2.48,
+mouse in air duct,210,17,6.01,Informational
+rodent droppings cleanup,170,11,7.83,Commercial
+mice in furnace,40,,4.46,
+ants in ac unit,30,,0.00,
+wasp nest in ac unit,30,20,7.21,Informational
+dead animal in air vent,20,,9.78,
+roaches in ac vents,20,,0.57,
+rodents in air ducts,20,,8.80,
+air duct cleaning after rodent infestation,,,,
