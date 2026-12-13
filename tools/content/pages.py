@@ -125,7 +125,7 @@ def build_home():
          "inLanguage": "en-US", "dateModified": S.TODAY_ISO},
         S.faq_schema(faqs, S.BASE + "/"),
     ]
-    S.page("/", "Pest Control Near Me | Local Exterminators | PestHalt",
+    S.page("/", "Pest Control Near Me | Local Exterminators | Pestorix",
            "Pest control near you in all 50 states. Call (800) 555-0199 to reach a licensed local exterminator for termites, rodents, roaches, bed bugs and more.",
            hero, body, schema=schema, priority=1.0, kind="home", word_target=(1200, 1800))
 
@@ -158,7 +158,7 @@ def build_services_hub():
     schema = [{"@type": "CollectionPage", "@id": f"{S.BASE}/services/#webpage", "url": f"{S.BASE}/services/", "name": "Pest Control Services",
                "isPartOf": {"@id": S.SITE_ID}, "about": {"@type": "Thing", "name": "Pest control", "sameAs": "https://en.wikipedia.org/wiki/Pest_control"},
                "hasPart": [{"@type": "WebPage", "url": f"{S.BASE}/services/{s['slug']}/", "name": s["name"]} for s in S.SERVICES]}]
-    S.page("/services/", "Pest Control Services & Exterminators | PestHalt",
+    S.page("/services/", "Pest Control Services & Exterminators | Pestorix",
            "All pest control services in one place: general pest plans, termites, rodents, bed bugs, roaches, ants, mosquitoes, wildlife and commercial programs.",
            hero, body, crumbs=crumbs, schema=schema, priority=0.8, kind="hub", og_image="indoor-treatment")
 
@@ -183,7 +183,7 @@ def build_locations_hub():
     schema = [{"@type": "CollectionPage", "@id": f"{S.BASE}/locations/#webpage", "url": f"{S.BASE}/locations/", "name": "Pest Control Locations",
                "isPartOf": {"@id": S.SITE_ID}, "about": {"@type": "Thing", "name": "Pest control", "sameAs": "https://en.wikipedia.org/wiki/Pest_control"},
                "spatialCoverage": {"@type": "Country", "name": "United States"}}]
-    S.page("/locations/", "Pest Control Locations in All 50 States | PestHalt",
+    S.page("/locations/", "Pest Control Locations in All 50 States | Pestorix",
            "Pest control locations across all 50 states and DC. See the most common pests in your state and call (800) 555-0199 for a licensed local provider.",
            hero, body, crumbs=crumbs, schema=schema, priority=0.8, kind="hub", og_image="locations-hub")
 

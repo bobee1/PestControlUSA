@@ -276,7 +276,7 @@ def build_glossary():
          "hasDefinedTerm": [{"@type": "DefinedTerm", "@id": f"{full}#{slugify(t)}", "name": t, "description": d,
                              "inDefinedTermSet": {"@id": f"{full}#terms"}, "url": f"{full}#{slugify(t)}"} for t, d, b in terms]},
     ]
-    S.page(url, f"Pest Control Glossary: {len(terms)} Terms Explained | {S.BRAND}"[:60] if len(f"Pest Control Glossary: {len(terms)} Terms Explained | {S.BRAND}") <= 60 else "Pest Control Glossary | PestHalt",
+    S.page(url, f"Pest Control Glossary: {len(terms)} Terms Explained | {S.BRAND}"[:60] if len(f"Pest Control Glossary: {len(terms)} Terms Explained | {S.BRAND}") <= 60 else "Pest Control Glossary | Pestorix",
            f"Plain-English pest control glossary: {len(terms)} terms from integrated pest management to termite bonds, each linked to the service where it matters.",
            hero, body, crumbs=crumbs, schema=schema, priority=0.6, kind="glossary")
 

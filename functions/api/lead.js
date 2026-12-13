@@ -3,7 +3,7 @@
 // Required environment variables (Cloudflare Pages > Settings > Variables):
 //   RESEND_API_KEY   - Resend API key
 //   LEAD_TO_EMAIL    - inbox that receives leads
-//   LEAD_FROM_EMAIL  - verified sender, e.g. "PestHalt Leads <leads@pesthalt.us>"
+//   LEAD_FROM_EMAIL  - verified sender, e.g. "Pestorix Leads <leads@pestorix.us>"
 
 const json = (obj, status = 200) =>
   new Response(JSON.stringify(obj), { status, headers: { "Content-Type": "application/json" } });
@@ -43,7 +43,7 @@ export async function onRequestPost({ request, env }) {
     body: JSON.stringify({
       from: env.LEAD_FROM_EMAIL,
       to: env.LEAD_TO_EMAIL.split(",").map((s) => s.trim()),
-      subject: `PestHalt lead: ${lead.service} - ${lead.zip} ${lead.state}`,
+      subject: `Pestorix lead: ${lead.service} - ${lead.zip} ${lead.state}`,
       text,
     }),
   });

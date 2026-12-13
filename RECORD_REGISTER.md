@@ -1,4 +1,4 @@
-# PestHalt — Record Register
+# Pestorix — Record Register (formerly PestHalt)
 
 Every build step is logged here: what was done before, what is being done now, and what comes next.
 
@@ -272,6 +272,7 @@ Every build step is logged here: what was done before, what is being done now, a
 | 66.3 | Done | Uniqueness top-up | 2026-12-01 | Fall Creek ticks (Fishers 65.7%), attic wildlife (Yonkers 67.5%), Knightsville and Garden City restaurants (Cranston 65.3%) |
 | 66.4 | Done | Service keyword research | 2026-12-10 | Semrush US bulk check of 100 service keywords (browser). Data in research/service-keywords-2026-12.csv. Top new-page candidates: mole removal 22.2K, mouse exterminator 18.1K, rat exterminator 14.8K, bed bug heat treatment 12.1K, bat removal 6.6K, squirrel removal 6.6K, termite tenting/fumigation 6.0K, bee removal 5.4K, bird control 5.4K |
 | 66.5 | Done | US places 5,000+ dataset | 2026-12-10 | 6,838 places (4,913 incorporated, 1,925 CDPs) + 1,285 towns/townships across 50 states + DC. Sources: 2020 Census P1 (data.census.gov) vs Census Vintage 2024 estimates (sub-est2024). research/us_places_5k.csv, research/us_towns_townships_5k.csv, research/US_Cities_5000plus_Census_2020_vs_2024.xlsx, build script research/build_places_5k.py. Note: the us_geo mirror population column is not the official 2020 count |
+| 66.6 | 2026-12-13 | Rebrand | Done | PestHalt / pesthalt.us renamed to **Pestorix / pestorix.us** (domain bought on Spaceship). Brand, domain, logo wordmark, titles, schema, sitemap, robots, manifest and lead email template updated; 640 pages rebuilt, 0 audit issues |
 | 67 | Next | City pages batch 63 (10 cities) + top-up | Coming | Saint Charles MO, Waukesha WI, Casas Adobes AZ, Baldwin Park CA, Lafayette IN, Dublin CA, Ankeny IA, Maple Grove MN, Bayonne NJ, Decatur IL; extra sections for Bloomington IL, Folsom CA, Elk Grove CA (64%) |
 | 10+ | Later | Remaining city batches | Planned | Until all 1,866 places are live |
 | 4+ | Later | Blog | Planned | Per Blog Post Criteria doc |

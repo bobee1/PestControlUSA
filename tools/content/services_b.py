@@ -14,7 +14,7 @@ SERVICES_B = [
 {
  "slug": "cockroach-control", "nav": "Cockroach control", "name": "Cockroach Control",
  "kw": "roach exterminator",
- "title": "Roach Exterminator & Cockroach Control | PestHalt",
+ "title": "Roach Exterminator & Cockroach Control | Pestorix",
  "meta": "Roach exterminator help for German, American and Oriental cockroaches: gel baits, growth regulators and follow-up visits. Call (800) 555-0199.",
  "h1": "Roach Exterminator & Cockroach Control",
  "lead": "Cockroaches seen in daylight usually mean many more are hiding in walls, appliances and drains. A roach exterminator targets those harborage areas with baits and growth regulators until the population collapses.",
@@ -300,7 +300,7 @@ SERVICES_B = [
 {
  "slug": "spider-control", "nav": "Spider control", "name": "Spider Control",
  "kw": "spider exterminator",
- "title": "Spider Exterminator & Spider Control | PestHalt",
+ "title": "Spider Exterminator & Spider Control | Pestorix",
  "meta": "Spider exterminator help for black widows, brown recluses and house spiders: web removal, treatment and exclusion. Call (800) 555-0199.",
  "h1": "Spider Exterminator & Spider Control",
  "lead": "Most spiders are harmless and even eat other pests, but webs everywhere, black widows in the garage or brown recluses in closets need a plan that removes them and the insects they feed on.",
@@ -566,7 +566,7 @@ SERVICES_B = [
    ("What records do health inspectors want to see?", "Service reports for each visit, products used, findings and recommendations, plus the provider's license information. Keep them on site or available digitally."),
    ("Can commercial pest control be done after hours?", "Yes. Many providers schedule service before opening or after closing to avoid disruption and protect food areas."),
    ("What is an IPM program for businesses?", "Integrated pest management focuses on inspection, monitoring, exclusion and sanitation first, with targeted treatments only where needed, and documents everything."),
-   ("Do you handle multi-location businesses?", "PestHalt connects businesses with licensed local providers in each market. Ask about consistent reporting across sites when you call."),
+   ("Do you handle multi-location businesses?", "Pestorix connects businesses with licensed local providers in each market. Ask about consistent reporting across sites when you call."),
  ],
  "sources": ["fda_code", "epa_bldg", "epa_ipm", "npic_select"],
  "related": ["cockroach-control", "rodent-control", "general-pest-control"],

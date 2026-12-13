@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the PestHalt static site into /public.  Usage: python3 tools/build.py"""
+"""Build the Pestorix static site into /public.  Usage: python3 tools/build.py"""
 import os, sys, shutil, subprocess
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 

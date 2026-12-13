@@ -211,7 +211,7 @@ SERVICES_A = [
 {
  "slug": "termite-inspection", "nav": "Termite inspection", "name": "Termite Inspection",
  "kw": "termite inspection",
- "title": "Termite Inspection & WDI Reports | PestHalt",
+ "title": "Termite Inspection & WDI Reports | Pestorix",
  "meta": "Termite inspection for homeowners, buyers and sellers: wood-destroying insect (WDI) reports, moisture checks and written findings. Call (800) 555-0199.",
  "h1": "Termite Inspection & WDI Reports",
  "lead": "A termite inspection tells you whether termites or other wood-destroying insects are active, where they have done damage, and what conditions invite them, before you buy, sell or renew a warranty.",
@@ -353,7 +353,7 @@ SERVICES_A = [
 {
  "slug": "bed-bug-treatment", "nav": "Bed bug treatment", "name": "Bed Bug Treatment",
  "kw": "bed bug exterminator",
- "title": "Bed Bug Exterminator & Heat Treatment | PestHalt",
+ "title": "Bed Bug Exterminator & Heat Treatment | Pestorix",
  "meta": "Bed bug exterminator help: inspections, whole-room heat treatment, targeted chemical treatment and follow-up checks by licensed pros. Call (800) 555-0199.",
  "h1": "Bed Bug Exterminator & Heat Treatment",
  "lead": "Bed bugs hide in seams, cracks and furniture joints and can survive months between meals. Getting rid of them takes a careful inspection, a proven treatment and follow-up until no live bugs remain.",

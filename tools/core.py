@@ -1,4 +1,4 @@
-"""PestHalt static site framework: config, layout, schema helpers, writers.
+"""Pestorix static site framework: config, layout, schema helpers, writers.
 
 Build: python3 tools/build.py  -> writes the static site into /public
 """
@@ -7,8 +7,8 @@ import json, os, re, html, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "public")
 
-BRAND = "PestHalt"
-DOMAIN = "pesthalt.us"
+BRAND = "Pestorix"
+DOMAIN = "pestorix.us"
 BASE = f"https://{DOMAIN}"
 PHONE_DISPLAY = "(800) 555-0199"
 PHONE_TEL = "+18005550199"
@@ -165,7 +165,7 @@ def nav_html():
     svc_links = "".join(f'<a href="/services/{s["slug"]}/">{s["nav"]}</a>' for s in SERVICES)
     state_links = "".join(f'<a href="/locations/{slug}/">{name}</a>' for slug, name in STATE_NAV)
     return f'''<header class="top"><div class="wrap">
-<a class="logo" href="/" aria-label="{BRAND} home">{LOGO_SVG}<span>Pest<b>Halt</b></span></a>
+<a class="logo" href="/" aria-label="{BRAND} home">{LOGO_SVG}<span>Pest<b>orix</b></span></a>
 <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
 <nav id="nav" class="nav" aria-label="Main">
 <div class="dd"><button aria-expanded="false" aria-haspopup="true">Services{icon("chev",18)}</button><div class="dd-menu cols"><a href="/services/"><strong>All pest control services</strong></a>{svc_links}</div></div>
@@ -180,7 +180,7 @@ def footer_html():
     svc_links2 = "".join(f'<li><a href="/services/{s["slug"]}/">{s["nav"]}</a></li>' for s in SERVICES[7:])
     return f'''<footer><div class="wrap">
 <div class="fgrid">
-<div><a class="logo" href="/" aria-label="{BRAND} home">{LOGO_SVG}<span>Pest<b>Halt</b></span></a>
+<div><a class="logo" href="/" aria-label="{BRAND} home">{LOGO_SVG}<span>Pest<b>orix</b></span></a>
 <p style="margin-top:12px">Pest control help across the United States. One call connects you with a state-licensed local pest control provider.</p>
 <p><a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a></p></div>
 <div><h2>Pest control services</h2><ul>{svc_links}</ul></div>
