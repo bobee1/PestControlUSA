@@ -306,7 +306,11 @@ def write_all():
                                                     {"src": "/assets/logo-512.png", "sizes": "512x512", "type": "image/png"}]}
     open(os.path.join(OUT, "site.webmanifest"), "w").write(json.dumps(manifest))
     open(os.path.join(OUT, "_headers"), "w").write(
-"""/*
+"""https://:project.pages.dev/*
+  X-Robots-Tag: noindex, nofollow
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex, nofollow
+/*
   X-Content-Type-Options: nosniff
   X-Frame-Options: SAMEORIGIN
   Referrer-Policy: strict-origin-when-cross-origin
