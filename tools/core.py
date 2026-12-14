@@ -8,6 +8,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "public")
 
 BRAND = "Pestorix"
+GA_ID = "G-C42XHEZG4V"  # Google Analytics 4 (loads only on pestorix.us)
 DOMAIN = "pestorix.us"
 BASE = f"https://{DOMAIN}"
 PHONE_DISPLAY = "(800) 555-0199"
@@ -249,6 +250,7 @@ def page(url, title, meta, h1_hero, body, crumbs=None, schema=None, priority=0.5
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}if(/(^|\\.)pestorix\\.us$/.test(location.hostname)){{var g=document.createElement("script");g.async=true;g.src="https://www.googletagmanager.com/gtag/js?id={GA_ID}";document.head.appendChild(g);gtag("js",new Date());gtag("config","{GA_ID}");document.addEventListener("click",function(e){{var a=e.target.closest&&e.target.closest("a[href^='tel:']");if(a)gtag("event","phone_call_click",{{link_url:a.getAttribute("href"),page_location:location.href}});}});}}</script>
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(meta)}">
 <link rel="canonical" href="{canonical}">
@@ -316,7 +318,7 @@ https://:version.:project.pages.dev/*
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   Strict-Transport-Security: max-age=31536000; includeSubDomains
-  Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self'
+  Content-Security-Policy: default-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'
   Cache-Control: public, max-age=600, must-revalidate
 /assets/*
   Cache-Control: public, max-age=31536000, immutable

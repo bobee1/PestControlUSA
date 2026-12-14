@@ -26,6 +26,7 @@
 - City × service pages for top metros where Semrush shows volume.
 
 ## Deploy (Cloudflare Pages, Git-connected) — LIVE
+- Google Analytics 4: G-C42XHEZG4V (set as GA_ID in tools/core.py; tracks phone_call_click). Search Console + Bing Webmaster: set up, sitemap submitted.
 - Live at https://pestorix.us (custom domain on project pestorix; test address https://pestorix.pages.dev is noindex via _headers X-Robots-Tag)
 - Build command: *(none)* · **Build output directory: `public`** · Functions directory: `functions` (auto-detected at repo root)
 - Environment variables: `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`
