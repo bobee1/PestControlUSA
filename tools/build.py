@@ -6,10 +6,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import core as S
 from content.services_a import SERVICES_A, SRC, WIKI
 from content.services_b import SERVICES_B, SRC_B
+from content.services_sub import SUBSERVICES, SRC_SUB
 from content.states import STATES
 from content import pages, legal, statepages, citypages
 
 SRC.update(SRC_B)
+SRC.update(SRC_SUB)
 S.SERVICES.extend(SERVICES_A + SERVICES_B)
 S.STATE_NAV.extend((slug, name) for slug, name, ab, reg, p in STATES)
 S.AUTOLINK = statepages.autolink
@@ -42,8 +44,13 @@ def thing(key):
 
 
 def render_service(s):
-    url = f"/services/{s['slug']}/"
-    crumbs = [("Home", "/"), ("Services", "/services/"), (s["name"], url)]
+    par = s.get("parent")
+    url = f"/services/{par}/{s['slug']}/" if par else f"/services/{s['slug']}/"
+    crumbs = [("Home", "/"), ("Services", "/services/")]
+    if par:
+        pname = next(x["name"] for x in S.SERVICES if x["slug"] == par)
+        crumbs.append((pname, f"/services/{par}/"))
+    crumbs.append((s["name"], url))
     hero = S.page_hero(crumbs, s["h1"], s["lead"], s.get("image"), s.get("image_alt", ""), s["chips"])
     if not s.get("image"):
         hero = hero.replace('<section class="hero page-hero">', '<section class="hero page-hero">', 1)
@@ -69,6 +76,10 @@ def render_service(s):
         figure = f'<figure>{S.img(sec[0], sec[1])}<figcaption>{sec[1]}.</figcaption></figure>'
     sources = "".join(f'<li><a href="{SRC[k][1]}" rel="noopener">{SRC[k][0]}</a></li>' for k in s["sources"])
     related = pages.svc_cards(s["related"])
+    kids = [c for c in SUBSERVICES if c.get("parent") == s["slug"]]
+    if kids:
+        gaps += f"<h2>Specialized {s['name'].lower()} services</h2><ul class=\"checklist\">" + "".join(
+            f'<li><a href="/services/{s["slug"]}/{c["slug"]}/">{c["name"]}</a>: {c["card"]}</li>' for c in kids) + "</ul>"
     pills = "".join(f'<li><a href="/locations/{slug}/">{s["nav"].capitalize()} in {nm}</a></li>' for slug, nm, ab, reg, p in STATES)
     illus_hero = ""
 
@@ -150,6 +161,8 @@ def main():
     pages.build_home()
     pages.build_services_hub()
     for s in S.SERVICES:
+        render_service(s)
+    for s in SUBSERVICES:
         render_service(s)
     pages.build_locations_hub()
     statepages.build_states()

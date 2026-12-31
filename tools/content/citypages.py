@@ -191,8 +191,9 @@ def city_page(key, row, allrows):
             label = "St. " + label[len("Saint "):]
         return f'<a href="{built[k]}">{label}</a>' if k in built else label
 
-    hu_txt = f" and about {fmt(hu)} housing units" if hu else ""
-    stats = (f"{nm} had {fmt(pop)} residents{hu_txt} in the 2020 Census, spread across {c['county']}"
+    est = int(row["est2024"]) if row.get("est2024") else 0
+    est_txt = f" (the Census Bureau estimated about {fmt(est)} in July 2024)" if est and est != pop else ""
+    stats = (f"{nm} had {fmt(pop)} residents in the 2020 Census{est_txt}, spread across {c['county']}"
              + (f" and {len(zips)} ZIP codes" if zips else "") + f". {S.BRAND} connects callers in every part of the city, including {', '.join(c['hoods'][:5])} and {c['hoods'][5]}.")
 
     why = "".join(f"<p>{p}</p>" for p in c["why"])

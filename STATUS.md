@@ -17,8 +17,14 @@
 - Semrush balance after the run: 47,290 units. New batches go back to a Semrush check per city.
 
 ## Next step — Build 67
-- Next 10 cities by population (Saint Charles MO, Waukesha WI, Casas Adobes AZ, Baldwin Park CA, Lafayette IN, Dublin CA, Ankeny IA, Maple Grove MN, Bayonne NJ, Decatur IL), each checked in Semrush.
-- Extra sections for Auburn AL, New Rochelle NY and San Mateo CA (now the lowest, at 65%). Bloomington IL, Folsom CA and Elk Grove CA were topped up on 2026-12-31.
+- Next 10 cities by official 2020 Census population: San Tan Valley AZ, Dublin CA, Baldwin Park CA, Bayonne NJ, Redondo Beach CA, Waukesha WI, Casas Adobes AZ, Lafayette IN, Camarillo CA, Passaic NJ. Semrush paused by owner, so standard keywords unless he says otherwise.
+- Extra sections for Fort Collins CO, Auburn AL and New Rochelle NY (lowest, 64-65%).
+- Next service sub-pages from the Semrush plan: bed bug heat treatment, bat removal, squirrel removal.
+
+## Done 2026-12-31
+- Mouse Exterminator and Rat Exterminator sub-pages under Rodent Control (642 pages).
+- Official 2020 Census counts and 2024 estimates on all city and state pages; scope now 1,841 cities of 25,000+ (564 built, 1,276 to go).
+- Centreville VA ZIP codes added.
 
 ## Later builds
 - Remaining city batches until all 1,866 places are live; then towns under 25,000 if wanted.
