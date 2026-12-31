@@ -275,7 +275,8 @@ Every build step is logged here: what was done before, what is being done now, a
 | 66.6 | 2026-12-13 | Rebrand | Done | PestHalt / pesthalt.us renamed to **Pestorix / pestorix.us** (domain bought on Spaceship). Brand, domain, logo wordmark, titles, schema, sitemap, robots, manifest and lead email template updated; 640 pages rebuilt, 0 audit issues |
 | 66.7 | 2026-12-13 | Launch | Done | Deployed on Cloudflare Pages (project pestorix); pestorix.us live. pestorix.pages.dev and preview URLs send X-Robots-Tag: noindex, nofollow (verified live); pestorix.us stays index,follow with self-canonicals |
 | 66.8 | 2026-12-14 | Google Analytics 4 | Done | GA4 G-C42XHEZG4V on all 640 pages (loads only on pestorix.us, not pages.dev); phone_call_click event on every tel: link; CSP opened for googletagmanager.com and google-analytics.com. GSC (639 pages discovered) and Bing Webmaster set up by owner |
-| 67 | Next | City pages batch 63 (10 cities) + top-up | Coming | Saint Charles MO, Waukesha WI, Casas Adobes AZ, Baldwin Park CA, Lafayette IN, Dublin CA, Ankeny IA, Maple Grove MN, Bayonne NJ, Decatur IL; extra sections for Bloomington IL, Folsom CA, Elk Grove CA (64%) |
+| 66.9 | 2026-12-31 | Uniqueness top-up | Done | New sections with cited sources: Bloomington IL rentals, bed bugs and roaches (68.3%; city rental program, EPA, IWU), Folsom ticks and mosquitoes along Folsom Lake and the American River (67.8%; CDPH, Sac-Yolo MVCD), Elk Grove gophers and ground squirrels (70.2%; UC IPM). 640 pages, 0 audit issues |
+| 67 | Next | City pages batch 63 (10 cities) + top-up | Coming | Saint Charles MO, Waukesha WI, Casas Adobes AZ, Baldwin Park CA, Lafayette IN, Dublin CA, Ankeny IA, Maple Grove MN, Bayonne NJ, Decatur IL; extra sections for Auburn AL, New Rochelle NY, San Mateo CA (65%) |
 | 10+ | Later | Remaining city batches | Planned | Until all 1,866 places are live |
 | 4+ | Later | Blog | Planned | Per Blog Post Criteria doc |
 

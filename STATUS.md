@@ -18,7 +18,7 @@
 
 ## Next step — Build 67
 - Next 10 cities by population (Saint Charles MO, Waukesha WI, Casas Adobes AZ, Baldwin Park CA, Lafayette IN, Dublin CA, Ankeny IA, Maple Grove MN, Bayonne NJ, Decatur IL), each checked in Semrush.
-- Extra sections for Bloomington IL, Folsom CA and Elk Grove CA.
+- Extra sections for Auburn AL, New Rochelle NY and San Mateo CA (now the lowest, at 65%). Bloomington IL, Folsom CA and Elk Grove CA were topped up on 2026-12-31.
 
 ## Later builds
 - Remaining city batches until all 1,866 places are live; then towns under 25,000 if wanted.
