@@ -17,8 +17,8 @@
 - Semrush balance after the run: 47,290 units. New batches go back to a Semrush check per city.
 
 ## Next step — Build 67 (in progress, one page at a time)
-- Done: 5/10 San Tan Valley AZ, Dublin CA, Baldwin Park CA, Bayonne NJ, Redondo Beach CA (2027-01-01). Next page: Waukesha WI.
-- Pages: 647 built, 0 audit issues.
+- Done: 6/10 San Tan Valley AZ, Dublin CA, Baldwin Park CA, Bayonne NJ, Redondo Beach CA, Waukesha WI (2027-01-01). Next page: Casas Adobes AZ.
+- Pages: 648 built, 0 audit issues.
 - Next 10 cities by official 2020 Census population: San Tan Valley AZ, Dublin CA, Baldwin Park CA, Bayonne NJ, Redondo Beach CA, Waukesha WI, Casas Adobes AZ, Lafayette IN, Camarillo CA, Passaic NJ. Semrush paused by owner, so standard keywords unless he says otherwise.
 - Extra sections for Fort Collins CO, Auburn AL and New Rochelle NY (lowest, 64-65%).
 - Next service sub-pages from the Semrush plan: bed bug heat treatment, bat removal, squirrel removal.
