@@ -196,7 +196,7 @@ def city_page(key, row, allrows):
     est = int(row["est2024"]) if row.get("est2024") else 0
     est_txt = f" (the Census Bureau estimated about {fmt(est)} in July 2024)" if est and est != pop else ""
     stats = (f"{nm} had {fmt(pop)} residents in the 2020 Census{est_txt}, spread across {c['county']}"
-             + (f" and {len(zips)} ZIP codes" if zips else "") + f". {S.BRAND} connects callers in every part of the city, including {', '.join(c['hoods'][:5])} and {c['hoods'][5]}.")
+             + ((f" and {len(zips)} ZIP codes" if len(zips) > 1 else f" and ZIP code {zips[0]}") if zips else "") + f". {S.BRAND} connects callers in every part of the city, including {', '.join(c['hoods'][:5])} and {c['hoods'][5]}.")
 
     why = "".join(f"<p>{p}</p>" for p in c["why"])
     prow = "".join(f'<tr><td>{p}</td><td>{w}</td><td><a href="/services/{svc}/">{SVC_NAME[svc]} in {nm}</a></td></tr>' for p, w, svc in c["problems"])
@@ -205,7 +205,7 @@ def city_page(key, row, allrows):
     zip_text = ", ".join(zips)
     cover = (f"Do you cover all of {nm}?",
              f"Yes. {S.BRAND} connects callers across {nm}, including {', '.join(c['hoods'][:-1])} and {c['hoods'][-1]}"
-             + (f", in ZIP codes {zip_text}" if zips and len(zips) <= 60 else (f", in all {len(zips)} ZIP codes from {zips[0]} to {zips[-1]}" if zips else "")) + ".")
+             + (f", in ZIP code {zips[0]}" if zips and len(zips) == 1 else f", in ZIP codes {zip_text}" if zips and len(zips) <= 60 else (f", in all {len(zips)} ZIP codes from {zips[0]} to {zips[-1]}" if zips else "")) + ".")
     from content.statepages import STATE_TEXT
     law = STATE_TEXT.get(ab, {}).get("law", "")
     from content.faqs2_a import FAQS2_A
@@ -284,7 +284,7 @@ def city_page(key, row, allrows):
 </div></div>
 {S.call_band(f"Pest control in {nm0}, {ab}", f"Call to reach a licensed provider serving {nm} and {c['county']}.")}'''
 
-    hero = S.page_hero(crumbs, f"Pest Control in {nm0}, {ab}", c["lead"], None, "", [c["county"], f"{len(zips)} ZIP codes" if zips else sname, "Licensed local providers"])
+    hero = S.page_hero(crumbs, f"Pest Control in {nm0}, {ab}", c["lead"], None, "", [c["county"], (f"{len(zips)} ZIP codes" if len(zips) > 1 else f"ZIP {zips[0]}") if zips else sname, "Licensed local providers"])
     title = f"Pest Control {nm0}, {ab} | Exterminators | {S.BRAND}"
     if len(title) > 60:
         title = f"Pest Control {nm0}, {ab} | {S.BRAND}"
