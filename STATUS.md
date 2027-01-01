@@ -16,12 +16,17 @@
 - On-page pass: "exterminator" wording in intro and meta for Pharr, Lake Charles, Bismarck, Waldorf, Lakeville MN, Pasco and Centreville; Woodbridge, VA added to Dale City.
 - Semrush balance after the run: 47,290 units. New batches go back to a Semrush check per city.
 
-## Next step — Build 67 (in progress, one page at a time)
-- Done: 9/10 San Tan Valley AZ, Dublin CA, Baldwin Park CA, Bayonne NJ, Redondo Beach CA, Waukesha WI, Casas Adobes AZ, Lafayette IN, Camarillo CA (2027-01-01). Next page: Passaic NJ.
-- Pages: 651 built, 0 audit issues.
-- Next 10 cities by official 2020 Census population: San Tan Valley AZ, Dublin CA, Baldwin Park CA, Bayonne NJ, Redondo Beach CA, Waukesha WI, Casas Adobes AZ, Lafayette IN, Camarillo CA, Passaic NJ. Semrush paused by owner, so standard keywords unless he says otherwise.
-- Extra sections for Fort Collins CO, Auburn AL and New Rochelle NY (lowest, 64-65%).
+## Next step — Build 68 (10 pages, one page at a time)
+- Cities (next 10 by official 2020 Census population): Decatur IL, Saint Charles MO, Maple Grove MN, Union City CA, Walnut Creek CA, Yuba City CA, North Richland Hills TX, Eastvale CA, Gaithersburg MD, Albany GA. Semrush paused by owner, so standard keywords unless he says otherwise.
+- Extra local sections for the least unique pages: Fort Collins CO (64%), Auburn AL and New Rochelle NY (about 65%); Lafayette IN (68.8%) can join them.
 - Next service sub-pages from the Semrush plan: bed bug heat treatment, bat removal, squirrel removal.
+- Semrush backfill for Build 67 cities (about 40 units per city) once the owner allows it.
+
+## Done 2027-01-01 — Build 67 complete (652 pages, 0 audit issues, average uniqueness 71.5%)
+- 10 city pages: San Tan Valley AZ, Dublin CA, Baldwin Park CA, Bayonne NJ, Redondo Beach CA, Waukesha WI, Casas Adobes AZ, Lafayette IN, Camarillo CA, Passaic NJ (1,627-1,700 words; 68.8-81.4% unique).
+- Template fixes: single-ZIP wording ("ZIP code 94568", 33 pages); census-designated places say "community" instead of "city" (34 pages, Honolulu kept as city).
+- San Tan Valley marked as a town (incorporated Sept 17, 2025). ZIP data added for San Tan Valley, Baldwin Park, Lafayette IN (47909) and Camarillo (93011).
+- Scope: 574 of 1,841 cities built, 1,266 to go.
 
 ## Done 2026-12-31
 - Mouse Exterminator and Rat Exterminator sub-pages under Rodent Control (642 pages).
