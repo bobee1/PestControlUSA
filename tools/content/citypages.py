@@ -196,7 +196,7 @@ def city_page(key, row, allrows):
     est = int(row["est2024"]) if row.get("est2024") else 0
     est_txt = f" (the Census Bureau estimated about {fmt(est)} in July 2024)" if est and est != pop else ""
     stats = (f"{nm} had {fmt(pop)} residents in the 2020 Census{est_txt}, spread across {c['county']}"
-             + ((f" and {len(zips)} ZIP codes" if len(zips) > 1 else f" and ZIP code {zips[0]}") if zips else "") + f". {S.BRAND} connects callers in every part of the {"community" if row.get("kind") == "cdp" and row.get("name") != "Honolulu" else "city"}, including {', '.join(c['hoods'][:5])} and {c['hoods'][5]}.")
+             + ((f" and {len(zips)} ZIP codes" if len(zips) > 1 else f" and ZIP code {zips[0]}") if zips else "") + f". {S.BRAND} connects callers in every part of the {"community" if row.get("kind") == "cdp" and row.get("name") != "Urban Honolulu" else "city"}, including {', '.join(c['hoods'][:5])} and {c['hoods'][5]}.")
 
     why = "".join(f"<p>{p}</p>" for p in c["why"])
     prow = "".join(f'<tr><td>{p}</td><td>{w}</td><td><a href="/services/{svc}/">{SVC_NAME[svc]} in {nm}</a></td></tr>' for p, w, svc in c["problems"])
