@@ -336,7 +336,7 @@ geoid,name,state,fips_class,kind,population,est2024,housing_units,county,lat,lng
 1656260,Nampa,ID,C1,city,100200,117350,0,Canyon County,43.5850169,-116.5640185
 5168000,Roanoke,VA,C7,city,100011,97912,0,City of Roanoke,37.2784856,-79.9580837
 5539225,Kenosha,WI,C5,city,99986,99578,0,Kenosha County,42.5865634,-87.8779527
-0464210,San Tan Valley,AZ,U1,cdp,99894,,0,Pinal County,33.1786,-111.573
+0464210,San Tan Valley,AZ,C1,city,99894,,0,Pinal County,33.1786,-111.573
 4864472,San Angelo,TX,C1,city,99893,100159,0,Tom Green County,31.4424817,-100.4503354
 0633434,Hesperia,CA,C1,city,99818,101836,0,San Bernardino County,34.3975588,-117.3146802
 1810342,Carmel,IN,C1,city,99757,103606,0,Hamilton County,39.9650184,-86.1460226

@@ -1,0 +1,32 @@
+"""City pages, batch 63 (Build 67). Built one page at a time. Standard keywords (Semrush paused by owner, Jan 2027)."""
+
+CITIES_B63 = {
+("San Tan Valley", "AZ"): dict(
+ slug="san-tan-valley", county="Pinal County", county_wiki="Pinal_County,_Arizona", wiki="San_Tan_Valley,_Arizona", kw="pest control San Tan Valley AZ",
+ secondary=["exterminator San Tan Valley AZ"],
+ nearby=["Queen Creek", "Gilbert", "Mesa", "Casa Grande"],
+ hoods=["Johnson Ranch", "San Tan Heights", "Copper Basin", "Pecan Creek South", "Skyline Ranch", "Circle Cross Ranch", "Ironwood Crossing", "Morning Sun Farms", "Rancho Bella Vista", "Archer Meadows", "the San Tan Mountain Regional Park area", "the Hunt Highway corridor"],
+ lead="San Tan Valley homes from Johnson Ranch and San Tan Heights to Copper Basin, Skyline Ranch and the Hunt Highway corridor deal with bark scorpions, termites, roof rats, black widows and monsoon mosquitoes.",
+ quick="Pest control in San Tan Valley usually covers Arizona bark scorpions, desert subterranean termites, roof rats and pack rats at the desert edge, black widow spiders, crickets and cockroaches, Africanized honey bees, and mosquitoes after monsoon rains.",
+ why=["San Tan Valley sits in northern Pinal County on the east side of the San Tan Mountains, in the Sonoran Desert southeast of Phoenix. For years it was the county's largest unincorporated community, and residents used Queen Creek mailing addresses until the area took the San Tan Valley name in 2009. Voters approved incorporation in August 2025, and the town officially became <a href=\"https://www.azleague.org/543/Town-of-San-Tan-Valley\" rel=\"noopener\" target=\"_blank\">Arizona's newest municipality on September 17, 2025</a>, the largest incorporation in the state's history.",
+      "Almost all of San Tan Valley is master-planned neighborhoods built since about 2000, such as Johnson Ranch, San Tan Heights, Copper Basin and Skyline Ranch, laid out on former farmland and open desert. New block-and-stucco homes border washes, desert lots and the foothills of San Tan Mountain Regional Park, so scorpions, spiders, pack rats and snakes move in from the edges, while irrigated yards, pools and retention basins keep termites, crickets, roaches and mosquitoes going through the long, hot season. West Nile virus is now common in Arizona, and the <a href=\"https://directorsblog.health.azdhs.gov/?p=125635\" rel=\"noopener\" target=\"_blank\">state health department</a> counted 115 cases in Pinal County in 2021 alone."],
+ problems=[("Arizona bark scorpions", "Block walls, rock landscaping, garages and attics", "general-pest-control"),
+           ("Desert subterranean termites", "Slabs, stucco and wood trim", "termite-control"),
+           ("Roof rats and pack rats", "Citrus, palms, attics and desert edges", "rodent-control"),
+           ("Black widow spiders", "Garages, block walls and patio furniture", "spider-control"),
+           ("Mosquitoes", "Retention basins, pools and yard water after monsoon storms", "mosquito-control")],
+ tips=["Seal gaps under doors and around pipes to keep scorpions out.",
+       "Keep rocks, firewood and debris away from the house.",
+       "Trim citrus and palms back from the roof and pick up fallen fruit.",
+       "Empty standing water within a few days of every monsoon storm."],
+ topic=("Scorpions and pack rats at San Tan Valley's desert edge",
+        "<p>The Arizona bark scorpion is the pest San Tan Valley residents ask about most. It is the one scorpion in the state whose sting can be dangerous, especially for young children, older adults and pets, and it climbs well, so it turns up on walls, in bathtubs, in shoes and in attics as well as in garages. Homes that back onto desert lots, washes or the San Tan Mountain foothills often see the most, along with pack rats (desert woodrats) that build stick nests under shrubs, in engine compartments and against walls. Both get in through small gaps: scorpions through spaces under doors and around pipes, rats through vents, garage door seals and gaps at the roof line. The steps that work are weatherstripping and door sweeps, sealing plumbing and wall gaps, keeping rocks, firewood and debris off the foundation, a black light check at night to find hot spots, and perimeter treatment plus trapping where activity stays high. See <a href=\"/services/general-pest-control/\">general pest control</a> and <a href=\"/services/rodent-control/rat-exterminator/\">rat exterminator</a> help.</p>"),
+ seasons=("Scorpions and termites become active.", "Scorpions peak; monsoon mosquitoes and crickets.", "Roof rats and pack rats move in; bees swarm.", "Rodents indoors; scorpions slow down."),
+ faqs=[("Are bark scorpions common in San Tan Valley?", "Yes. They are common across the Phoenix area, especially in homes near desert lots and washes."),
+       ("When do termites swarm in San Tan Valley?", "Desert subterranean termites often swarm after summer monsoon rains."),
+       ("Do San Tan Valley homes get roof rats?", "Yes. Citrus, palms and dense shrubs give roof rats food and a path onto roofs.")],
+ faqs2=[("Who handles mosquitoes in San Tan Valley?",
+         "Pinal County's public health vector control program traps and tests mosquitoes for West Nile virus across the county. Arizona had 1,693 West Nile cases in 2021, including 115 in Pinal County, so emptying standing water after monsoon storms and using repellent at dusk matter."),
+        ("Are there Africanized bees in San Tan Valley?", "Yes. Africanized honey bees are common in southern Arizona and can nest in walls, irrigation boxes, sheds and block fences. Stay away from any swarm or nest and call a professional for removal.")],
+),
+}
